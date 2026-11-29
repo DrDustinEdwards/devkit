@@ -88,7 +88,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.183.4 (DrDustinEdwards/site-runtime)
+## site-runtime 0.184.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -164,7 +164,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./sentry`: `repeatedReports`, `sentryOptions`, `withSiteSentry`, `withSentryRequest`, `REPORT_REPEAT_MS`
 - `./redact`: `redact`, `redactText`
 - `./not-found`: `notFoundKey`, `referrerHost`, `recordNotFound`, `countNotFound`, `pruneNotFound`, `pruneNotFoundJob`, `notFoundReport`, `redirectEntry`, `tableRedirect`, `d1Redirects`, `addRedirect`, `removeRedirect`, `listRedirects`, `NOT_FOUND_PATH_MAX`, `NOT_FOUND_MAX_PENDING`, `NOT_FOUND_PROBE`, `NOT_FOUND_SQL`, `NOT_FOUND_UPGRADE_SQL`, `NOT_FOUND_DAILY_ROWS`, `NOT_FOUND_OVERFLOW`, `REDIRECTS_SQL`
-- `./cron`: `runJobs`, `runJobNow`, `runJobTool`, `backupStatusTool`, `operatorJobTools`, `describeRuns`, `runsSucceeded`, `carrelSchedulesJob`, `backupJob`, `CRON_ERROR_MAX`, `CRON_TIMEOUT_MS`, `CRON_SQL`, `CRON_LOG_SQL`, `CRON_SKIPPED`, `CRON_RESULT_MAX`, `DAILY_MINUTES`, `CRON_EVENT_WINDOW_MS`, `cronCheck`, `cronFindings`, `cronStates`, `readCronRuns`
+- `./cron`: `runJobs`, `runJobNow`, `runJobTool`, `backupStatusTool`, `operatorJobTools`, `describeRuns`, `runsSucceeded`, `carrelSchedulesJob`, `backupJob`, `CRON_ERROR_MAX`, `CRON_TIMEOUT_MS`, `CRON_SQL`, `CRON_LOG_SQL`, `CRON_SKIPPED`, `CRON_LEASE_MS`, `CRON_RESULT_MAX`, `DAILY_MINUTES`, `CRON_EVENT_WINDOW_MS`, `cronCheck`, `cronFindings`, `cronStates`, `readCronRuns`
 - `./signed-in-crawl`: `crawlApp`, `guardedCrawl`, `signedInReport`, `signedInSummary`, `signedInReportResponse`, `SIGNED_IN_CHECK`, `SIGNED_IN_REPORT_PATH`, `SIGNED_IN_MISSING_PATH`
 - `./access-drift`: `parseAdminList`, `accessAllowed`, `accessDrift`, `adminHash`, `adminListResponse`, `fetchAdminList`, `accessDriftHashed`, `ADMIN_LIST_PATH`
 - `./nonce`: `useNonce`, `NonceContext`
@@ -188,8 +188,8 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./confirm-token`: `mintConfirm`, `redeemConfirm`, `CONFIRM_TTL_SECONDS`
 - `./hono`: `operatorBearer`, `honoRateLimit`
 - `./web-push`: `subscriptionProblem`, `readVapidKey`, `encryptPayload`, `vapidJwt`, `sendPush`
-- `./cron-lock`: `withLease`, `armIfIdle`, `tick`, `ensureTickerArmed`, `TICKER_INTERVAL_MS`, `decideAcquire`, `decideRelease`, `lockHealth`
-- `./cron-lock/durable-object`: `CronLock`, `CronTicker`
+- `./cron-lock`: `withLease`, `missedJobs`, `armIfIdle`, `tick`, `ensureTickerArmed`, `TICKER_INTERVAL_MS`, `TICKER_NAME`, `decideAcquire`, `decideRelease`, `lockHealth`
+- `./cron-lock/durable-object`: `CronTicker`, `tickerFor`, `CronLock`
 - `./health-alert`: `notifyOnChange`, `HEALTH_STATE_SQL`
 - `./health-snapshot`: `healthTile`, `snapshotFromBody`, `storeHealthSnapshot`, `readHealthTile`, `HEALTH_SNAPSHOT_KEY`, `HEALTH_SNAPSHOT_EVERY_MINUTES`
 - `./print-pdf`: `pagedContent`, `pagedScripts`, `quickPdf`, `pagedPdf`, `PAGED_DONE_ATTRIBUTE`, `PAGED_JS_PAGE_TEMPLATE`, `PAGED_JS_CONFIG`, `PAGED_JS_TRUSTED_TYPES`
@@ -200,7 +200,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./newsletter`: `newsletter`, `SUBSCRIBERS_SQL`
 - bins: `site-runtime-access-drift`, `site-runtime-ai-audit`, `site-runtime-headers`, `site-runtime-images`, `site-runtime-security`, `site-runtime-session-check`, `site-runtime-sign-in`, `site-runtime-speed`
 
-## site-api 0.51.1 (DrDustinEdwards/site-api)
+## site-api 0.52.0 (DrDustinEdwards/site-api)
 
 - `.`: `PACKAGE_VERSION`, `PREFIX`, `Capabilities`, `Meta`, `ErrorCode`, `ErrorBody`, `HASHED`, `schemaHash`, `MIN_KEY_LENGTH`, `isSiteApiRequest`, `insidePrefix`, `createSiteApi`, `PAGE_ACTIONS`, `hears`, `runHooks`, `indexNowHook`, `MEDIA_VERSION_PATTERN`, `mediaVersion`, `mediaRev`, `answerWrite`, `toArrayBuffer`, `SUGGEST_MODEL`, `SUGGEST_FEATURE`, `readSuggestion`, `mediaSuggester`, `previewDocument`, `placeholderAndColor`, `fileNameFor`, `REENCODED`, `prepareUpload`, `mediaLibrary`, `webmentionHook`, `addressRefusal`, `guardedFetch`, `outboundRefusal`, `publicAddress`, `resolveRefusal`, `OutboundRefusal`, `altRefusal`, `checkUpload`, `imageRights`, `kindOf`, `orientationOf`, `transformFocus`, `turnsSize`, `d1MediaStore`, `MEDIA_LIBRARY_SQL`, `siteApiStep`, `standardSiteApi`, `POST_FIELDS`, `SEARCH_FIELDS`, `Actor`, `ActorName`, `ChangeId`, `ContentId`, `SiteInfo`, `SortDir`, `Version`, `ROUTES`, `tombstoneResponse`, `gonePath`, `tombstoned`, `HOOK_BACKOFF_MINUTES`, `PREVIEW_LINK_PATH`, `TRASH_DAYS`, `SCHEDULE_BATCH_LIMIT`, `readEmbedded`, `duplicateKey`, `stripMetadata`, `PICTURE_RESIZE`, `PICTURE_TYPES`, `datedKey`, `extensionFor`, `pictureLimits`
 - `./admin`: `runPostsIntent`, `readMentionsQuery`, `loadMentions`, `runMentionsIntent`, `summary`, `liveSaveWarning`, `loadPosts`, `loadScheduledUpdate`, `readPostQuery`, `loadMedia`, `loadMediaChanges`, `readMediaQuery`, `runMediaIntent`
@@ -211,7 +211,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./store`: `gonePath`, `tombstoned`, `tombstoneResponse`, `SITE_API_STORE_SQL_V0_21`, `SITE_API_STORE_SQL_V0_22`, `SITE_API_STORE_SQL`, `d1SiteApiStore`
 - `./r2`: `writeFocus`, `replaceObject`
 - `./conformance`: `runConformance`
-- `./testing`: `memoryAdapter`, `MEMORY_MEDIA_LIMITS`
+- `./testing`: `memoryAdapter`, `memoryLimiter`, `MEMORY_MEDIA_LIMITS`
 - bins: `site-api-live`
 
 ## d1-dump 0.18.0 (DrDustinEdwards/d1-dump)
