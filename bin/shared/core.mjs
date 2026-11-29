@@ -1,6 +1,6 @@
-import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { join, posix } from "node:path";
+import { trackedFiles } from "../git.mjs";
 
 /**
  * Whether `text` calls `fn({ ... })` with `key` among the object's own keys. The object is read character by character
@@ -248,9 +248,7 @@ export function appOwner(apps) {
 
 /** Every tracked file, read from disk. */
 export function gitTree(/** @type {string} */ root) {
-  const files = execFileSync("git", ["ls-files", "-z"], { cwd: root, encoding: "utf8" })
-    .split("\0")
-    .filter(Boolean);
+  const files = trackedFiles(root);
   /** @type {Record<string, string>} */
   const cache = {};
   return {

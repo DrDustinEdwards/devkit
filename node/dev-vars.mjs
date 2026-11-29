@@ -1,5 +1,4 @@
-// Reads one secret from a repository's `.dev.vars` (from dustinedwards.info's scripts/lib/dev-vars.mjs). Returns one
-// value by name, never the file or a map, and never logs a value.
+// Reads one secret from a repository's `.dev.vars`. Returns one value by name, never the file or a map, and never logs a value.
 
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";

@@ -1,7 +1,8 @@
-import { execFileSync, spawnSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join, posix } from "node:path";
 import { used } from "./core.mjs";
+import { trackedFiles } from "../git.mjs";
 
 /** @typedef {import("./core.mjs").Config} Config */
 /** @typedef {import("./core.mjs").Finding} Finding */
@@ -36,9 +37,7 @@ export function respell(text, from, to, protect, names) {
  * @returns {Finding[]}
  */
 export function checkSpelling(root, config, fix = false, names = true) {
-  const files = execFileSync("git", ["ls-files", "-z"], { cwd: root, encoding: "utf8" })
-    .split("\0")
-    .filter(Boolean);
+  const files = trackedFiles(root);
   const skip = [
     ...(config.spelling?.skip ?? []),
     "**/*.lock",

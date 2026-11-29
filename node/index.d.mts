@@ -37,5 +37,8 @@ export function walkFiles(
 /** One value from `.dev.vars` under `root` (default the working directory), or null. */
 export function readDevVar(name: string, options?: { root?: string }): string | null;
 
-/** True when `importMetaUrl` (the caller's `import.meta.url`) is the script Node was started with, symlinks resolved. */
-export function isMain(importMetaUrl: string): boolean;
+/** True when `importMetaUrl` (the caller's `import.meta.url`) is the started script (`entry`, default `process.argv[1]`), symlinks and junctions resolved. */
+export function isMain(importMetaUrl: string, entry?: string): boolean;
+
+/** JSONC (a wrangler or Knip config) parsed: comments and trailing commas taken out, strings left alone. */
+export function parseJsonc(text: string): unknown;

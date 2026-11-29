@@ -1,5 +1,3 @@
-// The pass/fail counter and the floor every gate keeps (from dustinedwards.info's scripts/lib/tally.mjs and floor.mjs).
-
 /**
  * @param {string} gate
  * @param {string} name

@@ -23,10 +23,10 @@
 // repository_dispatch). Exit 1: at least one does; each is printed. Exit 2: the check could not run, which is a failure, not
 // a pass, and so is an event it does not know.
 
-import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { isMain } from "../node/index.mjs";
 import { escapeAnnotation } from "./annotate.mjs";
+import { git } from "./git.mjs";
 
 // The three named forms, matched at the start of any line of the message.
 const NAMED = [
@@ -134,13 +134,11 @@ export function rangeFromEvent(env) {
  * @param {boolean} [authors] also refuse a commit authored or committed as Claude
  * @returns {Array<{ sha: string, found: string[], identities: string[] }>}
  */
-export function checkRange(base, head, cwd, authors = false) {
-  const git = (/** @type {string[]} */ args) =>
-    execFileSync("git", args, { cwd, encoding: "utf8" });
+export function checkRange(base, head, cwd = process.cwd(), authors = false) {
   // Fails closed: an unknown sha (a shallow clone, a force-pushed-over base) throws.
-  for (const sha of base ? [base, head] : [head]) git(["cat-file", "-e", `${sha}^{commit}`]);
+  for (const sha of base ? [base, head] : [head]) git(cwd, ["cat-file", "-e", `${sha}^{commit}`]);
   const range = base ? [`${base}..${head}`] : ["-1", head];
-  const out = git(["log", "--format=%H%x00%an%x00%ae%x00%cn%x00%ce%x00%B%x1e", ...range]);
+  const out = git(cwd, ["log", "--format=%H%x00%an%x00%ae%x00%cn%x00%ce%x00%B%x1e", ...range]);
   /** @type {Array<{ sha: string, found: string[], identities: string[] }>} */
   const bad = [];
   for (const record of out.split("\x1e")) {
@@ -211,5 +209,4 @@ function main() {
   process.exit(1);
 }
 
-// Run through node_modules/.bin, argv[1] is the link and import.meta.url the file it points to.
 if (isMain(import.meta.url)) main();

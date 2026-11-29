@@ -249,5 +249,4 @@ export async function main() {
   process.exit(errors ? 1 : unread.length ? 3 : 0);
 }
 
-// Run through node_modules/.bin, argv[1] is the link and import.meta.url the file it points to.
 if (isMain(import.meta.url)) await main();

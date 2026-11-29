@@ -1,8 +1,7 @@
-import { execFileSync } from "node:child_process";
 import { existsSync, lstatSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { DOCS, SIZE_CAP, globs, matches, scan } from "./scan.mjs";
-import { BUFFER } from "./tools.mjs";
+import { git, trackedFiles } from "../git.mjs";
 
 /** @typedef {import("./scan.mjs").Config} Config */
 /** @typedef {import("./scan.mjs").Counts} Counts */
@@ -286,15 +285,9 @@ export function renderLines(
 export function gitSource(/** @type {string} */ root) {
   return {
     list: () =>
-      [
-        ...new Set(
-          execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard"], {
-            cwd: root,
-            encoding: "utf8",
-            maxBuffer: BUFFER,
-          }).split("\0"),
-        ),
-      ].filter((p) => p && existsSync(join(root, p)) && lstatSync(join(root, p)).isFile()),
+      trackedFiles(root, { untracked: true }).filter(
+        (p) => existsSync(join(root, p)) && lstatSync(join(root, p)).isFile(),
+      ),
     read: (/** @type {string} */ p) => readFileSync(join(root, p), "utf8"),
   };
 }
@@ -305,29 +298,14 @@ export function gitLines(
   /** @type {Config} */ config,
   /** @type {string} */ from,
 ) {
-  const git = (/** @type {string[]} */ args) =>
-    execFileSync("git", args, {
-      cwd: root,
-      encoding: "utf8",
-      maxBuffer: BUFFER,
-      stdio: ["ignore", "pipe", "pipe"],
-    });
-  const base = git(["merge-base", from, "HEAD"]).trim();
-  const diff = git([
-    "-c",
-    "core.quotePath=false",
-    "diff",
-    "-U0",
-    "--no-color",
-    "--no-ext-diff",
-    "-M",
-    base,
-    "HEAD",
-  ]);
+  const base = git(root, ["merge-base", from, "HEAD"]).trim();
+  const diff = git(root, ["diff", "-U0", "--no-color", "--no-ext-diff", "-M", base, "HEAD"]);
   const totals = lineChanges(config, diff, (side, path) => {
     try {
-      return scan(git(["show", `${side === "old" ? base : "HEAD"}:${path}`]), path.endsWith(".css"))
-        .kinds;
+      return scan(
+        git(root, ["show", `${side === "old" ? base : "HEAD"}:${path}`]),
+        path.endsWith(".css"),
+      ).kinds;
     } catch {
       return null;
     }

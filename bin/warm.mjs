@@ -109,7 +109,6 @@ async function main(/** @type {string[]} */ argv) {
   return 0;
 }
 
-// Run through node_modules/.bin, argv[1] is the link and import.meta.url the file it points to.
 if (isMain(import.meta.url)) {
   main(process.argv.slice(2)).then(
     (code) => process.exit(code),

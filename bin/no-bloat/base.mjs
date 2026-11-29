@@ -4,6 +4,7 @@ import { existsSync, lstatSync, mkdtempSync, readdirSync, readFileSync, rmSync }
 import { tmpdir } from "node:os";
 import { join, posix, relative, sep } from "node:path";
 import { BUFFER, messageOf } from "./tools.mjs";
+import { git } from "../git.mjs";
 
 /** @typedef {import("./scan.mjs").Config} Config */
 
@@ -41,55 +42,50 @@ export function atBase(
   /** @type {string} */ from,
   /** @type {Config} */ current = {},
 ) {
-  const git = (/** @type {string[]} */ args) =>
-    execFileSync("git", ["-c", "core.quotePath=false", ...args], {
-      cwd: root,
-      encoding: "utf8",
-      maxBuffer: BUFFER,
-      stdio: ["ignore", "pipe", "pipe"],
-    });
-  const base = git(["merge-base", from, "HEAD"]).trim();
-  const head = git(["rev-parse", "HEAD"]).trim();
+  const base = git(root, ["merge-base", from, "HEAD"]).trim();
+  const head = git(root, ["rev-parse", "HEAD"]).trim();
   // A base that is HEAD itself compares the change with itself. On a pull request the base is its first parent, so this
   // is a run pointed at its own commit while the default branch says the change is not in it yet.
   if (base === head)
     for (const ref of UPSTREAMS) {
       let tip;
       try {
-        tip = git(["rev-parse", "--verify", "--quiet", `${ref}^{commit}`]).trim();
+        tip = git(root, ["rev-parse", "--verify", "--quiet", `${ref}^{commit}`]).trim();
       } catch {
         continue;
       }
-      if (git(["merge-base", tip, head]).trim() !== head)
+      if (git(root, ["merge-base", tip, head]).trim() !== head)
         throw new Error(
           `${from} is the change itself (its merge base with HEAD is HEAD, which ${ref} does not have). Pass the branch the change goes into.`,
         );
     }
   const before = (/** @type {string} */ path) =>
-    git(["ls-tree", "--name-only", base, "--", path]).trim()
-      ? git(["show", `${base}:${path}`])
+    git(root, ["ls-tree", "--name-only", base, "--", path]).trim()
+      ? git(root, ["show", `${base}:${path}`])
       : null;
   const now = (/** @type {string} */ path) =>
     existsSync(join(root, path)) ? readFileSync(join(root, path), "utf8") : null;
-  const untracked = git(["ls-files", "--others", "--exclude-standard", "-z"])
+  const untracked = git(root, ["ls-files", "--others", "--exclude-standard", "-z"])
     .split("\0")
     .filter(Boolean);
   const configPath = posix.normalize(relative(root, file).split(sep).join("/"));
   const old = before(configPath);
   const config = /** @type {Config | null} */ (old === null ? null : JSON.parse(old));
   const changed = [
-    ...git(["diff", "--name-only", "-z", base]).split("\0").filter(Boolean),
+    ...git(root, ["diff", "--name-only", "-z", base]).split("\0").filter(Boolean),
     ...untracked,
   ];
   const created = [
-    ...git(["diff", "--name-only", "--diff-filter=A", "-z", base]).split("\0").filter(Boolean),
+    ...git(root, ["diff", "--name-only", "--diff-filter=A", "-z", base])
+      .split("\0")
+      .filter(Boolean),
     ...untracked,
   ];
   // Every line the change adds, with its file, as `git diff -U0` prints it, untracked files whole.
   /** @type {Array<{ path: string, text: string }>} */
   const added = [];
   let path = "";
-  for (const l of git(["diff", "-U0", "--no-color", "--no-ext-diff", base]).split("\n")) {
+  for (const l of git(root, ["diff", "-U0", "--no-color", "--no-ext-diff", base]).split("\n")) {
     if (l.startsWith("+++ ")) {
       const p = l.slice(4).replace(/\t$/, "");
       path = (p.startsWith('"') ? JSON.parse(p) : p).replace(/^b\//, "");
@@ -99,7 +95,7 @@ export function atBase(
     if (lstatSync(join(root, p)).isFile())
       for (const text of (now(p) ?? "").split("\n")) added.push({ path: p, text });
   // Tracked files a .gitignore hides, with the line that hides each: Knip skips them though git keeps them.
-  const hiddenPaths = git(["ls-files", "-z", "-ci", "--exclude-standard"])
+  const hiddenPaths = git(root, ["ls-files", "-z", "-ci", "--exclude-standard"])
     .split("\0")
     .filter(Boolean);
   /** @type {Array<{ source: string, line: string, pattern: string, path: string }>} */
@@ -275,16 +271,9 @@ export function installedRelease(dir, ownDir, blobsAt) {
 /** Each path's blob id at a devkit tag, fetched from GitHub into a scratch repository. */
 export function devkitBlobs(/** @type {string} */ tag) {
   const dir = mkdtempSync(join(tmpdir(), "devkit-tag-"));
-  const git = (/** @type {string[]} */ args) =>
-    execFileSync("git", args, {
-      cwd: dir,
-      encoding: "utf8",
-      maxBuffer: BUFFER,
-      stdio: ["ignore", "pipe", "pipe"],
-    });
   try {
-    git(["init", "-q", "--bare"]);
-    git([
+    git(dir, ["init", "-q", "--bare"]);
+    git(dir, [
       "fetch",
       "-q",
       "--depth=1",
@@ -293,7 +282,7 @@ export function devkitBlobs(/** @type {string} */ tag) {
       `refs/tags/${tag}`,
     ]);
     return new Map(
-      git(["ls-tree", "-r", "-z", "FETCH_HEAD"])
+      git(dir, ["ls-tree", "-r", "-z", "FETCH_HEAD"])
         .split("\0")
         .filter(Boolean)
         .map((line) => {

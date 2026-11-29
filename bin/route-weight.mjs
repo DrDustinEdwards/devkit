@@ -227,5 +227,4 @@ function main() {
   if (config.enforce && warnings.length) process.exit(1);
 }
 
-// Run through node_modules/.bin, argv[1] is the link and import.meta.url the file it points to.
 if (isMain(import.meta.url)) main();

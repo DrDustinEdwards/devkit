@@ -4,7 +4,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { bindingFindings, configBindings, parseJsonc } from "../bin/ops-audit/bindings.mjs";
+import { parseJsonc } from "../node/index.mjs";
+import { bindingFindings, configBindings } from "../bin/ops-audit/bindings.mjs";
 import {
   drillFindings,
   explicit404Findings,

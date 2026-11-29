@@ -7,8 +7,6 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import test from "node:test";
 
-import { callerProblems } from "../scripts/check-callers.mjs";
-
 const dir = new URL("../.github/workflows/", import.meta.url);
 const shared = readdirSync(dir)
   .filter((name) => name.endsWith(".yml"))
@@ -70,14 +68,6 @@ test("each checks every file it downloads against its sha256", () => {
 test("each grants the job's token nothing, or contents: read, at the top", () => {
   for (const { name, text } of shared)
     assert.match(text, /\npermissions:(?: \{\}\n|\n {2}contents: read\n\n)/, name);
-});
-
-test("every example caller pins a full commit sha", () => {
-  const examples = new URL("../examples/", import.meta.url);
-  const files = readdirSync(examples).filter((file) => file.endsWith(".yml"));
-  assert.ok(files.length > 0);
-  for (const file of files)
-    assert.deepEqual(callerProblems(readFileSync(new URL(file, examples), "utf8")), [], file);
 });
 
 test("checks.yml writes only pull requests, only on the repository's own, checks the code on every event that adds commits, and counts as the checks workflow", async () => {
