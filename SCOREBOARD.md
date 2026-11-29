@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-11-28 16:10 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-11-29 16:12 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -17,7 +17,7 @@ Newest run 2026-11-28 16:10 UTC. Filled only from the live checks and the verifi
 | 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
-| 10. Charts | ❌ | ✅ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | ❔ | ✅ | +33215 | −9539 |
+| 10. Charts | ❌ | ✅ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | ❌ | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
@@ -144,7 +144,7 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
   - B7: https://prelum.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://prelum.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
   - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 24 KiB
-  - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 24 KiB
+  - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB
   - D4: https://prelum.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 23 KiB
 - ❌ Capsid explorer: site-runtime-speed: 42 errors
   - B7: https://capsid.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -178,7 +178,12 @@ Builder: Complete accessibility and Capsomer components. Verifier: Fresh verifie
 Builder: Complete shared charts. Verifier: Verify backups, repo settings and remaining charts.
 
 - ❌ Package: no verifier has checked the package
-- ❔ Capsid Portal: chart-audit could not measure: G: https://portal.dustinedwards.info/demos/queue could not measure: the browser could not open it: answered 404
+- ❌ Capsid Portal: chart-audit: 24 errors
+  - B2: https://portal.dustinedwards.info/demos/ "Open handoffs" (table): no SVG with scripts off
+  - B2: https://portal.dustinedwards.info/demos/ "Recent threads" (table): no SVG with scripts off
+  - B3: https://portal.dustinedwards.info/demos/ "Open handoffs" (table): 5 text under 12 px, smallest "Handoff" at 11.0 px
+  - B3: https://portal.dustinedwards.info/demos/ "Recent threads" (table): 3 text under 12 px, smallest "Thread" at 11.0 px
+  - C2: https://portal.dustinedwards.info/demos/ "Open handoffs" (table): no source line
 
 ### 11. AI and MCP
 
