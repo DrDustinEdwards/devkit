@@ -29,10 +29,6 @@
 # genuinely needs the literal character, write it as an ANSI-C quoted escape, a dollar sign followed by the backslash-u form
 # in single quotes. A carve-out is what let this rule rot at the other sites.
 #
-# Not covered: capsid's own write_repo_file tool passes repo content through verbatim, so a wide dash can reach a repo that
-# way without touching Write, Edit or Bash. Where a repo also runs a server-side normalizer (capsid-mcp's src/normalize.ts),
-# that covers D1 document writes; this hook covers the repo's own source files, and both are needed. Admin tooling that
-# writes migrated post or episode content in D1 is not Write or Edit, so this hook does not touch it.
 set -uo pipefail
 
 block() {

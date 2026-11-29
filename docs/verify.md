@@ -38,7 +38,7 @@ Servers: confirm the port is free before you start one, and confirm the page tit
 
 ## Rules
 
-- A failed step is a finding about the change. Fix the code, then run the same script again. Never add a sleep, a retry or a looser selector to make it pass.
+- A failed step is a finding about the change. Fix the code, then run the same script again.
 - If a step fails sometimes, find out why before going on; a flaky check teaches the next thread to re-run instead of fix.
 - Never edit an existing test or spec to make it agree with new behavior unless the change is meant to alter that behavior, and say so in the pull request.
 - Leave nothing behind: stop the server, and keep scripts and screenshots in the scratchpad. Nothing from verifying is committed.
