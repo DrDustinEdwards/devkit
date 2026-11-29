@@ -11,7 +11,7 @@ name: pr
 #   5. actionlint and zizmor, only when the change touches .github/ (workflow-audit.yml).
 #   6. The no-bloat ratchet (no-bloat.yml) and 7. the Worker bundle size, one Worker or several (worker-size.yml), from
 #      the caller's own install, and the CSS custom-property gate (bin/css-vars.mjs) where a .css-vars.json is.
-#   8. The automatic reviewer (review.yml) runs in a SECOND job, beside this one. It is the only job that holds
+#   8. The automatic reviewer (review.yml) runs in a SECOND job, after this one passes. It is the only job that holds
 #      `id-token: write` and `checks: write`: the first job installs and builds the caller's code (dependency lifecycle
 #      scripts, a prepare command), and a step that runs such code can read the OIDC request variables of any job that
 #      holds `id-token: write` and mint a token. GitHub's OIDC hardening guide and zizmor's excessive-permissions audit
@@ -351,6 +351,9 @@ jobs:
   # the right check suite, which a check run made with GITHUB_TOKEN is not sure to be, and a skipped job counts as passed.
   review:
     name: Reviewer
+    # After the checks pass, so a push CI rejects is never reviewed; a skipped review counts as passed and the failed
+    # checks already block the merge.
+    needs: checks
     if: ${{ inputs.review && github.event_name == 'pull_request' && github.event.action != 'edited' && !github.event.pull_request.draft && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login != 'renovate[bot]' }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
