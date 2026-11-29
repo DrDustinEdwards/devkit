@@ -1,10 +1,11 @@
-import { execFileSync, spawnSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { devNull, tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { PACKAGES } from "../shared/copies.mjs";
+import { git } from "../git.mjs";
 
 /** @typedef {import("./scan.mjs").Runner} Runner */
 
@@ -211,16 +212,9 @@ export function checkoutProblems(
   sha = process.env.GITHUB_ACTIONS === "true" ? process.env.GITHUB_SHA : undefined,
 ) {
   if (!sha) return [];
-  const git = (/** @type {string[]} */ args) =>
-    execFileSync("git", ["-c", "core.quotePath=false", ...args], {
-      cwd: root,
-      encoding: "utf8",
-      maxBuffer: BUFFER,
-      stdio: ["ignore", "pipe", "pipe"],
-    });
   const fix =
     "Nothing that runs before the check (an install script, the prepare step) may change the checkout: generate into ignored files.";
-  const head = git(["rev-parse", "HEAD"]).trim();
+  const head = git(root, ["rev-parse", "HEAD"]).trim();
   if (head !== sha)
     return [
       `HEAD is ${head.slice(0, 7)}, not ${sha.slice(0, 7)}, the commit this run is for, so the check would count another commit. ${fix}`,
@@ -230,7 +224,7 @@ export function checkoutProblems(
   /** @type {string[]} */
   const out = [];
   // `git ls-files -v`: a lower-case tag is assume-unchanged, S is skip-worktree; git status skips both.
-  const hidden = git(["ls-files", "-v", "-z"])
+  const hidden = git(root, ["ls-files", "-v", "-z"])
     .split("\0")
     .filter((l) => /^(?:[a-z]|S) /.test(l))
     .map((l) => l.slice(2));
@@ -238,7 +232,7 @@ export function checkoutProblems(
     out.push(
       `${list(hidden)} ${hidden.length === 1 ? "is" : "are"} marked assume-unchanged or skip-worktree, so git does not show a change to them. ${fix}`,
     );
-  const changed = git(["status", "--porcelain=v1", "-z", "--untracked-files=no"])
+  const changed = git(root, ["status", "--porcelain=v1", "-z", "--untracked-files=no"])
     .split("\0")
     .filter((l) => /^.. /.test(l))
     .map((l) => l.slice(3));

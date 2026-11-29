@@ -1,4 +1,4 @@
-import { execFileSync, spawnSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
   copyFileSync,
@@ -6,12 +6,13 @@ import {
   mkdirSync,
   mkdtempSync,
   readFileSync,
-  readdirSync,
   rmSync,
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
-import { dirname, isAbsolute, join, relative, resolve } from "node:path";
+import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
+import { walkFiles } from "../../node/index.mjs";
+import { trackedFiles } from "../git.mjs";
 
 const BUFFER = 256 * 1024 * 1024;
 
@@ -98,19 +99,6 @@ export const COPY_ARGS = [
 const PACKAGE_SKIP =
   /(?:^|\/)(?:node_modules|test|tests|__tests__|__mocks__|e2e|fixtures?)\/|\.(?:test|spec)\.[^/]+$|\.min\.[^/]+$|\.d\.[cm]?ts$/;
 
-/** Every file under a directory, as paths relative to it. */
-function walk(/** @type {string} */ dir, prefix = "") {
-  /** @type {string[]} */
-  const out = [];
-  for (const entry of readdirSync(join(dir, prefix), { withFileTypes: true })) {
-    const rel = prefix ? `${prefix}/${entry.name}` : entry.name;
-    if (entry.isDirectory()) {
-      if (entry.name !== "node_modules") out.push(...walk(dir, rel));
-    } else if (entry.isFile()) out.push(rel);
-  }
-  return out;
-}
-
 /**
  * The blocks a repository copied from the shared packages it installs, found by their code, so a copy under a new name is
  * caught on the pull request that adds it and not a day later in the network scan. jscpd reads the repository's tracked
@@ -134,7 +122,9 @@ export function packageCopies(root, paths, packages, run) {
     // "+repo" cannot be a package's repository name, so the two sides never mix.
     for (const path of paths.filter(isSource)) put(join(root, path), `+repo/${path}`);
     for (const { repo, dir } of packages)
-      for (const path of walk(dir))
+      for (const path of walkFiles(dir, { skipDir: (name) => name === "node_modules" }).map((p) =>
+        relative(dir, p).split(sep).join("/"),
+      ))
         if (SOURCE.test(path) && !PACKAGE_SKIP.test(path)) put(join(dir, path), `${repo}/${path}`);
     const config = join(work, "jscpd.json");
     writeFileSync(config, "{}\n");
@@ -169,11 +159,7 @@ export function gather(
   /** @type {string} */ repo,
   /** @type {string} */ dest,
 ) {
-  const tracked = execFileSync("git", ["ls-files", "-z"], {
-    cwd: checkout,
-    encoding: "utf8",
-    maxBuffer: BUFFER,
-  }).split("\0");
+  const tracked = trackedFiles(checkout);
   const files = tracked.filter(isSource);
   /** @type {{ repo: string, path: string, text: string }[]} */
   const code = [];

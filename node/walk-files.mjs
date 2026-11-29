@@ -1,5 +1,3 @@
-// Every file under a directory (from dustinedwards.info's scripts/lib/walk-files.mjs).
-
 import { readdirSync } from "node:fs";
 import { join } from "node:path";
 

@@ -21,7 +21,6 @@
 // code with comments and the insides of strings, templates and regular expressions blanked.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { execFileSync } from "node:child_process";
 import { join, posix } from "node:path";
 import { parseArgs } from "node:util";
 
@@ -29,6 +28,7 @@ import { scan } from "./no-bloat/scan.mjs";
 
 import { appendSummary, escapeAnnotation } from "./annotate.mjs";
 import { isMain } from "../node/index.mjs";
+import { git, trackedFiles } from "./git.mjs";
 const FILES = ["**/*.{js,mjs,cjs,jsx,ts,mts,cts,tsx}"];
 const IGNORE = [
   "**/*.{test,spec}.*",
@@ -131,11 +131,7 @@ function main() {
       process.exit(2);
     }
   }
-  const git = (/** @type {string[]} */ args) =>
-    execFileSync("git", args, { cwd: root, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
-  const paths = git(["ls-files", "-z", "--cached", "--others", "--exclude-standard"])
-    .split("\0")
-    .filter((p) => p && existsSync(join(root, p)));
+  const paths = trackedFiles(root, { untracked: true }).filter((p) => existsSync(join(root, p)));
   const { counts, scanned } = measure(config, paths, (p) => readFileSync(join(root, p), "utf8"));
   if (!scanned) {
     console.log(
@@ -144,7 +140,7 @@ function main() {
     process.exit(2);
   }
   if (values["write-baseline"]) {
-    const measured_at = git(["rev-parse", "--short", "HEAD"]).trim();
+    const measured_at = git(root, ["rev-parse", "--short", "HEAD"]).trim();
     writeFileSync(
       join(root, values.config),
       `${JSON.stringify({ ...config, baseline: { measured_at, ...counts } }, null, 2)}\n`,
@@ -164,5 +160,4 @@ function main() {
   if (errors.length) process.exit(1);
 }
 
-// Run through node_modules/.bin, argv[1] is the link and import.meta.url the file it points to.
 if (isMain(import.meta.url)) main();

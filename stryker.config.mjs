@@ -10,7 +10,7 @@
 // tests fail on the instrumented copy before any mutant runs.
 
 import { spawnSync } from "node:child_process";
-import { fileURLToPath } from "node:url";
+import { isMain } from "./node/is-main.mjs";
 
 /**
  * Each module's bar, in percent: the score it reached, rounded down, so a module only climbs.
@@ -47,7 +47,7 @@ export default {
   thresholds: { high: 90, low: BARS[module], break: BARS[module] },
 };
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta.url)) {
   for (const each of Object.keys(BARS)) {
     const run = spawnSync(
       "npx",

@@ -10,7 +10,7 @@
 // The footer as the connection writes it: a rule, then one italic line linking Claude Code, at the end of the
 // description. Also the "Generated with Claude Code" wording. Read line by line from the end, never with a pattern that
 // spans whitespace: a description of 100,000 spaces took twelve seconds under the single regular expression this was.
-import { pathToFileURL } from "node:url";
+import { isMain } from "../node/is-main.mjs";
 
 const FOOTER_LINE = /^_?(?:🤖\s*)?_?Generated (?:by|with) \[Claude Code\]\([^)]*\)_?$/u;
 const RULE_LINE = /^-{3,}$/;
@@ -93,7 +93,7 @@ async function main() {
   console.log(`${read} pull request(s) read, ${fixed} footer(s) removed`);
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (isMain(import.meta.url)) {
   main().catch((err) => {
     console.error(err instanceof Error ? err.message : String(err));
     process.exit(1);

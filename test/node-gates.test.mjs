@@ -1,14 +1,15 @@
-// devkit-secrets and devkit-destructive, run on planted repositories.
+// devkit-secrets and devkit-destructive, run on planted repositories, and the bins' main guard.
 
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 import { BUILT_IN_SHAPES, shapesIn } from "../bin/secrets.mjs";
+import { isMain } from "../node/index.mjs";
 
 const bin = (/** @type {string} */ name) =>
   fileURLToPath(new URL(`../bin/${name}.mjs`, import.meta.url));
@@ -120,4 +121,24 @@ test("destructive: a destructive intent must call the predicate inside the actio
   const bare = run("destructive", route("// confirmationSatisfied() checked in onClick"));
   assert.equal(bare.status, 1);
   assert.match(bare.out, /x\.tsx:wipe: the confirmation is checked in the ACTION/);
+});
+
+test("isMain: a bin started through a symlink (node_modules/.bin) runs its main; an import does not", () => {
+  const dir = mkdtempSync(join(tmpdir(), "is-main-"));
+  try {
+    const helper = pathToFileURL(join(import.meta.dirname, "..", "node", "index.mjs")).href;
+    writeFileSync(
+      join(dir, "bin.mjs"),
+      `import { isMain } from ${JSON.stringify(helper)};\nconsole.log(isMain(import.meta.url));\n`,
+    );
+    writeFileSync(join(dir, "user.mjs"), `import "./bin.mjs";\n`);
+    symlinkSync(join(dir, "bin.mjs"), join(dir, "link.mjs"));
+    const out = (/** @type {string} */ file) =>
+      spawnSync(process.execPath, [join(dir, file)], { encoding: "utf8" }).stdout.trim();
+    assert.equal(out("link.mjs"), "true");
+    assert.equal(out("user.mjs"), "false");
+    assert.equal(isMain(import.meta.url, ""), false);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

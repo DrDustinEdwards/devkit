@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 // The expand-only migration check. An applied D1 migration is history: the database ran it, and a fresh clone and every
 // restore rebuild the schema from the files as they are. So a migration is never edited, renamed or deleted, and a new
-// one only adds (a table, a column, an index) unless it says why it does more. Moved here from dustinedwards.info's
-// scripts/check-migrations.mjs.
+// one only adds (a table, a column, an index) unless it says why it does more.
 //
 //   npx devkit-migrations <dir>                    check the migrations in <dir> against <dir>/manifest.json
 //   npx devkit-migrations <dir> --write [--force]  record each migration's sha256 in the manifest
@@ -377,5 +376,4 @@ async function main() {
   if (problems.length) process.exit(1);
 }
 
-// Run through node_modules/.bin, argv[1] is the link and import.meta.url the file it points to.
 if (isMain(import.meta.url)) await main();

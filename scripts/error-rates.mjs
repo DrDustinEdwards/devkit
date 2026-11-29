@@ -14,7 +14,7 @@
 // version is worse, a refusal, when it has at least MIN_ERRORS errors and its rate is above twice the old one's and above
 // it by more than a point.
 
-import { pathToFileURL } from "node:url";
+import { isMain } from "../node/is-main.mjs";
 
 const QUERY =
   "query($account: string!, $script: string!, $since: Time!, $until: Time!) { viewer { accounts(filter: { accountTag: $account }) { workersInvocationsAdaptive(limit: 100, filter: { scriptName: $script, datetime_geq: $since, datetime_leq: $until }) { sum { requests errors } dimensions { scriptVersion } } } } }";
@@ -138,4 +138,4 @@ async function main() {
   return 0;
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) process.exitCode = await main();
+if (isMain(import.meta.url)) process.exitCode = await main();

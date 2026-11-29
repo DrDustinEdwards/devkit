@@ -2,8 +2,9 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync, symlinkSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, posix } from "node:path";
-import { blankComments } from "../shared/core.mjs";
+import { parseJsonc } from "../../node/jsonc.mjs";
 import { BUFFER, cleanEnv } from "./tools.mjs";
+import { git } from "../git.mjs";
 
 /** A Knip plugin config in code, which Knip runs in its own process, and the extensions its local imports resolve to. */
 export const CODE_CONFIG = /\.(?:[cm]?[jt]sx?)$/;
@@ -135,16 +136,9 @@ export function pageScripts(inputs, read) {
  */
 export function settledConfigs(root, base, roots, files, knip, runs) {
   if (!roots.length) return [];
-  const git = (/** @type {string[]} */ args) =>
-    execFileSync("git", args, {
-      cwd: root,
-      encoding: "utf8",
-      maxBuffer: BUFFER,
-      stdio: ["ignore", "pipe", "pipe"],
-    });
   const dir = mkdtempSync(join(tmpdir(), "no-bloat-base-"));
   try {
-    git(["worktree", "add", "--detach", "--quiet", dir, base]);
+    git(root, ["worktree", "add", "--detach", "--quiet", dir, base]);
     // The base reads its config against the base's own packages: a change that removes one a config imports would otherwise
     // leave the base unreadable, and none settled. With the same lockfile, this checkout's node_modules is the base's.
     const lock = "package-lock.json";
@@ -161,7 +155,7 @@ export function settledConfigs(root, base, roots, files, knip, runs) {
       });
     else if (existsSync(join(root, "node_modules")))
       symlinkSync(join(root, "node_modules"), join(dir, "node_modules"), "dir");
-    const filesBefore = git(["ls-tree", "-r", "-z", "--name-only", base]).split("\0");
+    const filesBefore = git(root, ["ls-tree", "-r", "-z", "--name-only", base]).split("\0");
     const debug = ["--debug", "--no-exit-code", "--no-progress", "--no-config-hints"];
     const same = new Set(roots);
     for (const args of runs) {
@@ -186,7 +180,7 @@ export function settledConfigs(root, base, roots, files, knip, runs) {
     return [];
   } finally {
     try {
-      git(["worktree", "remove", "--force", dir]);
+      git(root, ["worktree", "remove", "--force", dir]);
     } catch {
       rmSync(dir, { recursive: true, force: true });
     }
@@ -206,7 +200,7 @@ function knipData(read) {
     const text = read(path);
     if (text === null || text === undefined) continue;
     try {
-      return JSON.parse(blankComments(text).replace(/,(\s*[\]}])/g, "$1"));
+      return parseJsonc(text);
     } catch {
       return null;
     }
