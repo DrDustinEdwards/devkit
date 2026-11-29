@@ -7,7 +7,7 @@ name: review
 # HOW. Capsid does the review (capsid src/review.ts, POST /review/run): this job sends only its GitHub Actions OIDC
 # token, and Capsid reads the pull request through its GitHub App (the diff, the description, the Capsid job it names and
 # CLAUDE.md at the base, never the session that wrote it), skips one of only documents, tests or lockfiles and Renovate's,
-# asks DeepSeek V4.1 Flash on Workers AI through the account's AI Gateway, and records the verdict in its audit log.
+# asks Claude Haiku 5.5 (paid from the plan's API credits, capped by its Console workspace), and records the verdict in its audit log.
 # scripts/review-check.mjs then writes it to a check run named "review verdict" on the head commit and to the job
 # summary. Never a comment: comments notify. No secret is stored in any repository.
 #
