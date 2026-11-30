@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-11-29 16:12 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-11-30 20:02 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -15,7 +15,7 @@ Newest run 2026-11-29 16:12 UTC. Filled only from the live checks and the verifi
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
 | 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
-| 8. Running and recovery | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
+| 8. Running and recovery | 🟡 | ✅ | ✅ | ✅ | ❌ | ✅ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | ✅ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | ❌ | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
@@ -101,7 +101,7 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
   - B7: https://dustinedwards.info/writing no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://dustinedwards.info/research/publications no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://dustinedwards.info/contact no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Germomics: site-runtime-speed: 29 errors
+- ❌ Germomics: site-runtime-speed: 31 errors
   - B7: https://germomics.com/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://germomics.com/episodes no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://germomics.com/writing no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -158,6 +158,8 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 Builder: Complete shared running and recovery. Verifier: Verify backups, repo settings and remaining charts.
 
 - 🟡 Package: Built but off: gradual rollout and previews in worker-deploy (no caller turns them on; D4 never compares error rates); goneResponse/renameRedirect unused; no shared redirect table (N5); no drill restores files; R2/R5 still owed; ops-audit exits 0 when its GitHub reads fail and never tests bindings (H5) or the shared 404 page (N6); probe filter misses .zip, .tar.gz, /web.config, /server-status
+- ❌ TXASM: ops-audit: 1 errors
+  - H4: https://txasm.dustin-edwards.workers.dev/health serves 0a281851dafcfd49aac38155df45b77dd8d9c87f, not the branch head 3a7b3a75981dedaa2dbaf229bb8b65776b00209b (https://github.com/DrDustinEdwards/txasm/commit/3a7b3a75981dedaa2dbaf229bb8b65776b00209b), committed 273 minutes ago
 - 🟡 Foxhound: failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 
 ### 9. Accessibility and components
