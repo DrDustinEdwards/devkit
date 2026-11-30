@@ -44,17 +44,17 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 | Claude Code hooks | devkit | devkit claude/hooks, run from .claude/settings.json: a repository's own copy fails (copies) |
 | the nightly dump | d1-dump | d1-dump runCheckedBackup and backupHealth in the app's cron: an app with D1 and no dump fails (features) |
 
-## Prelum 0.69.0 (DrDustinEdwards/prelum)
+## Prelum 0.70.0 (DrDustinEdwards/prelum)
 
-- `.`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`, `rssItem`, `rssDocument`, `atomEntry`, `atomDocument`, `feedItem`, `jsonFeedDocument`, `feedResponse`, `FEED_CONTENT_TYPES`, `pageDates`, `readPageRecord`, `trackPageDates`, `kvPageRecord`, `setPageRenderer`, `trackRenderedPageDates`, `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `SITEMAP_MAX_URLS`, `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`, `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`, `ftsLiteral`, `toMatchExpression`, `fuse`, `staticSearchIndex`, `searchWords`, `staticSearch`, `likePattern`, `parseQuery`, `hasFilters`, `parseSort`, `applySort`, `isPubliclyVisible`, `normalizeZeroResultQuery`, `RRF_K`, `PUBLISHED_STATUS`, `slugify`, `isSlug`, `uniqueSlug`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`, `wordCount`, `readingMinutes`, `excerpt`, `htmlToText`, `isoDuration`, `hasWideDash`, `findWideDashes`, `plural`, `formatCount`, `capitalize`, `titleCase`, `humanize`, `normalizeHex`, `normalizeNewlines`, `mdCell`, `escapeMarkdown`
-- `./xml`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`
-- `./slug`: `slugify`, `isSlug`, `uniqueSlug`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`
+- `.`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`, `rssItem`, `rssDocument`, `atomEntry`, `atomDocument`, `feedItem`, `jsonFeedDocument`, `feedResponse`, `FEED_CONTENT_TYPES`, `pageDates`, `readPageRecord`, `trackPageDates`, `kvPageRecord`, `setPageRenderer`, `trackRenderedPageDates`, `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `readSitemapTree`, `SITEMAP_MAX_URLS`, `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `withMarkdownLink`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`, `pageOfMarkdown`, `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`, `ftsLiteral`, `toMatchExpression`, `fuse`, `staticSearchIndex`, `searchWords`, `staticSearch`, `likePattern`, `parseQuery`, `hasFilters`, `parseSort`, `applySort`, `isPubliclyVisible`, `normalizeZeroResultQuery`, `RRF_K`, `PUBLISHED_STATUS`, `slugify`, `isSlug`, `uniqueSlug`, `foldText`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`, `wordCount`, `readingMinutes`, `excerpt`, `htmlToText`, `isoDuration`, `hasWideDash`, `findWideDashes`, `plural`, `formatCount`, `capitalize`, `titleCase`, `humanize`, `normalizeHex`, `normalizeNewlines`, `mdCell`, `escapeMarkdown`
+- `./xml`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`
+- `./slug`: `slugify`, `isSlug`, `uniqueSlug`, `foldText`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`
 - `./text`: `wordCount`, `readingMinutes`, `excerpt`, `htmlToText`, `isoDuration`, `hasWideDash`, `findWideDashes`, `plural`, `formatCount`, `capitalize`, `titleCase`, `humanize`, `normalizeHex`, `normalizeNewlines`, `mdCell`, `escapeMarkdown`
 - `./feeds`: `rssItem`, `rssDocument`, `atomEntry`, `atomDocument`, `feedItem`, `jsonFeedDocument`, `feedResponse`, `FEED_CONTENT_TYPES`
 - `./lastmod`: `pageDates`, `readPageRecord`, `trackPageDates`, `kvPageRecord`, `setPageRenderer`, `trackRenderedPageDates`
-- `./sitemap`: `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `SITEMAP_MAX_URLS`
+- `./sitemap`: `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `readSitemapTree`, `SITEMAP_MAX_URLS`
 - `./accessibility`: `accessibilityStatement`, `ACCESSIBILITY_PATH`
-- `./llms`: `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`
+- `./llms`: `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `withMarkdownLink`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`, `pageOfMarkdown`
 - `./markdown-copy`: `llmsHeaderOf`, `markdownCopies`, `htmlToMarkdown`
 - `./markdown-files`: `writeMarkdownCopies`, `writeSitemapLastmod`
 - `./frontmatter`: `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`
@@ -88,7 +88,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.184.0 (DrDustinEdwards/site-runtime)
+## site-runtime 0.185.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -142,14 +142,14 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./rate-limit`: `hitRules`, `peekRules`, `secondsLeft`, `assertRules`, `idleDeadline`, `purgeExpired`, `limit`, `limitedResponse`, `mustStop`, `ipKey`, `emailKey`, `matchRule`, `normalizePath`
 - `./rate-limit/durable-object`: `RateLimiter`
 - `./doc-room`: `DocRoom`, `viewerRequest`, `readViewer`, `withinLimit`, `suggestOnly`, `applyComment`, `viewerOf`, `messageBytes`, `DOC_ROOM_VIEWER_HEADER`, `ROLE_RECHECK_MS`, `MAX_SUGGESTION`, `MAX_EDIT`, `MAX_COMMENT`, `MAX_QUOTE`, `MAX_ANCHOR`
-- `./access-login`: `accessSaas`, `newSignIn`, `authorizationUrl`, `forgetKeys`, `remoteKeys`, `verifyJwt`, `verifyIdToken`, `finishSignIn`, `KEYS_MAX_AGE_MS`
+- `./access-login`: `accessSaas`, `newSignIn`, `authorizationUrl`, `forgetKeys`, `remoteKeys`, `verifyJwt`, `verifyIdToken`, `finishSignIn`, `KEYS_MAX_AGE_MS`, `REFETCH_COOLDOWN_MS`
 - `./mcp-login`: `describeRedirect`, `loginHandler`, `isAdminUser`, `CONSENT_STYLE`, `DCR_CALLBACKS`, `allowedRedirects`, `registrationLimited`, `registrationRefusal`
 - `./audit-log`: `correlationId`, `loggedArgs`, `loggedResult`, `exportAuditLog`, `auditLogCheck`, `appendAudit`, `recordAudit`, `auditChainKey`, `verifyAuditChain`, `AUDIT_KEEP_DAYS`, `ToolCallLog`
 - `./mcp-server`: `checkRateLimit`, `refuse`, `unauthorized`, `audienceRefusal`, `mcpOriginRefusal`, `mcpScopes`, `callerName`, `toolScope`, `toolsForGrant`, `authorizeCall`, `toolScopeChallenge`, `invokeTool`, `registerTools`, `outsideResult`, `MCP_PER_MINUTE`, `OUTSIDE_DATA_NOTICE`, `ApiLegError`, `callApi`, `routeMcpEra`, `withMcpHeaders`, `PROBE_METHODS`, `probeDoor`, `probeRefusal`, `mcpCacheHints`, `toolListHash`, `toolListProblems`
 - `./admin-mcp`: `adminMcpJobs`, `adminMcpOrigin`, `adminMcpWorker`, `ADMIN_MCP_OPERATOR_ROUTE`, `ADMIN_MCP_ROUTE`, `ADMIN_MCP_ORIGINS`
 - `./agent-keys`: `bearerToken`, `agentPrincipal`, `agentKeyNames`, `agentScopes`, `agentCaller`, `isProbeKey`, `probeCaller`, `AGENT_KEY_PREFIX`, `PROBE_KEY_SECRET`, `PROBE_PRINCIPAL`
 - `./owner-page`: `respond`, `originOf`, `listOwnerGrants`, `revokeOwnerGrant`, `readAuditLog`, `ownerPage`, `OWNER_PATH`, `OWNER_STYLE`
-- `./access`: `accessIssuer`, `accessKeys`, `accessToken`, `verifyAccessRequest`, `adminRoster`, `adminEmails`, `isAdminEmail`, `isMainAdmin`, `accessAdmin`, `accessSignInUrl`, `safeAdminNext`, `adminIdle`, `withAdminIdle`, `ACCESS_JWT_HEADER`, `ACCESS_COOKIE`, `REFETCH_COOLDOWN_MS`, `ADMIN_IDLE_SECONDS`, `ADMIN_SEEN_COOKIE`, `ACCESS_LOGOUT_PATH`, `BACKGROUND_HEADER`
+- `./access`: `accessIssuer`, `accessKeys`, `accessToken`, `verifyAccessRequest`, `adminRoster`, `adminEmails`, `isAdminEmail`, `isMainAdmin`, `accessAdmin`, `accessSignInUrl`, `safeAdminNext`, `adminIdle`, `withAdminIdle`, `ACCESS_JWT_HEADER`, `ACCESS_COOKIE`, `ADMIN_IDLE_SECONDS`, `ADMIN_SEEN_COOKIE`, `ACCESS_LOGOUT_PATH`, `BACKGROUND_HEADER`
 - `./access-sync`: `postAccessSync`, `CAPSID_ORIGIN`
 - `./members`: `normalizeEmail`, `defineTitles`, `isExpired`, `reviewOpen`, `resolveActor`, `can`, `defaultEndDate`, `checkChange`, `auditRow`, `allowList`, `PRIMARY_OWNER`, `OWNER`, `MANAGE_MEMBERS`, `REVIEW_DAYS`
 - `./prose`: `VOICE_THRESHOLD`, `copiedRuns`, `describeFeature`, `distanceFrom`, `nearestPassages`, `profileOf`, `thresholdFor`, `NOT_JUST`, `OUT_OF_PLACE`, `PATTERNS`, `SIGNS`, `TELLS`, `WRITING_RULES`, `checkProse`, `sentenceSpread`, `voiceExcerpts`, `instructionFor`, `slopScan`
@@ -171,7 +171,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./react-entry`: `reactEntry`, `streamTimeout`, `handleError`
 - `./deferred-scripts`: `routeHydrates`, `bootJson`, `HydrationScripts`, `StreamBuffer`
 - `./hydrate-on-intent`: `isDeferred`, `isHydrated`, `markHydrated`, `hydrateNow`, `hydrateOnIntent`, `HOLDER_ID`, `HYDRATED_ATTRIBUTE`, `HYDRATED_EVENT`, `STREAM_BUFFER`, `STREAM_BUFFER_SCRIPT`
-- `./http`: `clientIp`, `ipBucket`, `isWrite`, `textResponse`, `jsonResponse`, `redirectResponse`, `retryAfterSeconds`, `mediaType`, `acceptedEncoding`, `fetchUntil`, `isWorkerPreview`, `publicOrigin`, `OUTBOUND_TIMEOUT_MS`, `timedFetch`
+- `./http`: `clientIp`, `ipBucket`, `isWrite`, `textResponse`, `jsonResponse`, `redirectResponse`, `retryAfterSeconds`, `mediaType`, `acceptedEncoding`, `probeFetch`, `fetchUntil`, `isWorkerPreview`, `publicOrigin`, `OUTBOUND_TIMEOUT_MS`, `timedFetch`
 - `./sign-in-passkey`: `passkeyUserHandle`, `signalAllAcceptedCredentials`, `signalCurrentUserDetails`, `signalPasskeys`, `signalUnknownCredential`, `signInWithPasskey`, `canOfferPasskey`, `passkeySignIn`
 - `./sign-in-form`: `safeNextPath`, `requestSignInLink`, `signInWithCode`, `signInFormAction`, `startSocialSignIn`, `authHandler`, `SIGN_IN_INTENT`, `ACCOUNT_WORDS`, `DISPOSABLE_EMAIL`, `EMAIL_CHANGE_EXPIRES_IN_SECONDS`, `EMAIL_CHANGE_EXPIRES_IN_WORDS`, `SIGN_IN_WORDS`, `emailLinkWords`, `passkeyErrorWords`, `securityHistoryWords`, `signInErrorWords`, `isDisposableEmail`, `refuseDisposable`, `accountFormAction`, `accountOptions`, `ACCOUNT_INTENTS`
 - `./sign-in-words`: `signInErrorWords`, `passkeyErrorWords`, `emailLinkWords`, `securityHistoryWords`, `EMAIL_CHANGE_EXPIRES_IN_SECONDS`, `EMAIL_CHANGE_EXPIRES_IN_WORDS`, `SIGN_IN_WORDS`, `ACCOUNT_WORDS`, `DISPOSABLE_EMAIL`, `SIGN_IN_EXPIRES_IN_WORDS`, `SIGN_IN_LINK_WORDS`, `UNDELIVERABLE_EMAIL`
@@ -214,14 +214,14 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./testing`: `memoryAdapter`, `memoryLimiter`, `MEMORY_MEDIA_LIMITS`
 - bins: `site-api-live`
 
-## d1-dump 0.18.0 (DrDustinEdwards/d1-dump)
+## d1-dump 0.18.1 (DrDustinEdwards/d1-dump)
 
 - `.`: `COMPLETE_MARKER`, `DEFAULT_PREFIX`, `LATEST_POINTER`, `latestPointerKey`, `SCHEMA_SIDECAR`, `dumpDatabase`, `runIdFor`, `writeCompleteMarker`, `BackupIncomplete`, `CREDENTIAL_COLUMN`, `columnNames`, `credentialProblems`, `runCheckedBackup`, `standardProblems`, `restoreDump`, `DEFAULT_MIN_KEPT`, `DEFAULT_RETENTION`, `DEFAULT_RETENTION_DAYS`, `DEFAULT_STALE_HOURS`, `backupHealth`, `latestDump`, `pruneDumps`, `selectStaleRuns`, `readDumpJson`, `listAllKeys`, `readPlan`, `DEFAULT_KEEP_DELETED_DAYS`, `DEFAULT_MAX_OBJECTS`, `DEFAULT_TIME_BUDGET_MS`, `FILES_COMPLETE`, `FILES_PREFIX`, `SOURCE_ETAG`, `backupFiles`, `filesHealth`, `restoreFiles`, `D1_MAX_STATEMENT_BYTES`, `SCRATCH_PREFIX`, `guardStatements`, `runRestoreDrill`, `scratchName`, `createSiteBackup`
 - bins: `d1-dump`
 
-## devkit 0.69.0 (DrDustinEdwards/devkit)
+## devkit 0.70.0 (DrDustinEdwards/devkit)
 
-- `./node`: `assertFloor`, `createTally`, `walkFiles`, `readDevVar`, `isMain`
+- `./node`: `assertFloor`, `createTally`, `walkFiles`, `readDevVar`, `isMain`, `parseJsonc`
 - `./node/syntax`: `parseSource`, `propertyReads`, `interfaceMembers`, `findAction`, `intentBranches`, `objectConst`, `stringArrayConst`, `propertyValue`, `isLiteralString`, `bindingUses`, `ts`
 - `./github`: `gitBlobSha`, `stubGitHub`, `versionOf`
 - `./network`: `urlOf`, `installFetch`, `refuseNetwork`
@@ -238,7 +238,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - bins: `devkit-a11y`, `devkit-bootstrap`, `devkit-check-trailers`, `devkit-conformance`, `devkit-console`, `devkit-css-vars`, `devkit-db-migrate`, `devkit-declarations`, `devkit-deploy-install`, `devkit-destructive`, `devkit-fetch-fonts`, `devkit-gates`, `devkit-keep-assets`, `devkit-live`, `devkit-migrations`, `devkit-mutation-report`, `devkit-no-bloat`, `devkit-ops-audit`, `devkit-pre-push`, `devkit-route-weight`, `devkit-secrets`, `devkit-shared`, `devkit-size-budget`, `devkit-test-assertions`, `devkit-tokens`, `devkit-verify-deploy`, `devkit-warm`, `devkit-worker-size`
 - Claude Code hooks (`claude/hooks`, run from `.claude/settings.json`, README "The shared Claude Code hooks"): `no-em-dash.sh`, `scoped-git-add.sh`, `pre-push.sh`
 
-## Capsomer 0.164.12 (DrDustinEdwards/capsomer)
+## Capsomer 0.165.0 (DrDustinEdwards/capsomer)
 
 - `./token-check`: `stripCss`, `readDeclarations`, `resolveToken`, `tokenScale`, `rawValues`, `invalidValues`, `fixCss`
 - `./build`: `CAPSOMER_ROOT`, `inlineCss`, `capsomerStylesheet`, `copyFonts`, `minifyCss`, `bundleScript`
@@ -249,7 +249,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./publish-transition`: `transitionsFor`, `PUBLISH_CONFIRMED_INTENT`, `FIRST_PUBLICATION_NOTE`, `DRAFT_BY_INTENT`, `draftForIntent`, `saveInPlaceIntent`, `stateOf`
 - `./confirm-server`: `wordMatches`, `CONFIRM_FIELD`, `REASON_FIELD`, `confirmTyped`
 - `./theme-server`: (no named exports)
-- `./testing`: `THEMES`, `eachTheme`, `visitStates`, `enforceTrustedTypes`, `expectNoAxeViolations`, `expectContrast`, `expectNoOverflow`, `expectShellRenders`
+- `./testing`: `THEMES`, `eachTheme`, `visitStates`, `enforceCsp`, `TRUSTED_TYPES`, `expectNoAxeViolations`, `expectContrast`, `expectNoOverflow`, `expectShellRenders`
 - `./testing/page`: `settled`, `paintedContrast`, `focused`, `nextPost`, `ringContrast`, `countCssRules`, `rowOverflow`, `CHECK_WIDTHS`, `overflowScan`, `shellState`, `headContractProblems`, `runningMotion`, `loadedScripts`
 - `./fonts`: `LOCAL`, `MEASURED`, `fallbackName`, `fallbackFontFace`
 - `./enarratio-theme`: `capsomerTheme`, `capsomerMoreTheme`
@@ -299,7 +299,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./behavior/delta`: `UNCHANGED_BELOW_PCT`, `compareFigures`, `deltaText`
 - `./behavior/detail-panel`: `detailHash`, `detailUrl`, `detailInUrl`, `wireDetail`, `openDetail`, `closeDetail`, `copyFrom`, `enhance`
 - `./behavior/dialog`: `rememberOpener`, `returnFocus`, `isBackdropClick`, `errorText`, `isBusy`, `setDialogBusy`, `NATIVE_LIGHT_DISMISS`, `syncClosedBy`, `isLocked`, `historyHash`, `focusInitial`, `syncScroll`, `wireDialog`, `openDialog`, `closeDialog`, `enhance`
-- `./behavior/dictionary-entry`: `listenLabel`, `wireListen`, `enhance`
+- `./behavior/dictionary-entry`: `listenLabel`, `enhance`
 - `./behavior/disclosure`: `setGroup`, `toggleGroup`, `groupDepth`, `enhanceExpand`, `enhance`
 - `./behavior/document`: `documentAttrs`, `startSite`
 - `./behavior/document-archive`: `groupByCategory`
@@ -320,18 +320,18 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./behavior/generated-file`: `LOCK_MS`, `STALLED_REASON`, `fileState`, `mayStart`, `STATE_WORDS`, `fileMeta`
 - `./behavior/graph`: `smoothPath`, `graphSvg`
 - `./behavior/history-list`: `restoreVersion`, `appendEntries`, `syncPicks`, `enhance`, `wordDelta`, `deltaSign`, `deltaText`, `deltaOf`, `condense`, `stamp`, `dayOf`, `rangeText`, `runTitle`, `pickTwo`, `orderPair`, `compareHref`, `comparePicks`, `messageSummary`, `changeText`, `PICK_NONE`, `PICK_BLOCKED`, `pickedText`, `restoredEntry`, `restoredMessage`, `destinationWord`, `SIGN_GLYPH`, `destinationGlyph`, `destinationTone`, `buildRow`, `buildRun`
-- `./behavior/hooks`: `cn`, `hashId`, `linkable`, `clamp`, `enhanceEach`, `listenInto`, `listText`, `reducedMotion`, `uid`, `readStored`, `writeStored`, `subscribeStored`
+- `./behavior/hooks`: `cn`, `hashId`, `linkable`, `clamp`, `part`, `h`, `oneLine`, `rovingIndex`, `enhanceEach`, `listenInto`, `listText`, `reducedMotion`, `uid`, `readStored`, `writeStored`, `subscribeStored`
 - `./behavior/icons`: `iconAccount`, `iconActivity`, `iconAdd`, `iconAlert`, `iconAntenna`, `iconArrowLeft`, `iconArrowRight`, `iconArrowUpRight`, `iconAssign`, `iconAward`, `iconBanknote`, `iconBell`, `iconBook`, `iconBrake`, `iconBug`, `iconBuilding`, `iconCalendar`, `iconCalendarClock`, `iconCaptions`, `iconCard`, `iconCheck`, `iconChevronDown`, `iconChevronLeft`, `iconChevronRight`, `iconChevronUp`, `iconChevronsLeft`, `iconChevronsRight`, `iconCircle`, `iconClock`, `iconClose`, `iconCloudUpload`, `iconCopy`, `iconCut`, `iconDatabase`, `iconDecide`, `iconDisc`, `iconDna`, `iconDocument`, `iconDownload`, `iconEdit`, `iconExternal`, `iconFastForward`, `iconFileAudio`, `iconFileCheck`, `iconFileUp`, `iconFolder`, `iconGamepad`, `iconGlobe`, `iconGoals`, `iconGraduation`, `iconHeadphones`, `iconHeart`, `iconHome`, `iconIdea`, `iconImageUp`, `iconInfo`, `iconInspect`, `iconKey`, `iconLibrary`, `iconLink`, `iconList`, `iconListChecks`, `iconListOrdered`, `iconListTree`, `iconLock`, `iconMail`, `iconMegaphone`, `iconMenu`, `iconMic`, `iconMoon`, `iconMusic`, `iconMusicNote`, `iconMute`, `iconOverview`, `iconPaste`, `iconPause`, `iconPeople`, `iconPercent`, `iconPhone`, `iconPlay`, `iconPlug`, `iconPodcast`, `iconQueue`, `iconQuote`, `iconRadio`, `iconReceipt`, `iconRefresh`, `iconRepeat`, `iconReset`, `iconRewind`, `iconRoles`, `iconRss`, `iconSave`, `iconScale`, `iconScanSearch`, `iconScroll`, `iconSearch`, `iconSend`, `iconSettings`, `iconShare`, `iconShield`, `iconShieldCheck`, `iconSkipNext`, `iconSliders`, `iconSpinner`, `iconStar`, `iconStats`, `iconStore`, `iconSun`, `iconTag`, `iconTicket`, `iconTimer`, `iconTrash`, `iconTrendingDown`, `iconTrendingUp`, `iconTrophy`, `iconUndo`, `iconUpload`, `iconUser`, `iconUserCheck`, `iconUserPlus`, `iconVolume`, `iconWarning`, `iconWebhook`, `markFacebook`, `markInstagram`, `markLinkedin`, `markX`, `iconSvg`
 - `./behavior/label-color-list`: `COLOR_NAMES`, `COLORS`, `MAX_LABELS`, `MAX_LABEL_LENGTH`, `seriesOf`, `colorLabels`, `labelFor`, `cleanLabels`, `editRows`, `rowsFromForm`
 - `./behavior/lightbox`: `grow`, `openViewer`, `closeViewer`, `enhance`
 - `./behavior/link`: `ABSOLUTE`, `underPath`, `mayPrefetch`
 - `./behavior/listbox`: `createListbox`, `listboxFor`, `enhance`, `TYPEAHEAD_MS`, `emptyText`, `filterCommands`, `groupBy`, `matchesQuery`, `nextTypeahead`, `resultsText`, `step`, `stepEnabled`
 - `./behavior/manual`: `patchDots`, `patchSvg`, `checklistHtml`, `timelineHtml`, `formBoxesHtml`, `leaderIndexHtml`, `cueCardHtml`, `signsHtml`, `handle`, `folioOf`
-- `./behavior/markdown-editor`: `mountMarkdownEditor`, `getMarkdownEditor`, `enhance`, `rovingIndex`, `GLYPH`, `looksLikeUrl`, `filterLinkTargets`, `lineBounds`, `wrapEdit`, `headingEdit`, `footnoteEdit`, `blockEdit`, `slashBlockEdit`, `scaffoldCursor`, `linkEdit`, `defaultImageMarkdown`
+- `./behavior/markdown-editor`: `mountMarkdownEditor`, `getMarkdownEditor`, `enhance`, `GLYPH`, `looksLikeUrl`, `filterLinkTargets`, `lineBounds`, `wrapEdit`, `headingEdit`, `footnoteEdit`, `blockEdit`, `slashBlockEdit`, `scaffoldCursor`, `linkEdit`, `defaultImageMarkdown`
 - `./behavior/media`: `controllerFor`, `attachMedia`, `enhance`, `buildTile`, `recordOf`, `syncTile`, `writeRecord`
 - `./behavior/media-library`: `SORT_DIR`, `dirOf`, `mediaHref`, `withMedia`, `mediaActions`, `inspectorOffers`, `countLine`, `filtered`, `emptyWords`, `uploadRules`, `pickable`, `LENS_WORDS`, `SORT_WORDS`, `KIND_WORDS`, `ORIENTATION_WORDS`, `lensChips`, `folderOf`, `monthOf`, `groupRows`, `readMediaView`, `applyChanges`, `turnMakesCopy`, `oversized`, `licenseEnded`, `filesToOpen`, `dayWords`, `momentWords`
 - `./behavior/mentions-list`: `mentionsHref`, `withMentions`, `currentView`, `mentionActions`, `countLine`, `emptyWords`, `sweepLabel`, `kitMentionsSearch`, `mentionsDataOfKit`
-- `./behavior/menu`: `stepIndex`, `enhance`
+- `./behavior/menu`: `enhance`
 - `./behavior/message`: `newMessage`, `lasting`, `withMessage`, `undoBusy`, `undoFailed`, `undoDone`, `syncTimers`, `resolveFocus`, `isUndoKey`, `currentUndo`, `kindGlyph`, `messageKind`, `say`, `fail`, `dismiss`, `runUndo`, `ensureRegion`, `enhance`
 - `./behavior/meter`: `percent`, `ratio`, `toneFor`, `setBar`, `update`, `enhance`
 - `./behavior/moderation-queue`: `decideRows`, `run`, `setView`, `QUEUE_SHORTCUTS`, `enhance`, `mentionOf`, `refresh`, `syncSelection`, `VIEWS`, `VIEW_LABEL`, `STATE_LABEL`, `ACTIONS`, `ACTION_KEY`, `DELETE_KEY`, `decide`, `actionsFor`, `bulkActionsFor`, `inView`, `countStates`, `summaryText`, `statusOf`, `ACTION_LABEL`, `decidedText`, `undoneText`, `undoAction`, `NO_UNDO_TEXT`, `undoStack`, `sweepLines`, `mentionsWord`, `EMPTY_TITLE`, `statusEl`, `actionButton`
@@ -368,7 +368,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./behavior/share-row`: `SHARE_NAMES`, `shareHref`
 - `./behavior/shell`: `DEFAULT_PREF`, `setRail`, `toggleRail`, `openMore`, `closeMore`, `DENSITY_PREF`, `readDensity`, `applyDensity`, `applyStoredDensity`, `enhance`
 - `./behavior/shortcuts`: `SINGLE_KEYS_PREF`, `SINGLE_KEYS_NOTE`, `SEQUENCE_MS`, `isMac`, `isSingleKey`, `singleKeysOn`, `singleKeysOff`, `setSingleKeys`, `isImeEnter`, `isTyping`, `fire`, `start`, `modifiedShortcutFor`, `stop`, `register`, `registerKey`, `list`, `grouped`, `capName`, `keyCaps`, `keysFragment`, `setSheetOpener`, `enhance`
-- `./behavior/site-header`: `badgeText`, `HOVER_GRACE_MS`, `PHONE_QUERY`, `stepIndex`, `panelItems`, `isOpen`, `closePanels`, `placePanel`, `dismissOutside`, `wirePanel`, `guardForms`, `wireThemeKey`, `SCROLLED_AFTER_PX`, `wireScrolled`, `openSheet`, `closeSheet`, `enhance`, `wireSearchOnDemand`, `searchHtml`, `letterheadHtml`
+- `./behavior/site-header`: `badgeText`, `HOVER_GRACE_MS`, `PHONE_QUERY`, `panelItems`, `isOpen`, `closePanels`, `placePanel`, `dismissOutside`, `wirePanel`, `guardForms`, `wireThemeKey`, `SCROLLED_AFTER_PX`, `wireScrolled`, `openSheet`, `closeSheet`, `enhance`, `wireSearchOnDemand`, `searchHtml`, `letterheadHtml`
 - `./behavior/sortable-list`: `announcer`, `groupOf`, `placeItem`, `placeIn`, `createSortableList`, `enhance`, `DRAG_THRESHOLD`, `moveNode`, `startPointerDrag`, `moveId`, `indexAtPoint`, `locate`, `moveBetween`, `keyMove`, `sortText`, `keyTarget`
 - `./behavior/sse`: `parseEvent`, `takeEvents`, `readSse`, `jsonData`
 - `./behavior/state-hooks`: `newId`, `versionedStore`, `parseVersioned`, `selectionOf`, `sinceOf`
@@ -384,7 +384,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./behavior/time`: `REFRESH_MS`, `parse`, `toMs`, `toMsOrNull`, `calendarDays`, `day`, `relative`, `utc`, `formatDate`, `dateRange`, `zoneName`, `UNREADABLE`, `exactParts`, `exact`, `text`, `serverNow`, `setClock`, `nowFor`, `draw`, `enhance`, `knownZone`, `LATER_HOUR`, `laterUntil`, `SEC`, `MIN`, `HOUR`, `DAY`, `two`, `timecode`, `duration`, `span`, `until`
 - `./behavior/timeline`: `attach`, `enhance`
 - `./behavior/toc`: `MIN_ITEMS`, `linkedHeadings`, `markCurrent`, `attach`, `enhance`
-- `./behavior/toolbar`: `rovingIndex`, `NATIVE_FOCUSGROUP`, `attachToolbar`, `enhance`
+- `./behavior/toolbar`: `NATIVE_FOCUSGROUP`, `attachToolbar`, `enhance`
 - `./behavior/tooltip`: `attach`, `showTip`, `hideTip`, `enhance`, `HIDE_GRACE_MS`, `SHOW_DELAY_MS`, `place`, `supportsAnchor`
 - `./behavior/tree`: `createTree`, `treeFor`, `enhance`, `visibleRows`, `branchIds`, `treeKey`, `findNode`, `findPlace`, `isWithin`, `planMove`, `dropMove`, `zoneAt`, `applyMove`, `reverseMove`, `movedText`, `cannotMoveText`
 - `./behavior/trusted-html`: `trustedHtml`, `setStaticHtml`, `copyChildren`, `markup`, `inertDocument`
