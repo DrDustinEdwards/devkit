@@ -88,7 +88,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.185.0 (DrDustinEdwards/site-runtime)
+## site-runtime 0.186.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -135,6 +135,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./apple-secret`: `appleClientSecret`
 - `./email`: `isEmail`, `isRecipientSuppressed`, `redact`, `sendEmail`, `RECIPIENT_SUPPRESSED`, `EmailNotSent`
 - `./compare`: `safeEqual`
+- `./business`: `BUSINESS_ADDRESS`
 - `./money`: `currencyExponent`, `currencyDigits`, `toMajorUnits`, `fromMajorUnits`, `formatMoney`, `formatMoneyShort`, `moneyInputValue`, `parseMoneyInput`
 - `./check`: `checkSecurityHeaders`, `failures`, `checkSecurityTxt`, `declined`, `parsePolicy`
 - `./sites`: `siteEntry`, `siteForOrigin`, `siteOverrides`, `bsw`, `capsid`, `capsidMcp`, `capsidPortal`, `capsomer`, `carrel`, `carrelDesk`, `carrelMcp`, `dustinedwardsInfo`, `dustinedwardsMcp`, `enarratio`, `foxhound`, `foxhoundMcp`, `foxing`, `foxingMcp`, `germomics`, `julieedwardsInfo`, `prelum`, `txasm`, `SITES`, `PASSKEY_OVERRIDES`, `permissionsAllowingSelf`
