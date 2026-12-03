@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.70.1
+
+### Patch Changes
+
+- Renovate automerge runs at any time (`automergeSchedule`), so a green pull request no longer waits for the next Monday run.
+
 ## 0.70.0
 
 ### Minor Changes
