@@ -35,7 +35,7 @@ jobs:
     uses: ./.github/workflows/pr.yml
     with:
       install: npm ci && mkdir -p node_modules/@dustinedwards && ln -sfn ../.. node_modules/@dustinedwards/devkit
-      worker-size: false
+      deploy-install: false
       dependencies: false
       workflow-audit: false
       # Capsid admits a review only from devkit's review.yml (capsid src/review.ts, REVIEW_WORKFLOW), so review-self.yml

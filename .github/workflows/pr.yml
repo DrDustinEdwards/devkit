@@ -9,8 +9,8 @@ name: pr
 #   2. The trailer check and 3. the shared-code check (checks.yml).
 #   4. OSV-Scanner in pull request mode: only a vulnerability the change adds fails (dependencies.yml).
 #   5. actionlint and zizmor, only when the change touches .github/ (workflow-audit.yml).
-#   6. The no-bloat ratchet (no-bloat.yml) and 7. the Worker bundle size, one Worker or several (worker-size.yml), from
-#      the caller's own install, and the CSS custom-property gate (bin/css-vars.mjs) where a .css-vars.json is.
+#   6. The no-bloat ratchet (no-bloat.yml), from the caller's own install, 7. the deploy install (a clean install and
+#      build the way worker-deploy.yml installs), and the CSS custom-property gate (bin/css-vars.mjs) where a .css-vars.json is.
 #   8. The automatic reviewer (review.yml) runs in a SECOND job, after this one passes. It is the only job that holds
 #      `id-token: write` and `checks: write`: the first job installs and builds the caller's code (dependency lifecycle
 #      scripts, a prepare command), and a step that runs such code can read the OIDC request variables of any job that
@@ -23,8 +23,8 @@ name: pr
 # lists each check's outcome and fails the job if any failed. The steps are composite actions in .github/actions/, the one
 # copy the standalone workflows above run too, read from devkit at the commit the caller pinned (job.workflow_sha).
 #
-# INPUTS TURN OFF WHAT A REPOSITORY DOES NOT HAVE: `node: false` for one with nothing to install (no no-bloat, no Worker
-# size, no css-vars), `worker-size: false` for one with no Worker, `no-bloat: false` for a private one (it runs no-bloat weekly).
+# INPUTS TURN OFF WHAT A REPOSITORY DOES NOT HAVE: `node: false` for one with nothing to install (no no-bloat, no deploy
+# install, no css-vars), `deploy-install: false` for one with no Worker, `no-bloat: false` for a private one (it runs no-bloat weekly).
 # devkit-shared reads those inputs: a call of this workflow counts as each check it leaves on.
 #
 # THE CHECK NAME. The job is named "Repo checks", so a caller whose job id is `checks` (examples/pr-caller.yml) reports
@@ -34,7 +34,7 @@ name: pr
 # so a footer-only run under another name left the required check "expected" and blocked the merge, and a
 # footer-only run under the same name would put a green over a red. A dispatch (no pull request) runs only the footer
 # strip, under the name "Description footer". The rulesets also require the old workflows' names by name
-# ("no-bloat / No-bloat ratchet", "worker-size / Worker bundle size" and the like): a repository that moves here has them
+# ("no-bloat / No-bloat ratchet" and the like): a repository that moves here has them
 # removed from its ruleset in the same change, since this job's one check now covers them.
 #
 # THE COST of the second job is one more runner per same-repository pull request (not Renovate's, not a draft's), which
@@ -54,7 +54,7 @@ on:
   workflow_call:
     inputs:
       node:
-        description: Set up the caller's Node and install. False for a repository with nothing to install, which turns off no-bloat and worker-size.
+        description: Set up the caller's Node and install. False for a repository with nothing to install, which turns off no-bloat and the deploy install.
         required: false
         type: boolean
         default: true
@@ -88,33 +88,13 @@ on:
         required: false
         type: string
         default: .no-bloat.json
-      worker-size:
-        description: The Worker bundle size budget. False for a repository with no Worker.
-        required: false
-        type: boolean
-        default: true
-      worker-size-prepare:
-        description: Run before the one Worker's dry run, e.g. a build, or copying wrangler.jsonc.example to wrangler.jsonc. Empty for none.
-        required: false
-        type: string
-        default: ""
-      working-directory:
-        description: Where the one Worker's wrangler config lives, relative to the repository root.
-        required: false
-        type: string
-        default: .
-      worker-size-config:
-        description: The one Worker's budget file, relative to working-directory (see bin/worker-size.mjs).
-        required: false
-        type: string
-        default: .worker-size.json
-      workers:
-        description: 'Several Workers, as a JSON array of { "name", "working-directory", "config", "prepare" }, as worker-size.yml takes them. Empty for the one Worker above.'
+      deploy-prepare:
+        description: Run in the deploy install's clean copy after its install, e.g. a build, or copying wrangler.jsonc.example to wrangler.jsonc. Empty for none.
         required: false
         type: string
         default: ""
       deploy-install:
-        description: Install a clean copy the way worker-deploy.yml's default install does (bin/deploy-install.mjs), then run worker-size-prepare there, so a pull request cannot pass while its deploy's install or build would fail. False for a repository that deploys with its own `install:`, or has no Worker.
+        description: Install a clean copy the way worker-deploy.yml's default install does (bin/deploy-install.mjs), then run deploy-prepare there, so a pull request cannot pass while its deploy's install or build would fail. False for a repository that deploys with its own `install:`, or has no Worker.
         required: false
         type: boolean
         default: true
@@ -162,7 +142,7 @@ jobs:
     env:
       CODE: ${{ github.event_name == 'push' || github.event_name == 'merge_group' || github.event_name == 'pull_request' || github.event_name == 'schedule' }}
       FOOTER: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.action != 'synchronize' && github.event.pull_request.head.repo.full_name == github.repository) }}
-      NODE: ${{ inputs.node && (inputs.no-bloat || inputs.worker-size) }}
+      NODE: ${{ inputs.node && (inputs.no-bloat || inputs.deploy-install) }}
       BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha }}
     steps:
       # An empty ref checks out devkit's default branch, so the caller's pin would mean nothing.
@@ -259,9 +239,9 @@ jobs:
       # from the lockfile. The first install above ran every script, so a missing dist/ passed there and failed on deploy.
       - name: Deploy install
         id: deploy-install
-        if: ${{ !cancelled() && steps.install.outcome == 'success' && inputs.deploy-install && inputs.worker-size }}
+        if: ${{ !cancelled() && steps.install.outcome == 'success' && inputs.deploy-install }}
         env:
-          PREPARE: ${{ inputs.worker-size-prepare }}
+          PREPARE: ${{ inputs.deploy-prepare }}
         run: |
           set -euo pipefail
           git -C repo worktree add --detach "$GITHUB_WORKSPACE/deploy-install" HEAD
@@ -290,16 +270,6 @@ jobs:
           ref=${WORKFLOW_REF%%@*}
           node "$GITHUB_WORKSPACE/.devkit/bin/no-bloat.mjs" --inputs-from "$BASE_SHA" "${ref#*/*/}"
 
-      - name: Worker size
-        id: worker-size
-        if: ${{ !cancelled() && steps.install.outcome == 'success' && inputs.worker-size }}
-        uses: ./.devkit/.github/actions/worker-size
-        with:
-          prepare: ${{ inputs.worker-size-prepare }}
-          working-directory: ${{ inputs.working-directory }}
-          config: ${{ inputs.worker-size-config }}
-          workers: ${{ inputs.workers }}
-
       # devkit's own file at the caller's pin, so a repository need not bump its devkit devDependency to get it.
       - name: CSS variables
         id: css-vars
@@ -326,7 +296,6 @@ jobs:
             Deploy-install=${{ steps.deploy-install.outcome }}
             No-bloat=${{ steps.no-bloat.outcome }}
             No-bloat-on=${{ steps.no-bloat-on.outcome }}
-            Worker-size=${{ steps.worker-size.outcome }}
             CSS-variables=${{ steps.css-vars.outcome }}
         run: |
           set -euo pipefail
