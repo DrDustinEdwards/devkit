@@ -2,7 +2,7 @@
 // THE FAST CHECKS A PUSH WOULD FAIL, RUN BEFORE THE PUSH.
 //
 // About three in ten pushes from a thread failed a check that needs only the working tree: an AI trailer or Claude author on a
-// commit, formatting, the no-bloat counts, the shared-code check, the Worker size budget. This runs those on the commits the
+// commit, formatting, the no-bloat counts, the shared-code check. This runs those on the commits the
 // push adds, so the fix comes before the push, not after a CI run.
 //
 //   npx devkit-pre-push                 run the checks against the default branch (origin/HEAD, origin/main, origin/master)
