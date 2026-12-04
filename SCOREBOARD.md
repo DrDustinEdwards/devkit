@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-03 08:18 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-04 15:36 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -11,11 +11,11 @@ Newest run 2026-12-03 08:18 UTC. Filled only from the live checks and the verifi
 | 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
 | 2. Security headers and CSP | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
-| 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ | ❌ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
+| 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
-| 8. Running and recovery | 🟡 | ✅ | ❌ | ✅ | ❌ | ✅ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
+| 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
+| 8. Running and recovery | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | ✅ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | ❌ | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
@@ -60,9 +60,7 @@ Builder: Complete shared writing and rendering. Verifier: Fresh verifier: re-sig
 
 - 🟡 Germomics: prelum-content v0.63.7 (run by hand, 21 Nov 2026): 34 pages, 0 errors, 4 warnings. Two Carrel conformance-probe posts (/carrel-conformance-7e19650b-renamed and /carrel-conformance-30b8b1fe-renamed) are published and listed on /writing, each with an image (/conformance-probe.png) that has no width and height. Test content left on a live site; unpublish them.
 - 🟡 julieedwards.info: prelum-content v0.63.7 (run by hand, 21 Nov 2026): 2 pages, 0 errors, 0 warnings. The repository is not readable from this session; an earlier note says the site has its own section grammar rather than Prelum, and nothing here refutes it.
-- ❌ Foxhound: prelum-content: 2 errors
-  - writing-duplicate-id: https://foxhoundapp.com/features id "Renewal noise filtering" is on 2 elements
-  - writing-duplicate-id: https://foxhoundapp.com/features id "Merchant context" is on 2 elements
+- 🟡 Foxhound: failed on 2026-11-24, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
 - 🟡 Enarratio: prelum-content v0.63.7 (run by hand, 21 Nov 2026): 140 pages, 0 errors, 0 warnings. The repository is not readable from this session, so use of Prelum and the absence of a second renderer are not proven.
 - 🟡 Capsomer: prelum-content v0.63.7 (run by hand, 21 Nov 2026): 200 pages, 0 errors, 0 warnings, but the showcase still renders its doc pages with its own renderer (site/markdown.ts, which uses Prelum only for slugify), so there is a second renderer; it also pins Prelum v0.63.3, behind v0.63.7.
 - 🟡 Prelum specimen: prelum-content v0.63.7 (run by hand, 21 Nov 2026): 2 pages, 0 errors, 1 warning: the specimen renders writing with no data-render-version on its wrapper, so an upgrade cannot be seen.
@@ -107,10 +105,14 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
   - B7: https://germomics.com/writing no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://germomics.com/archive no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://germomics.com/data no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ julieedwards.info: site-runtime-speed: 1 errors
+- ❌ julieedwards.info: site-runtime-speed: 4 errors
+  - B7: https://julieedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
+  - B7: https://julieedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
+  - B7: https://julieedwards.info/privacy no ETag or Last-Modified, so a repeat visit downloads the page again
   - C5: http://www.julieedwards.info/accessibility/ http www page, other slash: 2 redirects (301 http://www.julieedwards.info/accessibility/ &gt; 301 https://julieedwards.info/accessibility/ &gt; 200 https://julieedwards.info/accessibility)
 - 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ BSW: site-runtime-speed: 1 errors
+  - A3: https://bsw.dustin-edwards.workers.dev/ desktop Lighthouse performance 71 (bar 100)
 - ❌ Foxhound: site-runtime-speed: 41 errors
   - B7: https://foxhoundapp.com/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://foxhoundapp.com/pricing no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -128,7 +130,7 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
   - B7: https://carrel.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
   - D4: https://carrel.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 15 KiB
   - D4: https://carrel.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 15 KiB
-- ❌ Enarratio: site-runtime-speed-static: 10 errors
+- ❌ Enarratio: site-runtime-speed-static: 11 errors
   - B7: https://enarratio.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://enarratio.dustinedwards.info/example no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://enarratio.dustinedwards.info/capsomer no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -140,12 +142,12 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
   - B7: https://capsomer.dustinedwards.info/components/not-found-report/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsomer.dustinedwards.info/primitives/data/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsomer.dustinedwards.info/icons/ no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Prelum specimen: site-runtime-speed-static: 6 errors
+- ❌ Prelum specimen: site-runtime-speed-static: 7 errors
   - B7: https://prelum.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://prelum.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
+  - A3: https://prelum.dustinedwards.info/ mobile Lighthouse performance 86 (bar 95)
   - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 24 KiB
   - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB
-  - D4: https://prelum.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 23 KiB
 - ❌ Capsid explorer: site-runtime-speed: 42 errors
   - B7: https://capsid.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsid.dustinedwards.info/systems/ no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -158,10 +160,8 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 Builder: Complete shared running and recovery. Verifier: Verify backups, repo settings and remaining charts.
 
 - 🟡 Package: Built but off: gradual rollout and previews in worker-deploy (no caller turns them on; D4 never compares error rates); goneResponse/renameRedirect unused; no shared redirect table (N5); no drill restores files; R2/R5 still owed; ops-audit exits 0 when its GitHub reads fail and never tests bindings (H5) or the shared 404 page (N6); probe filter misses .zip, .tar.gz, /web.config, /server-status
-- ❌ Germomics: ops-audit: 1 errors
-  - H4: https://germomics.com/health serves c8df13e6b5d2355c33a587075c03f3ea1eef89ba, not the branch head 9d3cae523dbbb29f5e89bd3d631998fdcb251079 (https://github.com/DrDustinEdwards/germomics/commit/9d3cae523dbbb29f5e89bd3d631998fdcb251079), committed 170 minutes ago
-- ❌ TXASM: ops-audit: 1 errors
-  - H4: https://txasm.dustin-edwards.workers.dev/health serves 0a281851dafcfd49aac38155df45b77dd8d9c87f, not the branch head 3a7b3a75981dedaa2dbaf229bb8b65776b00209b (https://github.com/DrDustinEdwards/txasm/commit/3a7b3a75981dedaa2dbaf229bb8b65776b00209b), committed 3890 minutes ago
+- 🟡 Germomics: failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- 🟡 TXASM: failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 
 ### 9. Accessibility and components
