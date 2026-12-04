@@ -107,6 +107,11 @@ test("the range comes from the event, and an event with no commits checks nothin
   );
   assert.equal(rangeFromEvent({ EVENT: "schedule" }), null);
   assert.equal(rangeFromEvent({ EVENT: "workflow_dispatch" }), null);
+  assert.deepEqual(rangeFromEvent({ EVENT: "workflow_dispatch", PR_BASE: "a", PR_HEAD: "b" }), {
+    base: "a",
+    head: "b",
+    authors: true,
+  });
   // Fails closed: a pull_request or push without its shas is an error, not a pass, and so is an event it does not know.
   assert.throws(() => rangeFromEvent({ EVENT: "pull_request", PR_BASE: "a" }));
   assert.throws(() => rangeFromEvent({ EVENT: "push" }));
