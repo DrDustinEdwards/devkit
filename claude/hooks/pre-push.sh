@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # PreToolUse hook on Bash: before a `git push`, runs the fast checks CI would fail the push on (bin/pre-push.mjs): AI trailer
-# or Claude author, formatting, no-bloat, shared code, Worker size. Blocks (exit 2) only on a real finding.
+# or Claude author, formatting, no-bloat, shared code. Blocks (exit 2) only on a real finding.
 #
 # UNLIKE no-em-dash.sh AND scoped-git-add.sh THIS ONE FAILS OPEN. Those two guard a rule; this one saves a CI round trip, and CI
 # still runs every check it runs, so a hook that cannot run (no node, a tool that is not installed, a timeout) must not stall
