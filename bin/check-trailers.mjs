@@ -100,7 +100,9 @@ const NO_COMMITS = new Set(["schedule", "workflow_dispatch", "repository_dispatc
  */
 export function rangeFromEvent(env) {
   const event = env.EVENT ?? "";
-  if (event === "pull_request" || event === "pull_request_target") {
+  // A dispatch on a pull request's branch (pr.yml) is given the branch's merge base and head.
+  const dispatched = event === "workflow_dispatch" && Boolean(env.PR_BASE && env.PR_HEAD);
+  if (event === "pull_request" || event === "pull_request_target" || dispatched) {
     if (!env.PR_BASE || !env.PR_HEAD) throw new Error(`${event} event without PR_BASE and PR_HEAD`);
     return { base: env.PR_BASE, head: env.PR_HEAD, authors: true };
   }

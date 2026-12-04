@@ -9,6 +9,10 @@ inputs:
     description: The caller's checkout, with its full history, relative to the workspace.
     required: false
     default: repo
+  base-sha:
+    description: A dispatched branch's merge base with the default branch, so its commits are checked as a pull request's.
+    required: false
+    default: ""
 
 runs:
   using: composite
@@ -18,8 +22,8 @@ runs:
       working-directory: ${{ inputs.path }}
       env:
         EVENT: ${{ github.event_name }}
-        PR_BASE: ${{ github.event.pull_request.base.sha }}
-        PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        PR_BASE: ${{ github.event.pull_request.base.sha || inputs.base-sha }}
+        PR_HEAD: ${{ github.event.pull_request.head.sha || (inputs.base-sha && github.sha) }}
         PUSH_BEFORE: ${{ github.event.before }}
         PUSH_AFTER: ${{ github.sha }}
       run: |
