@@ -13,9 +13,8 @@
 // problem the push would fail on. A check that could not run (a missing tool, no network, a timeout, no base branch) is
 // printed as skipped and does not block: CI still runs it, and a hook that stalls every push on a flaky tool costs more than
 // it saves. The checks are devkit's own bins, the ones CI runs, so a pass here is a pass there. Each runs only where the
-// repository has it: format:check as a package script, .no-bloat.json, .worker-size.json. A prepare step the caller workflow
-// gives on one line (`no-bloat-prepare:`, `worker-size-prepare:`) runs first; several Workers (`worker-size-workers:` /
-// `workers:`) are left to CI.
+// repository has it: format:check as a package script, .no-bloat.json. A prepare step the caller workflow gives on one line
+// (`no-bloat-prepare:`) runs first.
 
 import { spawn, spawnSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -224,22 +223,6 @@ export async function checks(root) {
   }
   if (typeof pkg.scripts?.["format:check"] === "string")
     job("format", "npm", ["run", "--silent", "format:check"], 2, (r) => r.code === 1);
-  if (existsSync(join(root, ".worker-size.json"))) {
-    const several = callerInput(root, "worker-size-workers") ?? callerInput(root, "workers");
-    const prepare = callerInput(root, "worker-size-prepare");
-    if (several !== undefined) jobs.push(skip("worker size", "several Workers: left to CI"));
-    else if (prepare === null)
-      jobs.push(skip("worker size", "its prepare step spans lines: left to CI"));
-    else
-      job(
-        "worker size",
-        node,
-        [join(BIN, "worker-size.mjs")],
-        8,
-        (r) => /is over the budget/.test(r.out),
-        prepare,
-      );
-  }
   return Promise.all(jobs);
 }
 

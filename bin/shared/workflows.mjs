@@ -20,12 +20,6 @@ export const WORKFLOWS = [
   { name: "dependencies", needed: () => "every repository" },
   // The automatic PR reviewer: advisory, so it costs a repository nothing to call it.
   { name: "review", failsFrom: "0.22.0", needed: () => "every repository" },
-  {
-    name: "worker-size",
-    runs: ["devkit-worker-size"],
-    needed: ({ workers }) =>
-      workers.length ? `a repository with a Worker (${workers.join(", ")})` : null,
-  },
   // Many Workers deploy another way today (Workers Builds, a deploy job of their own), so this one stays a warning.
   {
     name: "worker-deploy",
@@ -188,15 +182,7 @@ function gating(/** @type {string} */ text) {
 }
 
 /** The checks pr.yml runs in its one job; a call of it counts as each one its inputs leave on. */
-const PR_CHECKS = [
-  "checks",
-  "review",
-  "dependencies",
-  "workflow-audit",
-  "no-bloat",
-  "worker-size",
-  "css-vars",
-];
+const PR_CHECKS = ["checks", "review", "dependencies", "workflow-audit", "no-bloat", "css-vars"];
 
 /** The release from which a repository with stylesheets and no css-vars run fails; a warning before it. */
 const CSS_VARS_FAILS_FROM = "0.34.0";
@@ -209,7 +195,7 @@ function onBlock(body) {
 
 /**
  * The checks the repository's calls of pr.yml cover, read from each call's `with:` inputs (a boolean input set to false
- * turns its check off; `node: false` turns off no-bloat, worker-size and css-vars, which run from the install).
+ * turns its check off; `node: false` turns off no-bloat and css-vars, which run from the install).
  * @param {{ file: string, text: string }[]} files @param {boolean} self devkit, which calls it by path
  * @returns {Set<string>}
  */
@@ -226,7 +212,7 @@ function prCovers(files, self) {
     for (const name of PR_CHECKS) {
       const input = name === "checks" ? null : name;
       if (input && off(input)) continue;
-      if (["no-bloat", "worker-size", "css-vars"].includes(name) && off("node")) continue;
+      if (["no-bloat", "css-vars"].includes(name) && off("node")) continue;
       covered.add(name);
     }
   }
