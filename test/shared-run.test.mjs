@@ -297,13 +297,14 @@ test("PLANT: a repository missing the devkit workflows its kinds need is told wh
       "every repository workflow-audit false",
       "every repository dependencies false",
       "every repository review true",
+      "a repository with a Worker (the root) worker-size false",
       "a repository with a Worker (the root) worker-deploy true",
       "a public repository with JavaScript or TypeScript no-bloat true",
       "a shared package other repositories pin bump-consumers false",
     ],
   );
   assert.match(
-    devkit[4].message,
+    devkit[5].message,
     /\(a warning here: only Actions says whether this repository is public\)$/,
   );
 });
@@ -323,16 +324,17 @@ test("PLANT: a pr.yml call counts as each pull request check its inputs leave on
     names(run({ ".github/workflows/checks.yml": pr("      no-bloat-prepare: npm run build\n") })),
     [],
   );
-  // A comment is no input; `review: false` and `node: false` turn checks off.
+  // A comment is no input; `worker-size: false` and `node: false` turn checks off.
   assert.deepEqual(
     names(
       run({
-        ".github/workflows/checks.yml": pr("      # no-bloat: false\n      review: false\n"),
+        ".github/workflows/checks.yml": pr("      # no-bloat: false\n      worker-size: false\n"),
       }),
     ),
-    ["review"],
+    ["worker-size"],
   );
   assert.deepEqual(names(run({ ".github/workflows/checks.yml": pr("      node: false\n") })), [
+    "worker-size",
     "no-bloat",
   ]);
   const twice = run({

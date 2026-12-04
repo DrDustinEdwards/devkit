@@ -44,16 +44,16 @@ test("callerInput reads a one-line value, null for a block, undefined when no wo
         "  checks:",
         "    with:",
         "      no-bloat-prepare: npm run build # why",
-        "      deploy-prepare: |",
+        "      worker-size-prepare: |",
         "        npm ci",
         '      node-version-file: ".nvmrc"',
       ].join("\n"),
     );
     assert.equal(callerInput(dir, "no-bloat-prepare"), "npm run build");
-    assert.equal(callerInput(dir, "deploy-prepare"), null);
+    assert.equal(callerInput(dir, "worker-size-prepare"), null);
     assert.equal(callerInput(dir, "node-version-file"), ".nvmrc");
-    assert.equal(callerInput(dir, "install"), undefined);
-    assert.equal(callerInput(join(dir, "none"), "install"), undefined);
+    assert.equal(callerInput(dir, "workers"), undefined);
+    assert.equal(callerInput(join(dir, "none"), "workers"), undefined);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

@@ -25,6 +25,7 @@ export const BARS = {
   "bin/mutation-report": 84,
   "bin/no-bloat": 86,
   "bin/route-weight": 71,
+  "bin/worker-size": 68,
   "scripts/check-callers": 54,
   "scripts/rollback-guard": 70,
 };

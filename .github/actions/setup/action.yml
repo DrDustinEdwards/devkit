@@ -1,8 +1,8 @@
 name: setup
 description: >-
-  The caller's Node and install, for the checks that run the caller's own copy of a devkit bin (no-bloat, the deploy install).
+  The caller's Node and install, for the checks that run the caller's own copy of a devkit bin (no-bloat, worker-size).
   pnpm is set up from the caller's packageManager field and its store is cached; npm's cache is keyed on the lockfile.
-  One copy for no-bloat.yml and pr.yml.
+  One copy for no-bloat.yml, worker-size.yml and pr.yml.
 
 inputs:
   path:

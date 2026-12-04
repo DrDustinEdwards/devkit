@@ -21,7 +21,7 @@
 //              capsomer/fonts.css: a value the network shares is set once, in Capsomer, never per site;
 //   spelling   British spelling, read by codespell's en-GB to en-US list (American English everywhere);
 //   workflows  a devkit workflow the repository's kinds need and no workflow calls: checks,
-//              workflow-audit and dependencies everywhere, worker-deploy for an app with a wrangler
+//              workflow-audit and dependencies everywhere, worker-size and worker-deploy for an app with a wrangler
 //              config, no-bloat in a public repository with JavaScript or TypeScript, bump-consumers in a shared package,
 //              conformance where an MCP server is (a source file importing site-runtime ./mcp-server or ./mcp-login),
 //              scorecard in a public repository, and devkit-css-vars (pr.yml's css-vars, with a .css-vars.json)
