@@ -1,7 +1,7 @@
-// The bins sites share instead of local scripts: size-budget, tokens, gates, db-migrate and fetch-fonts; and siteScript's build.
+// The bins sites share instead of local scripts: tokens, gates, db-migrate and fetch-fonts; and siteScript's build.
 
 import assert from "node:assert/strict";
-import { createHash, randomBytes } from "node:crypto";
+import { createHash } from "node:crypto";
 import { spawn, spawnSync } from "node:child_process";
 import { createServer } from "node:http";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
@@ -124,56 +124,7 @@ test("fetch-fonts: keeps the subsets asked, reads each face, and refuses a face 
   );
 });
 
-test("size-budget: passes within the limits and fails over one, on a missing build or on a manifest naming a missing file; siteScript's build names its script by content and hashes every island", async () => {
-  const build = (/** @type {number} */ jsBytes) => {
-    const noise = randomBytes(jsBytes).toString("base64");
-    const manifest = {
-      url: "/assets/manifest.js",
-      entry: { module: "/assets/entry.js", imports: [], css: [] },
-      routes: {
-        root: { id: "root", module: "/assets/root.js", imports: [], css: ["/assets/app.css"] },
-        "routes/home": {
-          id: "routes/home",
-          parentId: "root",
-          module: "/assets/home.js",
-          imports: [],
-        },
-      },
-    };
-    return {
-      "build/server/index.mjs": `export const assets = ${JSON.stringify(manifest)};`,
-      "build/client/assets/manifest.js": "m",
-      "build/client/assets/entry.js": noise,
-      "build/client/assets/root.js": "r",
-      "build/client/assets/home.js": "h",
-      "build/client/assets/app.css": "a{}",
-      "build/client/assets/lazy.js": "l",
-    };
-  };
-  const cfg = (/** @type {number} */ js, /** @type {number=} */ total) =>
-    JSON.stringify({
-      initial_js_kb: js,
-      lazy_chunk_kb: 1,
-      css_kb: 1,
-      lazy_css_kb: 1,
-      total_js_kb: total,
-      server: "build/server/index.mjs",
-    });
-  const ok = run("size-budget", [], { ".size-budget.json": cfg(5), ...build(2000) });
-  assert.equal(ok.status, 0, ok.out);
-  assert.match(ok.out, /size-budget: pass/);
-  const over = run("size-budget", [], { ".size-budget.json": cfg(1), ...build(20000) });
-  assert.equal(over.status, 1);
-  assert.match(over.out, /initial JS of routes\/home/);
-  // Every page and chunk together, when the budget sets it.
-  const total = run("size-budget", [], { ".size-budget.json": cfg(5, 1), ...build(2000) });
-  assert.equal(total.status, 1);
-  assert.match(total.out, /all JS is .* over 1\.0 KB/);
-  assert.equal(run("size-budget", [], { ".size-budget.json": cfg(5) }).status, 1);
-  assert.equal(run("size-budget", [], build(10)).status, 1);
-  const { "build/client/assets/home.js": _gone, ...missing } = build(10);
-  assert.equal(run("size-budget", [], { ".size-budget.json": cfg(5), ...missing }).status, 1);
-
+test("siteScript's build names its script by content and hashes every island", async () => {
   // siteScript's build: /site.js is named by its content, and each island and chunk has its integrity in it.
   const dir = mkdtempSync(join(tmpdir(), "site-script-"));
   mkdirSync(join(dir, "islands"));
