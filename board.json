@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T16:19:04.556Z",
+ "as_of": "2026-12-05T19:49:58.039Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -1585,9 +1585,90 @@
      ]
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 8
+     "status": "missing",
+     "reason": "site-runtime-speed: 13 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/award-nominations not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo IAD then IAD"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/newsletters/fall-1991-newsletter not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/newsletters/fall-1988-newsletter not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/awards/charlie-gauntt-award not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/awards/graduate-student-award not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/meetings/spring-2026/abstracts/2 not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo IAD then IAD"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://txasm.dustin-edwards.workers.dev/award-nominations a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://txasm.dustin-edwards.workers.dev/accessibility a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://txasm.dustin-edwards.workers.dev/awards/thomas-s-matney-award a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://txasm.dustin-edwards.workers.dev/meetings/spring-2026/program a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://txasm.dustin-edwards.workers.dev/newsletters/fall-1988-newsletter a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://txasm.dustin-edwards.workers.dev/newsletters/spring-1966-newsletter a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://txasm.dustin-edwards.workers.dev/meetings/spring-2026/abstracts/2 a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "warning",
+       "check": "D1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ no 103 Early Hints before the page: workers.dev never sends Early Hints; the site needs its own domain"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ desktop: no Chrome field data for this page yet"
+      }
+     ]
     },
     "bsw": {
      "status": "partial",
@@ -1596,7 +1677,7 @@
     },
     "foxhound": {
      "status": "missing",
-     "reason": "site-runtime-speed: 41 errors",
+     "reason": "site-runtime-speed: 42 errors",
      "findings": [
       {
        "severity": "error",
@@ -1807,6 +1888,11 @@
        "severity": "warning",
        "check": "A1",
        "detail": "https://foxhoundapp.com/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://foxhoundapp.com/ desktop Lighthouse performance 99 (bar 100)"
       },
       {
        "severity": "warning",
@@ -2123,11 +2209,6 @@
       },
       {
        "severity": "error",
-       "check": "A3",
-       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse performance 91 (bar 95)"
-      },
-      {
-       "severity": "error",
        "check": "D4",
        "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 26 KiB"
       },
@@ -2138,8 +2219,13 @@
       },
       {
        "severity": "error",
+       "check": "A3",
+       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse performance 98 (bar 100)"
+      },
+      {
+       "severity": "error",
        "check": "D4",
-       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 25 KiB"
+       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 26 KiB"
       },
       {
        "severity": "warning",
@@ -2150,7 +2236,7 @@
     },
     "capsomer": {
      "status": "missing",
-     "reason": "site-runtime-speed-static: 40 errors",
+     "reason": "site-runtime-speed-static: 41 errors",
      "findings": [
       {
        "severity": "error",
@@ -2353,6 +2439,11 @@
        "detail": "https://capsomer.dustinedwards.info/components/avatar/ no ETag or Last-Modified, so a repeat visit downloads the page again"
       },
       {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://capsomer.dustinedwards.info/ mobile Lighthouse performance 89 (bar 95)"
+      },
+      {
        "severity": "warning",
        "check": "A1",
        "detail": "https://capsomer.dustinedwards.info/ mobile: no Chrome field data for this page yet"
@@ -2366,7 +2457,7 @@
     },
     "prelum": {
      "status": "missing",
-     "reason": "site-runtime-speed-static: 6 errors",
+     "reason": "site-runtime-speed-static: 7 errors",
      "findings": [
       {
        "severity": "error",
@@ -2392,6 +2483,11 @@
        "severity": "warning",
        "check": "A1",
        "detail": "https://prelum.dustinedwards.info/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse performance 95 (bar 100)"
       },
       {
        "severity": "error",
@@ -2730,15 +2826,13 @@
      "clean_days": 9
     },
     "foxing": {
-     "status": "missing",
-     "reason": "ops-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "H4",
-       "detail": "https://foxing.app/health serves 186e8db472af5f58f93bddd803fbab5690ae31ea, not the branch head 2f9c8801e29f3e060e3445ca9fb64ab5c791416f (https://github.com/DrDustinEdwards/foxing/commit/2f9c8801e29f3e060e3445ca9fb64ab5c791416f), committed 553 minutes ago"
-      }
-     ]
+     "status": "complete",
+     "reason": "devkit-ops-audit (devkit live run --areas 8, by hand, 22 Nov 2026): pass, 0 errors, 0 warnings, 0 not measured, with GitHub read through the session's repository access. /health pass with backup pass; deployed sha read against the branch head. Newest restore-drill run succeeded 22 Nov 2026 12:4x UTC.",
+     "evidence": [
+      "https://foxing.app/health",
+      "https://github.com/DrDustinEdwards/foxing/actions/runs/45023710978"
+     ],
+     "clean_days": 16
     },
     "carrel": {
      "status": "n/a",
