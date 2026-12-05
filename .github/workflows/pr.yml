@@ -6,12 +6,12 @@ name: pr
 # callers, each taking a runner of its own. This workflow runs all of them in one job, with one checkout and one install:
 #
 #   1. The footer strip (pull request opened, reopened or edited; a dispatch fixes every pull request).
-#   2. The trailer check and 3. the shared-code check (checks.yml).
+#   2. The trailer check and 3. the shared-code check.
 #   4. OSV-Scanner in pull request mode: only a vulnerability the change adds fails (dependencies.yml).
 #   5. actionlint and zizmor, only when the change touches .github/ (workflow-audit.yml).
-#   6. The no-bloat ratchet (no-bloat.yml), from the caller's own install, 7. the deploy install (a clean install and
+#   6. The no-bloat ratchet, from the caller's own install, 7. the deploy install (a clean install and
 #      build the way worker-deploy.yml installs), and the CSS custom-property gate (bin/css-vars.mjs) where a .css-vars.json is.
-#   8. The automatic reviewer (review.yml) runs in a SECOND job, after this one passes. It is the only job that holds
+#   8. The automatic reviewer runs in a SECOND job, after this one passes. It is the only job that holds
 #      `id-token: write` and `checks: write`: the first job installs and builds the caller's code (dependency lifecycle
 #      scripts, a prepare command), and a step that runs such code can read the OIDC request variables of any job that
 #      holds `id-token: write` and mint a token. GitHub's OIDC hardening guide and zizmor's excessive-permissions audit
@@ -77,7 +77,7 @@ on:
         type: string
         default: ""
       no-bloat:
-        description: The no-bloat ratchet. False for a private repository, which runs no-bloat.yml weekly instead.
+        description: The no-bloat ratchet.
         required: false
         type: boolean
         default: true
