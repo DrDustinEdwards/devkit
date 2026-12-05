@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.73.0
+
+### Minor Changes
+
+- `devkit-ops-audit --path` can be given more than once: H4 judges the live commit against the newest commit touching any of them, so a Worker that deploys from several directories (Foxing's web app and its packages) is no longer called behind a commit that changed only a CLAUDE.md. The daily scoreboard had failed on that for Foxing.
+- devkit-route-weight has two levels: growth past the baseline always warns; an enforced run fails only on a route over its budget, and never on a `signed_in` route. `routes` gives one route its own budget with a reason. Removed: `devkit-size-budget` (its one user, Capsid's dashboard, is a signed-in page and now only warns).
+- Removed what no repository calls: the `devkit-fetch-fonts` bin (sites load fonts from Capsomer or Fontsource), and the standalone `checks.yml`, `conformance.yml`, `review.yml` and `no-bloat.yml` workflows with their example callers. Every repository runs its pull request checks, the reviewer included, through `pr.yml`; MCP servers run `npx devkit-conformance` in their own CI.
+
 ## 0.72.0
 
 ### Minor Changes
