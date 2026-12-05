@@ -1,8 +1,7 @@
 name: shared
 description: >-
   The shared-code check (bin/shared.mjs), against each shared package at its newest release tag, so a copy is judged
-  against what a bump would give the site. Nothing to install: codespell runs through pipx, which the runner has. One copy
-  for checks.yml and pr.yml.
+  against what a bump would give the site. Nothing to install: codespell runs through pipx, which the runner has.
 
 inputs:
   path:

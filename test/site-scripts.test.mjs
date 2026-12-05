@@ -1,4 +1,4 @@
-// The bins sites share instead of local scripts: tokens, gates, db-migrate and fetch-fonts; and siteScript's build.
+// The bins sites share instead of local scripts: tokens, gates, and db-migrate; and siteScript's build.
 
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -11,7 +11,6 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { plan } from "../bin/db-migrate.mjs";
-import { parseFaces } from "../bin/fetch-fonts.mjs";
 import { countGates } from "../bin/gates.mjs";
 import { testsWithoutAssertions } from "../bin/test-assertions.mjs";
 import { scanContent } from "../bin/tokens.mjs";
@@ -106,22 +105,6 @@ test("db-migrate: local by default, remote only with --remote-confirm, a bare --
   assert.ok("error" in plan(["foxhound", "--remote"]));
   assert.ok("error" in plan([]));
   assert.ok("error" in plan(["a&calc"]));
-});
-
-test("fetch-fonts: keeps the subsets asked, reads each face, and refuses a face missing a field", () => {
-  const face = (/** @type {string} */ subset) =>
-    `/* ${subset} */\n@font-face {\n  font-family: 'Fraunces';\n  font-style: normal;\n  font-weight: 400 600;\n  src: url(https://fonts.gstatic.com/a-${subset}.woff2) format('woff2');\n  unicode-range: U+0000-00FF;\n}\n`;
-  const css = `${face("cyrillic")}${face("latin")}${face("latin-ext")}`;
-  const faces = parseFaces(css, new Set(["latin", "latin-ext"]));
-  assert.deepEqual(
-    faces.map((f) => f.subset),
-    ["latin", "latin-ext"],
-  );
-  assert.equal(faces[0].url, "https://fonts.gstatic.com/a-latin.woff2");
-  assert.throws(
-    () => parseFaces("/* latin */\n@font-face { font-family: 'X'; }", new Set(["latin"])),
-    /no font-weight|no font-style/,
-  );
 });
 
 test("siteScript's build names its script by content and hashes every island", async () => {

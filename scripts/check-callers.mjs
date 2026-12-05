@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // The check a caller of this repository's reusable workflows runs on its own workflow files:
 //
-//   node check-callers.mjs .github/workflows/no-bloat.yml [more files]
+//   node check-callers.mjs .github/workflows/checks.yml [more files]
 //
 // Every `uses:` that names this repository's reusable workflows must end in `@` and a full 40-character commit sha: a branch
 // or a tag moves under a caller without a reviewed change to the caller. `secrets: inherit` is refused too, so a reader can

@@ -1,8 +1,7 @@
 name: trailers
 description: >-
   Refuses an AI trailer on the commits a push, pull request or merge group adds, and on a pull request a commit authored or
-  committed as Claude (bin/check-trailers.mjs). The caller's checkout needs its full history. One copy for checks.yml
-  and pr.yml.
+  committed as Claude (bin/check-trailers.mjs). The caller's checkout needs its full history.
 
 inputs:
   path:

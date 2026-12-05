@@ -70,42 +70,6 @@ test("each grants the job's token nothing, or contents: read, at the top", () =>
     assert.match(text, /\npermissions:(?: \{\}\n|\n {2}contents: read\n\n)/, name);
 });
 
-test("checks.yml writes only pull requests, only on the repository's own, checks the code on every event that adds commits, and counts as the checks workflow", async () => {
-  const { checkWorkflows } = await import("../bin/shared/workflows.mjs");
-  const code = codeOf(readFileSync(new URL("checks.yml", dir), "utf8"));
-  assert.deepEqual(
-    [...code.matchAll(/(\S+): write\b/g)].map((m) => m[1]),
-    ["pull-requests"],
-  );
-  assert.doesNotMatch(code, /secrets|continue-on-error/);
-  assert.match(
-    code,
-    /FOOTER: .*github\.event\.pull_request\.head\.repo\.full_name == github\.repository/,
-  );
-  assert.match(
-    code,
-    /CODE: \$\{\{ github\.event_name == 'push' \|\| github\.event_name == 'merge_group' \|\| \(github\.event_name == 'pull_request' && github\.event\.action != 'edited'\) \}\}/,
-  );
-  for (const action of ["footer", "trailers", "shared"])
-    assert.ok(code.includes(`uses: ./.devkit/.github/actions/${action}\n`), action);
-  const runs = actions.map((a) => a.text).join("\n");
-  for (const run of [
-    'bin/check-trailers.mjs"',
-    'bin/shared.mjs" --from',
-    'scripts/strip-pr-footer.mjs"',
-  ])
-    assert.ok(runs.includes(`node "$GITHUB_ACTION_PATH/../../../${run}`), run);
-  const caller = readFileSync(new URL("../examples/checks-caller.yml", import.meta.url), "utf8");
-  assert.match(caller, /permissions:\n {6}contents: read\n {6}pull-requests: write\n/);
-  const files = { ".github/workflows/checks.yml": caller.replace(/0{40}/, "a".repeat(40)) };
-  const missing = checkWorkflows(
-    { files: Object.keys(files), read: (f) => files[f] },
-    { apps: { ".": "package" } },
-    { self: "prelum", private: false },
-  ).map((f) => f.message);
-  assert.ok(!missing.some((m) => m.includes("devkit's checks.yml")));
-});
-
 test("pr.yml runs each check after any other check failed, and fails at the end if one did", () => {
   const pr = codeOf(readFileSync(new URL("pr.yml", dir), "utf8"));
   const steps = pr
