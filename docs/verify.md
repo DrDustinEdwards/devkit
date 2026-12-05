@@ -34,6 +34,26 @@ Run it from the scratchpad so `fail.png` and `after.png` land there. Drive the w
 
 In a cloud session Chromium is preinstalled. If launch fails with "Executable doesn't exist" because the repo's Playwright build does not match it, set `PW_CHROMIUM=/opt/pw-browsers/chromium` and pass it as `executablePath`. Puppeteer reads `PUPPETEER_EXECUTABLE_PATH`. Never run `playwright install`.
 
+To run a repo's own Playwright spec in a cloud session, point it at the container's Chromium through a wrapper config in the scratchpad, never by editing the repo's config:
+
+```js
+// <scratchpad>/cloud.config.mjs
+const repo = process.env.REPO;
+const { default: base } = await import(`${repo}/playwright.config.ts`);
+const launchOptions = { executablePath: process.env.PW_CHROMIUM };
+export default {
+  ...base,
+  testDir: `${repo}/${base.testDir ?? "."}`,
+  outputDir: `${process.env.OUT}/test-results`,
+  reporter: [["list"]],
+  use: { ...base.use, launchOptions },
+  projects: base.projects.map((p) => ({ ...p, use: { ...p.use, launchOptions } })),
+  webServer: base.webServer && { ...base.webServer, cwd: repo },
+};
+```
+
+Run it from the folder that holds `playwright.config.ts`: `REPO=$PWD OUT=<scratchpad> PW_CHROMIUM=/opt/pw-browsers/chromium npx playwright test -c <scratchpad>/cloud.config.mjs <spec>`.
+
 Servers: confirm the port is free before you start one, and confirm the page title names this app, because a 200 from a port you did not start may be another repo's server. Stop yours by its process id or its port (`--strictPort`), never `pkill` by name.
 
 ## Rules
