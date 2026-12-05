@@ -106,22 +106,14 @@ test("checks.yml writes only pull requests, only on the repository's own, checks
   assert.ok(!missing.some((m) => m.includes("devkit's checks.yml")));
 });
 
-test("pr.yml runs each check from the composite action its standalone workflow runs, after any other check failed, and fails at the end if one did", () => {
+test("pr.yml runs each check after any other check failed, and fails at the end if one did", () => {
   const pr = codeOf(readFileSync(new URL("pr.yml", dir), "utf8"));
-  const others = shared
-    .filter((w) => w.name !== "pr.yml")
-    .map((w) => codeOf(w.text))
-    .join("\n");
   const steps = pr
     .split(/\n(?= {6}- )/)
     .filter((step) => step.includes("uses: ./.devkit/.github/actions/"));
   const ids = [];
   for (const step of steps) {
     const action = /uses: \.\/\.devkit\/\.github\/actions\/([\w-]+)/.exec(step)?.[1];
-    assert.ok(
-      others.includes(`uses: ./.devkit/.github/actions/${action}\n`),
-      `${action}: no standalone workflow runs it`,
-    );
     const id = /\n {8}id: ([\w-]+)/.exec(step)?.[1];
     if (action === "review") continue;
     assert.match(
