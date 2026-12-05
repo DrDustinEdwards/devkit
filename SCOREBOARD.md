@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-04 15:36 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-05 16:19 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -14,10 +14,10 @@ Newest run 2026-12-04 15:36 UTC. Filled only from the live checks and the verifi
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
-| 8. Running and recovery | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
+| 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
+| 8. Running and recovery | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❌ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
-| 10. Charts | ❌ | ✅ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | ❌ | ✅ | +33215 | −9539 |
+| 10. Charts | ❌ | ❌ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | ❌ | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
@@ -111,8 +111,7 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
   - B7: https://julieedwards.info/privacy no ETag or Last-Modified, so a repeat visit downloads the page again
   - C5: http://www.julieedwards.info/accessibility/ http www page, other slash: 2 redirects (301 http://www.julieedwards.info/accessibility/ &gt; 301 https://julieedwards.info/accessibility/ &gt; 200 https://julieedwards.info/accessibility)
 - 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ BSW: site-runtime-speed: 1 errors
-  - A3: https://bsw.dustin-edwards.workers.dev/ desktop Lighthouse performance 71 (bar 100)
+- 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - ❌ Foxhound: site-runtime-speed: 41 errors
   - B7: https://foxhoundapp.com/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://foxhoundapp.com/pricing no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -136,18 +135,18 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
   - B7: https://enarratio.dustinedwards.info/capsomer no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://enarratio.dustinedwards.info/shadcn no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://enarratio.dustinedwards.info/radix no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Capsomer: site-runtime-speed-static: 41 errors
+- ❌ Capsomer: site-runtime-speed-static: 40 errors
   - B7: https://capsomer.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsomer.dustinedwards.info/themes/color/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsomer.dustinedwards.info/components/not-found-report/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsomer.dustinedwards.info/primitives/data/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsomer.dustinedwards.info/icons/ no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Prelum specimen: site-runtime-speed-static: 7 errors
+- ❌ Prelum specimen: site-runtime-speed-static: 6 errors
   - B7: https://prelum.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://prelum.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
-  - A3: https://prelum.dustinedwards.info/ mobile Lighthouse performance 86 (bar 95)
   - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 24 KiB
   - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB
+  - D4: https://prelum.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 23 KiB
 - ❌ Capsid explorer: site-runtime-speed: 42 errors
   - B7: https://capsid.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsid.dustinedwards.info/systems/ no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -163,6 +162,8 @@ Builder: Complete shared running and recovery. Verifier: Verify backups, repo se
 - 🟡 Germomics: failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 TXASM: failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❌ Foxing: ops-audit: 1 errors
+  - H4: https://foxing.app/health serves 186e8db472af5f58f93bddd803fbab5690ae31ea, not the branch head 2f9c8801e29f3e060e3445ca9fb64ab5c791416f (https://github.com/DrDustinEdwards/foxing/commit/2f9c8801e29f3e060e3445ca9fb64ab5c791416f), committed 553 minutes ago
 
 ### 9. Accessibility and components
 
@@ -182,6 +183,8 @@ Builder: Complete accessibility and Capsomer components. Verifier: Fresh verifie
 Builder: Complete shared charts. Verifier: Verify backups, repo settings and remaining charts.
 
 - ❌ Package: no verifier has checked the package
+- ❌ dustinedwards.info: chart-audit: 1 errors
+  - C2: https://dustinedwards.info/writing/site-search-on-d1 "Search latency on dustinedwards.info, 25 requests, November " (bar): no source line
 - ❌ Capsid Portal: chart-audit: 24 errors
   - B2: https://portal.dustinedwards.info/demos/ "Open handoffs" (table): no SVG with scripts off
   - B2: https://portal.dustinedwards.info/demos/ "Recent threads" (table): no SVG with scripts off
