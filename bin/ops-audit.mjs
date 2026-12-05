@@ -58,16 +58,16 @@ export async function main() {
       branch: { type: "string" },
       "drill-workflow": { type: "string" },
       wrangler: { type: "string" },
-      path: { type: "string" },
+      path: { type: "string", multiple: true },
     },
   });
   if (
     !values.origin ||
-    ((values["drill-workflow"] || values.wrangler || values.path) && !values.repo) ||
+    ((values["drill-workflow"] || values.wrangler || values.path?.length) && !values.repo) ||
     (values.repo && !/^[\w.-]+\/[\w.-]+$/.test(values.repo))
   ) {
     console.error(
-      "usage: devkit-ops-audit --origin https://example.com [--from https://preview.example] [--health-path /health] [--repo owner/name [--branch main] [--path dir] [--drill-workflow restore-drill.yml] [--wrangler wrangler.jsonc]]",
+      "usage: devkit-ops-audit --origin https://example.com [--from https://preview.example] [--health-path /health] [--repo owner/name [--branch main] [--path dir ...] [--drill-workflow restore-drill.yml] [--wrangler wrangler.jsonc]]",
     );
     process.exit(2);
   }
@@ -164,16 +164,29 @@ export async function main() {
     } else {
       const branch = values.branch ?? repo.body.default_branch;
       let head;
-      if (values.path) {
-        // The newest commit on the branch that touched the path: a Worker that deploys on its own directory's changes is not behind a commit elsewhere.
-        const list = await github(
-          `/repos/${values.repo}/commits?sha=${encodeURIComponent(branch)}&path=${encodeURIComponent(values.path)}&per_page=1`,
+      if (values.path?.length) {
+        // The newest commit on the branch that touched any of the paths: a Worker that deploys on its own directories'
+        // changes is not behind a commit elsewhere.
+        const lists = await Promise.all(
+          values.path.map((dir) =>
+            github(
+              `/repos/${values.repo}/commits?sha=${encodeURIComponent(branch)}&path=${encodeURIComponent(dir)}&per_page=1`,
+            ),
+          ),
         );
-        head = list.error
-          ? list
-          : list.body[0]
-            ? { body: list.body[0] }
-            : { error: `${values.repo}@${branch} has no commit touching ${values.path}` };
+        const failed = lists.find((list) => list.error);
+        const newest = lists
+          .flatMap((list) => list.body ?? [])
+          .sort(
+            (a, b) => Date.parse(b.commit.committer?.date) - Date.parse(a.commit.committer?.date),
+          )[0];
+        head = failed
+          ? failed
+          : newest
+            ? { body: newest }
+            : {
+                error: `${values.repo}@${branch} has no commit touching ${values.path.join(", ")}`,
+              };
       } else head = await github(`/repos/${values.repo}/commits/${encodeURIComponent(branch)}`);
       if (head.error) {
         unread.push({ item: "H4", url: health.url, reason: head.error });
@@ -181,7 +194,7 @@ export async function main() {
       } else {
         const date = head.body.commit.committer?.date ?? head.body.commit.author?.date;
         say(
-          `branch head: ${values.repo}@${branch}${values.path ? ` (${values.path})` : ""} is ${head.body.sha}, committed ${date}`,
+          `branch head: ${values.repo}@${branch}${values.path?.length ? ` (${values.path.join(", ")})` : ""} is ${head.body.sha}, committed ${date}`,
         );
         if (body && /^[0-9a-f]{7,40}$/i.test(String(body.sha ?? ""))) {
           const behind = !head.body.sha.toLowerCase().startsWith(String(body.sha).toLowerCase());

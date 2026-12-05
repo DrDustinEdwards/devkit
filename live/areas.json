@@ -12,7 +12,10 @@
           "kinds": ["site", "static"],
           "site_args": { "foxing": ["--max-pages", "200"] }
         }
-      ]
+      ],
+      "skip": {
+        "bsw": "a noindex preview on workers.dev: the site tells search engines to ignore every page, so its sitemap, search and share checks wait until it has its own domain"
+      }
     },
     {
       "id": 2,
@@ -150,7 +153,11 @@
               "--drill-workflow",
               "restore-drill.yml",
               "--wrangler",
-              "apps/web/wrangler.jsonc.example"
+              "apps/web/wrangler.jsonc.example",
+              "--path",
+              "apps/web",
+              "--path",
+              "packages"
             ],
             "germomics": [
               "--repo",
