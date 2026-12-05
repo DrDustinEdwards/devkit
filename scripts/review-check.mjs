@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// THE AUTOMATIC PR REVIEWER's runner side (review.yml). Asks Capsid to review this pull request, then writes the
+// THE AUTOMATIC PR REVIEWER's runner side (pr.yml's review job). Asks Capsid to review this pull request, then writes the
 // verdict where people and sessions read it: a check run named "review verdict" on the head commit, and the job summary.
 // Never a comment: comments notify.
 //
