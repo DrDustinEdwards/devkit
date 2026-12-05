@@ -2,7 +2,7 @@ name: no-bloat
 description: >-
   Knip, jscpd and the test count against the caller's committed baseline (bin/no-bloat.mjs, from the caller's own install
   of @dustinedwards/devkit), and on a pull request the lines it adds and removes in the job summary. A pull request's
-  checkout is its merge commit, whose first parent is the base. One copy for no-bloat.yml and pr.yml.
+  checkout is its merge commit, whose first parent is the base. Run by pr.yml.
 
 inputs:
   path:
