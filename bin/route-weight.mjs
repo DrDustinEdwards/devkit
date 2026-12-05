@@ -3,10 +3,13 @@
 // reports, per route that renders a page, the gzip bytes of the JS and CSS a first visit downloads: the client entry and
 // its imports, then every route from root down to this one with its module, imports and stylesheets, each file counted
 // once and gzipped at level 9. Chunks loaded later through import() are not in the manifest and are not counted; nor are
-// fonts and images. A route over the budget, or grown past the baseline, is a ::warning:: line and the run passes, unless
-// the config sets `enforce`: then each is an ::error:: and the run fails (exit 1), and a config with no `budget_bytes`
-// fails too, since an enforced report with no budget would pass anything. A missing build, a manifest naming a file the build lacks, or a config that is not JSON fails (exit 1): a report
-// that read nothing must not look like a clean one. The table goes to the job summary.
+// fonts and images. Two levels (MDN, "Performance budgets"; web.dev, "Performance budgets 101"): a route grown past its
+// baseline is always a ::warning:: line, so growth is seen and planned for without blocking work; a route over its budget
+// is a ::warning:: too, unless the config sets `enforce`: then a route over its budget is an ::error:: and the run fails
+// (exit 1), except a route under one of the `signed_in` prefixes (pages only a signed-in person loads), which still only
+// warns. An enforced config with no `budget_bytes` fails, since it would pass anything. A missing build, a manifest naming
+// a file the build lacks, or a config that is not JSON fails (exit 1): a report that read nothing must not look like a
+// clean one. The table goes to the job summary.
 //
 // A site that hydrates only the routes that ask (`export const handle = { hydrate: true }`, with devkit's siteScript
 // serving /site-<hash>.js to every other page) is read as such when the build has one: a route whose chain declares
@@ -23,14 +26,18 @@
 //   {
 //     "linked_css": true,
 //     "enforce": true,
-//     "budget_bytes": 160000,
+//     "budget_bytes": 170000,
+//     "signed_in": ["routes/admin", "routes/account"],
+//     "routes": { "routes/login": { "budget_bytes": 199100, "reason": "the sign-in widget, already over at the start" } },
 //     "growth": { "ratio": 0.05, "bytes": 1024 },
 //     "baseline": { "measured_at": "abc1234", "routes": { "routes/home": 118230 } }
 //   }
 //
 // `linked_css` also counts a stylesheet the counted JS names by URL (a root that links app.css through `?url`). A route
 // grown past its baseline warns when it grew by more than `growth.ratio` of the baseline and more than `growth.bytes`
-// (defaults 0.05 and 1024).
+// (defaults 0.05 and 1024). `budget_bytes` is the ceiling where a visitor would notice (web.dev's starting point: 170 KB of
+// critical-path resources, compressed); `routes` gives one route its own ceiling, which a feature worth the weight may raise
+// on purpose, with its `reason` in words (three or more). `signed_in` entries are route id prefixes.
 
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -45,6 +52,7 @@ import { isMain } from "../node/index.mjs";
  * @typedef {{ entry: { module: string, imports?: string[], css?: string[] }, routes: Record<string, ManifestRoute> }} Manifest
  * @typedef {{ id: string, path: string, js: number, css: number, total: number }} Row
  * @typedef {{ linked_css?: boolean, enforce?: boolean, budget_bytes?: number, growth?: { ratio?: number, bytes?: number },
+ *   signed_in?: string[], routes?: Record<string, { budget_bytes: number, reason: string }>,
  *   baseline?: { measured_at?: string, routes?: Record<string, number> } }} Config
  */
 
@@ -124,19 +132,32 @@ export function routeWeights(manifest, read, gzip, linkedCss = false, siteScript
 }
 
 /**
- * A warning per route over the budget or grown past its baseline, and each row's baseline total (null when it has none).
+ * The routes over their budget that fail an enforced run (`errors`), the rest as warnings (growth, and a signed-in route or
+ * any route when the run is not enforced over its budget), and each row's baseline total (null when it has none).
  * @param {Row[]} rows
  * @param {Config} config
  */
 export function check(rows, config) {
   const { ratio = 0.05, bytes = 1024 } = config.growth ?? {};
   const base = config.baseline?.routes ?? {};
+  const own = config.routes ?? {};
+  for (const [id, entry] of Object.entries(own))
+    if (
+      !Number.isFinite(entry?.budget_bytes) ||
+      (entry.reason ?? "").trim().split(/\s+/).length < 3
+    )
+      throw new Error(`routes["${id}"] needs a budget_bytes and a reason of three or more words.`);
+  const signedIn = (/** @type {string} */ id) =>
+    (config.signed_in ?? []).some((prefix) => id.startsWith(prefix));
+  /** @type {string[]} */
+  const errors = [];
+  /** @type {string[]} */
   const warnings = [];
   for (const row of rows) {
-    if (config.budget_bytes !== undefined && row.total > config.budget_bytes) {
-      warnings.push(
-        `${row.id} (${row.path}) loads ${row.total} B gzip, over the budget of ${config.budget_bytes} B.`,
-      );
+    const budget = own[row.id]?.budget_bytes ?? config.budget_bytes;
+    if (budget !== undefined && row.total > budget) {
+      const line = `${row.id} (${row.path}) loads ${row.total} B gzip, over the budget of ${budget} B.`;
+      (config.enforce && !signedIn(row.id) ? errors : warnings).push(line);
     }
     const was = base[row.id];
     if (was !== undefined && row.total - was > bytes && row.total - was > was * ratio) {
@@ -145,7 +166,11 @@ export function check(rows, config) {
       );
     }
   }
-  return { warnings, baselineOf: (/** @type {string} */ id) => (id in base ? base[id] : null) };
+  return {
+    errors,
+    warnings,
+    baselineOf: (/** @type {string} */ id) => (id in base ? base[id] : null),
+  };
 }
 
 function main() {
@@ -196,7 +221,13 @@ function main() {
     const names = readdirSync(assets).filter((name) => name.endsWith(ext));
     return `${names.length} ${ext.slice(1).toUpperCase()} files ${names.reduce((n, name) => n + gzip(readFileSync(join(assets, name))), 0)} B`;
   };
-  const { warnings, baselineOf } = check(rows, config);
+  let result;
+  try {
+    result = check(rows, config);
+  } catch (error) {
+    return fail("devkit-route-weight", `${file}: ${/** @type {Error} */ (error).message}`);
+  }
+  const { errors, warnings, baselineOf } = result;
   const measuredAt = config.baseline?.measured_at;
   const table = [
     `### Route weight (gzip bytes, first visit${config.budget_bytes !== undefined ? `, budget ${config.budget_bytes} B` : ""}${measuredAt ? `, baseline ${measuredAt}` : ""})`,
@@ -210,13 +241,13 @@ function main() {
         `| ${r.id} | ${r.path} | ${r.js} | ${r.css} | ${r.total} | ${baselineOf(r.id) ?? (measuredAt ? "new" : "")} |`,
     ),
     "",
-    warnings.length
-      ? warnings.map((w) => `- ${w}`).join("\n")
+    errors.length + warnings.length
+      ? [...errors, ...warnings].map((w) => `- ${w}`).join("\n")
       : "No route is over its budget or grown past its baseline.",
   ].join("\n");
   console.log(table);
-  const level = config.enforce ? "error" : "warning";
-  for (const w of warnings) console.log(`::${level} title=Route weight::${w}`);
+  for (const e of errors) console.log(`::error title=Route weight::${e}`);
+  for (const w of warnings) console.log(`::warning title=Route weight::${w}`);
   appendSummary(table);
   if (config.enforce && config.budget_bytes === undefined) {
     console.log(
@@ -224,7 +255,7 @@ function main() {
     );
     process.exit(1);
   }
-  if (config.enforce && warnings.length) process.exit(1);
+  if (errors.length) process.exit(1);
 }
 
 if (isMain(import.meta.url)) main();
