@@ -128,6 +128,10 @@ export async function main() {
     );
     return 2;
   }
+  if (!/^\d+$/.test(values["max-pages"] ?? "")) {
+    console.error(`devkit-a11y: --max-pages must be a whole number, got "${values["max-pages"]}"`);
+    return 2;
+  }
   const origin = values.origin.replace(/\/$/, "");
   const base = values.from?.replace(/\/$/, "") ?? origin;
   const playwright = load("playwright");

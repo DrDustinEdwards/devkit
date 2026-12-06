@@ -42,7 +42,7 @@ export function chunkedStryker(
   if (chunk && !named[chunk]) {
     throw new Error(`Unknown STRYKER_CHUNK "${chunk}"; one of ${Object.keys(named).join(", ")}`);
   }
-  const name = chunk ?? "mutation";
+  const name = chunk || "mutation";
   return {
     testRunner: "vitest",
     ...(vitestConfig ? { vitest: { configFile: vitestConfig } } : {}),

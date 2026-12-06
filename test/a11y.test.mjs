@@ -224,3 +224,16 @@ test("a page whose scan stopped keeps what it measured, and an annotation carrie
     "::error title=L1::https://a.example.com/%25 x ::error::y",
   );
 });
+
+test("--max-pages that is not a whole number exits 2 before any request", async () => {
+  const { spawnSync } = await import("node:child_process");
+  for (const value of ["abc", "", " ", "-1", "2.5"]) {
+    const run = spawnSync(
+      process.execPath,
+      ["bin/a11y.mjs", "--origin", "https://example.invalid", `--max-pages=${value}`],
+      { encoding: "utf8" },
+    );
+    assert.equal(run.status, 2, `"${value}"`);
+    assert.match(run.stderr, /--max-pages must be a whole number/);
+  }
+});
