@@ -401,6 +401,10 @@ test("the tools are the check's own install at exact versions, and a second lock
     () => checkTools(".", { knip: "knip@6", jscpd: "jscpd@4.3.0" }, "").run("knip", []),
     /tools\.knip is "knip@6", and the check runs only npm's knip at an exact version/,
   );
+  assert.throws(
+    () => checkTools(".", { evil: "evil@1.0.0" }, "").run("knip", []),
+    /tools\.evil names no tool this check runs/,
+  );
   assert.deepEqual(
     lockfileProblems([
       "package-lock.json",
