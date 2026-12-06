@@ -277,6 +277,36 @@ jobs:
           origin=$(node -e 'process.stdout.write(new URL(process.argv[1]).origin)' "$HEALTH_URL")
           node "$GITHUB_WORKSPACE/.devkit/bin/keep-assets.mjs" "$KEEP_DIR" --origin "$origin" --days "$KEEP_DAYS" | tee -a "$GITHUB_STEP_SUMMARY"
 
+      # A GRADUAL ROLLOUT NEEDS AN OLD VERSION THAT CAN STILL READ THE DATABASE. A migration the guard leaves to a person (it
+      # rewrites or deletes rows, drops a column, or says `-- contract:`) is applied before this deploy, and the version still
+      # serving most traffic then answers with errors until the new one takes over. When this push changed such a migration,
+      # the deploy goes out at once (gradual-percent 0). The files come from GitHub's compare of the push, so no history is
+      # fetched; a push with no usable "before" (a new branch) keeps the caller's setting.
+      - name: Choose the rollout
+        id: rollout
+        env:
+          GRADUAL: ${{ inputs.gradual-percent }}
+          BEFORE: ${{ github.event.before }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          percent="$GRADUAL"
+          if [ "$GRADUAL" != "0" ] && [[ "$BEFORE" =~ ^[0-9a-f]{40}$ ]] && [[ ! "$BEFORE" =~ ^0+$ ]]; then
+            files=$(gh api "repos/${REPO}/compare/${BEFORE}...${GITHUB_SHA}" --paginate --jq '.files[] | select(.filename | endswith(".sql")) | select(.status != "removed") | .filename')
+            if [ -n "$files" ]; then
+              # shellcheck disable=SC2086 # one path per line, none with a space
+              if [ "$(cd "$GITHUB_WORKSPACE" && node .devkit/bin/rollout-percent.mjs $files 2>"$RUNNER_TEMP/rollout.why")" = "0" ]; then
+                percent=0
+                {
+                  echo "This push changed a migration a person must apply, so ${GITHUB_SHA} deploys at once, not gradually: the old version cannot read the new data."
+                  sed 's/^/- /' "$RUNNER_TEMP/rollout.why"
+                } >> "$GITHUB_STEP_SUMMARY"
+              fi
+            fi
+          fi
+          echo "percent=${percent}" >> "$GITHUB_OUTPUT"
+
       # GRADUAL (gradual-percent 1 to 99): upload a version, then split traffic between it and the version serving most of
       # it now (`wrangler versions deploy <new>@<p>% <old>@<rest>%`, Cloudflare Docs, "Gradual deployments"). The live gate
       # reads the new version through Cloudflare-Workers-Version-Overrides, and promotes it to 100% once it passes.
@@ -285,7 +315,7 @@ jobs:
         env:
           WORKER: ${{ inputs.worker-name }}
           SHA_VAR: ${{ inputs.sha-var }}
-          GRADUAL: ${{ inputs.gradual-percent }}
+          GRADUAL: ${{ steps.rollout.outputs.percent }}
           GENERATED_SECRETS: ${{ inputs.generated-secrets }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -671,7 +701,16 @@ jobs:
                   ;;
                 *)
                   # The Cloudflare token is here for the analytics reads above, never for the caller's command.
-                  env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID bash -euo pipefail -c "$VERIFY"
+                  # In a gradual rollout every curl in the caller's command reaches the new version, not the split: curl reads
+                  # $CURL_HOME/.curlrc, which holds the override header. (A command that passes -q ignores it; the header is
+                  # also in WORKERS_VERSION_OVERRIDE for a command that sends its own.)
+                  verify_home="$RUNNER_TEMP/verify-curl"
+                  mkdir -p "$verify_home"
+                  : > "$verify_home/.curlrc"
+                  if [ -n "$VERSION_ID" ]; then
+                    printf 'header = "Cloudflare-Workers-Version-Overrides: %s=\\"%s\\""\n' "$WORKER" "$VERSION_ID" > "$verify_home/.curlrc"
+                  fi
+                  CURL_HOME="$verify_home" env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID bash -euo pipefail -c "$VERIFY"
                   code=$?
                   ;;
               esac
