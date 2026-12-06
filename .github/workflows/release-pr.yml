@@ -53,6 +53,7 @@ jobs:
       contents: read
     outputs:
       version: ${{ steps.version.outputs.version }}
+      base: ${{ steps.version.outputs.base }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -82,6 +83,8 @@ jobs:
           npm run --if-present version
           version="$(jq -r .version package.json)"
           echo "version=$version" >> "$GITHUB_OUTPUT"
+          # The commit this release is made from; the open job refuses to apply it to any other.
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           mkdir -p "$RUNNER_TEMP/release"
           git add -A
           git diff --cached --binary > "$RUNNER_TEMP/release/release.patch"
@@ -231,6 +234,7 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           REPO: ${{ github.repository_owner }}/${{ inputs.repository }}
           VERSION: ${{ needs.version.outputs.version }}
+          BASE: ${{ needs.version.outputs.base }}
           BRANCH: release
         run: |
           set -euo pipefail
@@ -241,6 +245,14 @@ jobs:
           email="$(jq -r .id <<< "$user")+${login}@users.noreply.github.com"
           git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" pkg
           cd pkg
+          # The checks above take minutes. If the default branch moved meanwhile (another release merged, a changeset
+          # landed), this patch was made from a commit that is no longer the tip and would not apply, or would release
+          # a version that already shipped. Drop it: the next run starts from the new tip.
+          if [ "$(git rev-parse HEAD)" != "$BASE" ]; then
+            echo "::warning::${REPO}'s default branch moved from ${BASE:0:7} to $(git rev-parse --short HEAD) while Release ${VERSION} was being tested, so no pull request is opened; the next run releases from the new tip."
+            echo "Release ${VERSION} dropped: ${REPO} moved on during the run. The next run releases from the new tip." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           git apply --index "$RUNNER_TEMP/release/release.patch"
           git -c user.name="$name" -c user.email="$email" commit -q -m "Release ${VERSION}"
           git push -q --force origin "HEAD:refs/heads/${BRANCH}"
