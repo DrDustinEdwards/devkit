@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.74.0
+
+### Minor Changes
+
+- access-drift.yml: a `roster-gated` input for an application the site's own roster guards (Carrel's Desk, the lab). Access admits everyone with a login and the site's roster decides, so no admin list or service token is used, and the check fails on a Bypass policy, a rule that is neither a list nor `everyone`, or no `everyone` Allow policy. `admins-url` is optional when it is set. Needs site-runtime-access-drift from the release that has `--roster-gated`.
+- The Node an app runs is checked, and the shared jobs run on the caller's Node. `devkit-shared` has a new `node` check: an app (`"private": true`, not kind `package` in `.shared.json`) must have `engines.node` equal to its `.nvmrc` exactly, both an exact version (a warning until 0.75.0, an error from it; a library keeps a range and is exempt, `"waive": { "node": "why" }` excuses an app). `restore-drill.yml` and `access-drift.yml` default to the caller's `.nvmrc` (`node-version-file`, then `engines.node`) instead of Node 24; `node-version` still overrides. `pr.yml` reads devkit's own Node from `.nvmrc`, now `26.13.1` (devkit is tooling with no `engines`, so the exact pin is the tooling Node only). `worker-deploy.yml` `gradual-minutes` defaults to 10, the ten minutes the docs promised (it was 3). `@types/node` 26.6.11. The Renovate policy text names every repository as a consumer, and `bsw`'s scoreboard run reads its restore drill.
+
+### Patch Changes
+
+- worker-deploy records the gradual rollout's version ids as soon as the split is live and sends all traffic back to the previous version when `triggers deploy` fails, so a failed deploy no longer leaves the split up with the live gate skipped. `devkit-test-assertions` now ignores comments and strings and counts only a call to an assertion name, not a longer name that starts with one. `devkit-verify-deploy` exits 1 when any read that completed was refused, even if another page could not be read.
+- devkit-destructive now sees a delete made through a destructured parameter, `fetch(req, { MEDIA_REVISIONS }) { await MEDIA_REVISIONS.delete(k) }`, which bindingUses read only for `const` and `let` declarations; the alias in a parameter let the no-delete rule pass with a delete in the code.
+- devkit-a11y rejects a `--max-pages` that is not a whole number instead of scanning only the home page and the 404, and a browser that dies while a page's context is opened is recorded as that page's error instead of losing every earlier page's findings. devkit-declarations fails when `tsc` did not run instead of passing. The shared Stryker config treats an empty `STRYKER_CHUNK` as a whole run. The standardSiteApi and standardFiles checks accept a shorthand key such as `standardSiteApi({ indexNow })`.
+- devkit-no-bloat refuses a `tools` entry that names no tool the check runs before it installs anything, where it used to install any `name@x.y.z` and refuse only afterwards. devkit-copies prints a private repository as "a private repository" in its clone error and per-repository counts, as it already did in its findings. README no longer lists files tsconfig checks as "not checked yet" and names the file `JOBS` lives in.
+- no-bloat: moving a caller's `node-version-file` to the standard `.nvmrc` (or dropping the input, since `.nvmrc` is pr.yml's default) is no longer a change to how the check is run, so a repository can join the one Node pin in a single pull request. A move away from `.nvmrc`, or to any other file, is still refused.
+- The OSV-Scanner action's pull request mode no longer passes when the base scan is clean: its awk comparison used `NR == FNR`, which is also true for every line of the head file when the base file is empty, so a pull request that added a vulnerable dependency to a clean base reported nothing. release-pr.yml now fails a consumer check when the candidate does not install in it, instead of running the scripts against the old tree. error-rates.mjs exits 3 when MIN_REQUESTS or MIN_ERRORS is missing, review-check.mjs uses `isMain` like every other script, and ops-audit reports an unreadable GitHub compare as unmeasured rather than as a deploy failure.
+- release-pr.yml: the release patch is made from one commit, and the open job now applies it only to that commit. When the default branch moved during the consumer checks (another release merged), the run is dropped with a warning instead of failing on "patch does not apply".
+
 ## 0.73.0
 
 ### Minor Changes
