@@ -193,6 +193,10 @@ test("callWithKey: a shorthand key counts as passed", async () => {
     callWithKey("standardSiteApi({ indexNow: key })", "standardSiteApi", "indexNow"),
     true,
   );
+  assert.equal(
+    callWithKey("standardSiteApi({ key: indexNow })", "standardSiteApi", "indexNow"),
+    false,
+  );
   assert.equal(callWithKey("standardSiteApi({ other })", "standardSiteApi", "indexNow"), false);
   assert.equal(
     callWithKey("standardSiteApi({ x: { indexNow } })", "standardSiteApi", "indexNow"),
