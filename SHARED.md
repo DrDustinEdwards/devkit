@@ -44,7 +44,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 | Claude Code hooks | devkit | devkit claude/hooks, run from .claude/settings.json: a repository's own copy fails (copies) |
 | the nightly dump | d1-dump | d1-dump runCheckedBackup and backupHealth in the app's cron: an app with D1 and no dump fails (features) |
 
-## Prelum 0.70.2 (DrDustinEdwards/prelum)
+## Prelum 0.70.3 (DrDustinEdwards/prelum)
 
 - `.`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`, `rssItem`, `rssDocument`, `atomEntry`, `atomDocument`, `feedItem`, `jsonFeedDocument`, `feedResponse`, `FEED_CONTENT_TYPES`, `pageDates`, `readPageRecord`, `trackPageDates`, `kvPageRecord`, `setPageRenderer`, `trackRenderedPageDates`, `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `readSitemapTree`, `SITEMAP_MAX_URLS`, `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `withMarkdownLink`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`, `pageOfMarkdown`, `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`, `ftsLiteral`, `toMatchExpression`, `fuse`, `staticSearchIndex`, `searchWords`, `staticSearch`, `likePattern`, `parseQuery`, `hasFilters`, `parseSort`, `applySort`, `isPubliclyVisible`, `normalizeZeroResultQuery`, `RRF_K`, `PUBLISHED_STATUS`, `slugify`, `isSlug`, `uniqueSlug`, `foldText`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`, `wordCount`, `readingMinutes`, `excerpt`, `htmlToText`, `isoDuration`, `hasWideDash`, `findWideDashes`, `plural`, `formatCount`, `capitalize`, `titleCase`, `humanize`, `normalizeHex`, `normalizeNewlines`, `mdCell`, `escapeMarkdown`
 - `./xml`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`
@@ -88,7 +88,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.189.0 (DrDustinEdwards/site-runtime)
+## site-runtime 0.190.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -107,7 +107,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./r2-object`: `retryR2Read`, `contentDisposition`, `attachmentResponse`, `r2ObjectResponse`
 - `./prefetch`: `speculationRules`, `speculationRulesResponse`, `SPECULATION_RULES_PATH`, `NEVER_PREFETCH`, `FILE_EXTENSIONS`
 - `./preload`: `preloads`, `rootStylesheets`, `pageStylesheets`, `withPreloadHeader`
-- `./edge-cache`: `compressUntransformed`, `publicPageHeaders`, `cacheKey`, `settleCacheHeaders`, `stampValidator`, `forRenderer`, `forReader`, `privateRender`, `SHARED_CACHE_CONTROL`, `UNCACHED`, `PRIVATE_PAGE_HEADERS`, `EDGE_CACHE_HEADER`, `TRACKING_PARAMS`, `purgeTags`, `recordPurge`, `purgeCoalesced`, `withPurgePages`, `purgeAfterWrite`, `purgeViaRenderer`, `schedulePurgeHook`, `PAGES_CACHE_TAG`, `PURGE_FAILED_KEY`
+- `./edge-cache`: `compressUntransformed`, `publicPageHeaders`, `cacheKey`, `settleCacheHeaders`, `stampValidator`, `forRenderer`, `forReader`, `privateRender`, `SHARED_CACHE_CONTROL`, `UNCACHED`, `PRIVATE_PAGE_HEADERS`, `EDGE_CACHE_HEADER`, `TRACKING_PARAMS`, `purgeTags`, `recordPurge`, `purgeCoalesced`, `withPurgePages`, `purgeAfterWrite`, `purgeViaRenderer`, `PAGES_CACHE_TAG`, `PURGE_FAILED_KEY`
 - `./server-timing`: `serverTiming`, `timed`, `timedRender`
 - `./embeds`: `permissionsAllowingEmbeds`, `EMBED_FRAME_SOURCES`, `EMBED_FEATURES`
 - `./static-site`: `staticHeaders`, `staticSite`
@@ -165,7 +165,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./sentry`: `repeatedReports`, `sentryOptions`, `withSiteSentry`, `withSentryRequest`, `REPORT_REPEAT_MS`
 - `./redact`: `redact`, `redactText`
 - `./not-found`: `notFoundKey`, `referrerHost`, `recordNotFound`, `countNotFound`, `pruneNotFound`, `pruneNotFoundJob`, `notFoundReport`, `redirectEntry`, `tableRedirect`, `d1Redirects`, `addRedirect`, `removeRedirect`, `listRedirects`, `NOT_FOUND_PATH_MAX`, `NOT_FOUND_MAX_PENDING`, `NOT_FOUND_PROBE`, `NOT_FOUND_SQL`, `NOT_FOUND_UPGRADE_SQL`, `NOT_FOUND_DAILY_ROWS`, `NOT_FOUND_OVERFLOW`, `REDIRECTS_SQL`
-- `./cron`: `runJobs`, `runJobNow`, `runJobTool`, `backupStatusTool`, `operatorJobTools`, `describeRuns`, `runsSucceeded`, `siteApiMaintenanceJob`, `carrelSchedulesJob`, `backupJob`, `CRON_ERROR_MAX`, `CRON_TIMEOUT_MS`, `CRON_SQL`, `CRON_LOG_SQL`, `CRON_SKIPPED`, `CRON_LEASE_MS`, `CRON_RESULT_MAX`, `DAILY_MINUTES`, `CRON_EVENT_WINDOW_MS`, `cronCheck`, `cronFindings`, `cronStates`, `readCronRuns`
+- `./cron`: `runJobs`, `runJobNow`, `runJobTool`, `backupStatusTool`, `operatorJobTools`, `describeRuns`, `runsSucceeded`, `siteApiMaintenanceJob`, `backupJob`, `CRON_ERROR_MAX`, `CRON_TIMEOUT_MS`, `CRON_SQL`, `CRON_LOG_SQL`, `CRON_SKIPPED`, `CRON_LEASE_MS`, `CRON_RESULT_MAX`, `DAILY_MINUTES`, `CRON_EVENT_WINDOW_MS`, `cronCheck`, `cronFindings`, `cronStates`, `readCronRuns`
 - `./signed-in-crawl`: `crawlApp`, `guardedCrawl`, `signedInReport`, `signedInSummary`, `signedInReportResponse`, `SIGNED_IN_CHECK`, `SIGNED_IN_REPORT_PATH`, `SIGNED_IN_MISSING_PATH`
 - `./access-drift`: `parseAdminList`, `accessAllowed`, `accessDrift`, `adminHash`, `adminListResponse`, `fetchAdminList`, `accessDriftHashed`, `ADMIN_LIST_PATH`
 - `./nonce`: `useNonce`, `NonceContext`
@@ -219,7 +219,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `.`: `COMPLETE_MARKER`, `DEFAULT_PREFIX`, `LATEST_POINTER`, `latestPointerKey`, `SCHEMA_SIDECAR`, `dumpDatabase`, `runIdFor`, `writeCompleteMarker`, `BackupIncomplete`, `CREDENTIAL_COLUMN`, `columnNames`, `credentialProblems`, `runCheckedBackup`, `standardProblems`, `restoreDump`, `DEFAULT_MIN_KEPT`, `DEFAULT_RETENTION`, `DEFAULT_RETENTION_DAYS`, `DEFAULT_STALE_HOURS`, `backupHealth`, `latestDump`, `pruneDumps`, `rotatedDump`, `rotationIds`, `selectStaleRuns`, `readDumpJson`, `listAllKeys`, `readPlan`, `DEFAULT_KEEP_DELETED_DAYS`, `DEFAULT_MAX_OBJECTS`, `DEFAULT_TIME_BUDGET_MS`, `FILES_COMPLETE`, `FILES_PREFIX`, `SOURCE_ETAG`, `backupFiles`, `filesHealth`, `restoreFiles`, `D1_MAX_STATEMENT_BYTES`, `SCRATCH_PREFIX`, `guardStatements`, `runRestoreDrill`, `scratchName`, `createSiteBackup`
 - bins: `d1-dump`
 
-## devkit 0.72.0 (DrDustinEdwards/devkit)
+## devkit 0.73.0 (DrDustinEdwards/devkit)
 
 - `./node`: `assertFloor`, `createTally`, `walkFiles`, `readDevVar`, `isMain`, `parseJsonc`
 - `./node/syntax`: `parseSource`, `propertyReads`, `interfaceMembers`, `findAction`, `intentBranches`, `objectConst`, `stringArrayConst`, `propertyValue`, `isLiteralString`, `bindingUses`, `ts`
@@ -235,7 +235,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./vite/native-builtins`: `nativeBuiltins`
 - `./stryker`: `chunkedStryker`
 - `./migration-scan`: `contractions`, `handOnly`, `statements`
-- bins: `devkit-a11y`, `devkit-bootstrap`, `devkit-check-trailers`, `devkit-conformance`, `devkit-console`, `devkit-css-vars`, `devkit-db-migrate`, `devkit-declarations`, `devkit-deploy-install`, `devkit-destructive`, `devkit-fetch-fonts`, `devkit-gates`, `devkit-keep-assets`, `devkit-live`, `devkit-migrations`, `devkit-mutation-report`, `devkit-no-bloat`, `devkit-ops-audit`, `devkit-pre-push`, `devkit-route-weight`, `devkit-secrets`, `devkit-shared`, `devkit-size-budget`, `devkit-test-assertions`, `devkit-tokens`, `devkit-verify-deploy`, `devkit-warm`
+- bins: `devkit-a11y`, `devkit-bootstrap`, `devkit-check-trailers`, `devkit-conformance`, `devkit-console`, `devkit-css-vars`, `devkit-db-migrate`, `devkit-declarations`, `devkit-deploy-install`, `devkit-destructive`, `devkit-gates`, `devkit-keep-assets`, `devkit-live`, `devkit-migrations`, `devkit-mutation-report`, `devkit-no-bloat`, `devkit-ops-audit`, `devkit-pre-push`, `devkit-route-weight`, `devkit-secrets`, `devkit-shared`, `devkit-test-assertions`, `devkit-tokens`, `devkit-verify-deploy`, `devkit-warm`
 - Claude Code hooks (`claude/hooks`, run from `.claude/settings.json`, README "The shared Claude Code hooks"): `no-em-dash.sh`, `scoped-git-add.sh`, `pre-push.sh`
 
 ## Capsomer 0.165.1 (DrDustinEdwards/capsomer)
