@@ -1,7 +1,8 @@
 // What a pull request may not change about how no-bloat counts: classify, reasons, narrowed measures, workflow inputs and Knip config.
 
 import assert from "node:assert/strict";
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
@@ -422,6 +423,18 @@ test("the tools are the check's own install at exact versions, and a second lock
     () => checkTools(".", { knip: "knip@6", jscpd: "jscpd@4.3.0" }, "").run("knip", []),
     /tools\.knip is "knip@6", and the check runs only npm's knip at an exact version/,
   );
+  const installs = () =>
+    readdirSync(tmpdir()).filter((f) => f.startsWith("no-bloat-tools-")).length;
+  const before = installs();
+  assert.throws(
+    () => checkTools(".", { evil: "evil@1.0.0" }, "").run("knip", []),
+    /tools\.evil names no tool this check runs/,
+  );
+  assert.throws(
+    () => checkTools(".", { constructor: "constructor@1.0.0" }, "").run("knip", []),
+    /tools\.constructor names no tool this check runs/,
+  );
+  assert.equal(installs(), before, "a refused name left an install directory behind");
   assert.deepEqual(
     lockfileProblems([
       "package-lock.json",

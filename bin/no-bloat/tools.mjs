@@ -6,6 +6,7 @@ import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { PACKAGES } from "../shared/copies.mjs";
 import { git } from "../git.mjs";
+import { DEFAULT_TOOLS } from "./scan.mjs";
 
 /** @typedef {import("./scan.mjs").Runner} Runner */
 
@@ -50,6 +51,10 @@ export function checkTools(root, tools, given = process.env.DEVKIT_NO_BLOAT_TOOL
   let at = given || undefined;
   const install = () => {
     const specs = [...Object.entries(tools), ["yaml", YAML]];
+    // A name the check does not run is refused before anything is installed: only the three tools and yaml come from npm.
+    const unknown = Object.keys(tools).filter((name) => !Object.hasOwn(DEFAULT_TOOLS, name));
+    if (unknown.length)
+      throw new Error(`tools.${unknown.join(", tools.")} names no tool this check runs`);
     const problems = specs
       .filter(([name, spec]) => !new RegExp(`^${name}@\\d+\\.\\d+\\.\\d+$`).test(spec ?? ""))
       .map(

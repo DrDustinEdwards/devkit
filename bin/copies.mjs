@@ -53,6 +53,8 @@ const OWNER = "DrDustinEdwards";
 
 const PRIVATE = new Set();
 
+const named = (/** @type {string} */ repo) => (PRIVATE.has(repo) ? "a private repository" : repo);
+
 const at = (/** @type {{ repo: string, path: string }} */ p, /** @type {string} */ range = "") =>
   PRIVATE.has(p.repo) ? "a private repository" : `${p.repo}/${p.path}${range}`;
 
@@ -157,13 +159,13 @@ async function main() {
           .split("\n")
           .at(-1);
         console.log(
-          `::error title=devkit-copies::${escapeAnnotation(`could not clone ${repo}: ${why}${token ? " (LIVE_GITHUB_TOKEN needs Contents read on every repository)" : ""}`)}`,
+          `::error title=devkit-copies::${escapeAnnotation(`could not clone ${named(repo)}: ${why}${token ? " (LIVE_GITHUB_TOKEN needs Contents read on every repository)" : ""}`)}`,
         );
         process.exit(2);
       }
     }
     const got = gather(checkout, repo, all);
-    counts.push(`${repo} ${got.count}`);
+    counts.push(`${named(repo)} ${got.count}`);
     whole.push(...got.whole);
     code.push(...got.code);
   }
