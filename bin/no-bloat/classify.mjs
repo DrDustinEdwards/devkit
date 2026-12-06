@@ -199,7 +199,13 @@ export function classify(change, parseYaml = noYaml) {
       // check (a prepare step, the config input) can change what it measures.
       const [was, is] = [change.before(p) ?? "", change.now(p) ?? ""];
       const pinless = (/** @type {string} */ t) => t.replace(DEVKIT_USES, "$1@<pin>");
-      if (pinless(was) !== pinless(is) && RUNS_CHECK.test(`${was}\n${is}`)) workflow.push(p);
+      // A move to the standard Node pin file (`.nvmrc`, or the input dropped for pr.yml's default) is no change of the
+      // workflow: the base's other names for it are read as the standard, and the explicit standard line is not counted.
+      const standardNode = (/** @type {string} */ t) =>
+        t.replace(/^([ \t]*node-version-file:[ \t]*)(["']?)\.nvmrc\2[ \t]*\r?\n/gm, "");
+      const toStandard = (/** @type {string} */ t) =>
+        t.replace(/^([ \t]*node-version-file:[ \t]*)(["']?)\.node-version\2/gm, "$1.nvmrc");
+      if (pinless(standardNode(toStandard(was))) !== pinless(standardNode(is)) && RUNS_CHECK.test(`${was}\n${is}`)) workflow.push(p);
       refused.push(...workflowInputs(p, was, is, parseYaml));
       continue;
     }
