@@ -405,6 +405,10 @@ test("the tools are the check's own install at exact versions, and a second lock
     () => checkTools(".", { evil: "evil@1.0.0" }, "").run("knip", []),
     /tools\.evil names no tool this check runs/,
   );
+  assert.throws(
+    () => checkTools(".", { constructor: "constructor@1.0.0" }, "").run("knip", []),
+    /tools\.constructor names no tool this check runs/,
+  );
   assert.deepEqual(
     lockfileProblems([
       "package-lock.json",

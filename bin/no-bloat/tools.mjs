@@ -52,7 +52,7 @@ export function checkTools(root, tools, given = process.env.DEVKIT_NO_BLOAT_TOOL
   const install = () => {
     const specs = [...Object.entries(tools), ["yaml", YAML]];
     // A name the check does not run is refused before anything is installed: only the three tools and yaml come from npm.
-    const unknown = Object.keys(tools).filter((name) => !(name in DEFAULT_TOOLS));
+    const unknown = Object.keys(tools).filter((name) => !Object.hasOwn(DEFAULT_TOOLS, name));
     if (unknown.length)
       throw new Error(`tools.${unknown.join(", tools.")} names no tool this check runs`);
     const problems = specs
