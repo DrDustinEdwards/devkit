@@ -132,7 +132,10 @@ test("PLANT: the shared Stryker config: a whole run mutates everything; a chunk 
   assert.deepEqual(whole.mutate, ["src/**/*.ts", "!**/*.d.ts"]);
   assert.equal(whole.jsonReporter.fileName, "reports/mutation/mutation.json");
 
-  assert.equal(chunkedStryker(options, { STRYKER_CHUNK: "" }).jsonReporter.fileName, whole.jsonReporter.fileName);
+  assert.equal(
+    chunkedStryker(options, { STRYKER_CHUNK: "" }).jsonReporter.fileName,
+    whole.jsonReporter.fileName,
+  );
 
   const server = chunkedStryker(options, { STRYKER_CHUNK: "server" });
   assert.deepEqual(server.mutate, ["src/server/**/*.ts", "!**/*.d.ts"]);

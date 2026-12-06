@@ -162,7 +162,9 @@ async function main() {
     } catch (error) {
       const failure = /** @type {{ stdout?: string, status?: number | null }} */ (error);
       if (typeof failure.stdout !== "string" || typeof failure.status !== "number") {
-        console.log(`::error::${escapeAnnotation(`declarations: tsc did not run: ${String(error)}`)}`);
+        console.log(
+          `::error::${escapeAnnotation(`declarations: tsc did not run: ${String(error)}`)}`,
+        );
         process.exitCode = 1;
         return;
       }
