@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-05 19:49 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-06 16:18 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -8,16 +8,16 @@ Newest run 2026-12-05 19:49 UTC. Filled only from the live checks and the verifi
 
 | Area | Package | dustinedwards.info | Germomics | julieedwards.info | TXASM | BSW | Foxhound | Foxing | Carrel | Enarratio | Capsomer | Prelum specimen | Capsid explorer | Capsid MCP | Foxhound admin MCP | Dustin Edwards admin MCP | Carrel MCP | Foxing admin MCP | Capsid Portal | Carrel Desk | Lines added | Lines removed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
-| 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | ❌ | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
+| 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
 | 2. Security headers and CSP | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | ❌ | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
+| 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
-| 10. Charts | ❌ | ❌ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | ❌ | ✅ | +33215 | −9539 |
+| 10. Charts | ❌ | ❌ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
@@ -28,8 +28,7 @@ Newest run 2026-12-05 19:49 UTC. Filled only from the live checks and the verifi
 Builder: Share SEO and other key site code. Verifier: Fresh verifier: re-sign of areas 1, 4 and 9.
 
 - 🟡 dustinedwards.info: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (563 pages). Gap: 27 of 204 sitemap URLs have no lastmod (contact, colophon, features and every /systems page).
-- ❌ TXASM: prelum-audit: 1 errors
-  - sitemap-missing: https://txasm.org/privacy an indexable page the site links to is not in the sitemap, so search engines find it only by following links
+- 🟡 TXASM: failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
 - 🟡 Enarratio: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (140 pages) and all 8 sitemap URLs carry lastmod. Gap: 140 of 140 pages have no &lt;meta name="text-scale" content="scale"&gt; (a prelum-audit warning).
 - 🟡 Capsomer: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (210 pages) and all 209 sitemap URLs carry lastmod. Gap: the title "Icons · Capsomer" is on two pages (/components/icons/ and /icons/), a prelum-audit warning.
 - 🟡 Prelum specimen: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (7 pages). Gap, minor: /accessibility is in the sitemap with no lastmod (1 of 2 URLs).
@@ -87,48 +86,26 @@ Builder: Complete shared images and media. Verifier: Re-sign partial devkit area
 Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 
 - 🟡 Package: Three of the four check bugs are fixed in site-runtime 0.67.1 and proven. D1: the check sends a Chrome agent; on the devkit runner (run 41252992440, 1 Nov 00:10 UTC, check v0.67.1) D1 passes on all ten custom domains and fails only on txasm and bsw (workers.dev, accepted); curl with that agent gets 103 then 200 on all ten. B4: a 404 is judged by its cache-control; passes on Carrel, Capsomer, Enarratio, Prelum and the explorer (no B4 in the run). hashed(): needs a hash-like token; apple-touch-icon.png is no longer hashed (4 unit tests pass). Still wrong: the old path shortcut in hashed() treats every file under /assets/ or /islands/ as hashed, so C1 fails 5 times on the Capsid explorer, whose /assets files (capsomer.css, enarratio.css, explorer.css, theme.js, explorer.js) are deliberately unhashed (explorer/worker.mjs says so) and send public, max-age=3600, which is right for them. Until the check judges those by their names, or the explorer hashes them, the board stays red on that cell. A1/A3 have no data without the CrUX key (Dustin's; the run shows PageSpeed 429). Not caught in round 2 because a cloud session's Node cannot decode zstd, so the home page body was empty and no files were sampled.
-- ❌ dustinedwards.info: site-runtime-speed: 40 errors
-  - B7: https://dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://dustinedwards.info/about no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://dustinedwards.info/writing no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://dustinedwards.info/research/publications no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://dustinedwards.info/contact no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Germomics: site-runtime-speed: 29 errors
-  - B7: https://germomics.com/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://germomics.com/episodes no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://germomics.com/writing no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://germomics.com/archive no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://germomics.com/data no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ julieedwards.info: site-runtime-speed: 4 errors
-  - B7: https://julieedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://julieedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://julieedwards.info/privacy no ETag or Last-Modified, so a repeat visit downloads the page again
+- ❌ dustinedwards.info: site-runtime-speed: 1 errors
+  - C5: http://www.dustinedwards.info/about/ http www page, other slash: 2 redirects (301 http://www.dustinedwards.info/about/ &gt; 301 https://dustinedwards.info/about/ &gt; 200 https://dustinedwards.info/about)
+- ❌ Germomics: site-runtime-speed: 12 errors
+  - B1: https://germomics.com/subscribe not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
+  - B1: https://germomics.com/rabies-day-out not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
+  - B1: https://germomics.com/one-flew-over-the-kuru-nest not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
+  - B1: https://germomics.com/on-the-right-taq not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
+  - B1: https://germomics.com/data/cholera-soho-1854 not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
+- ❌ julieedwards.info: site-runtime-speed: 1 errors
   - C5: http://www.julieedwards.info/accessibility/ http www page, other slash: 2 redirects (301 http://www.julieedwards.info/accessibility/ &gt; 301 https://julieedwards.info/accessibility/ &gt; 200 https://julieedwards.info/accessibility)
-- ❌ TXASM: site-runtime-speed: 13 errors
-  - B1: https://txasm.dustin-edwards.workers.dev/award-nominations not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo IAD then IAD
-  - B1: https://txasm.dustin-edwards.workers.dev/newsletters/fall-1991-newsletter not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD
-  - B1: https://txasm.dustin-edwards.workers.dev/newsletters/fall-1988-newsletter not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD
-  - B1: https://txasm.dustin-edwards.workers.dev/awards/charlie-gauntt-award not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD
-  - B1: https://txasm.dustin-edwards.workers.dev/awards/graduate-student-award not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD
+- 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ Foxhound: site-runtime-speed: 42 errors
-  - B7: https://foxhoundapp.com/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://foxhoundapp.com/pricing no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://foxhoundapp.com/products no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://foxhoundapp.com/product/audit no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://foxhoundapp.com/features no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Foxing: site-runtime-speed: 41 errors
-  - B7: https://foxing.app/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://foxing.app/books no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://foxing.app/awards no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://foxing.app/picks no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://foxing.app/book-of-the-month no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Carrel: site-runtime-speed-static: 4 errors
+- ❌ Foxhound: site-runtime-speed: 1 errors
+  - C5: http://www.foxhoundapp.com/pricing/ http www page, other slash: 2 redirects (301 http://www.foxhoundapp.com/pricing/ &gt; 301 https://foxhoundapp.com/pricing/ &gt; 200 https://foxhoundapp.com/pricing)
+- ❌ Foxing: site-runtime-speed: 1 errors
+  - C5: http://www.foxing.app/books/ http www page, other slash: 2 redirects (301 http://www.foxing.app/books/ &gt; 301 https://foxing.app/books/ &gt; 200 https://foxing.app/books)
+- ❌ Carrel: site-runtime-speed-static: 2 errors
   - B7: https://carrel.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://carrel.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
-  - D4: https://carrel.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 15 KiB
-  - D4: https://carrel.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 15 KiB
-- ❌ Enarratio: site-runtime-speed-static: 11 errors
+- ❌ Enarratio: site-runtime-speed-static: 8 errors
   - B7: https://enarratio.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://enarratio.dustinedwards.info/example no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://enarratio.dustinedwards.info/capsomer no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -140,13 +117,10 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
   - B7: https://capsomer.dustinedwards.info/components/not-found-report/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsomer.dustinedwards.info/primitives/data/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsomer.dustinedwards.info/icons/ no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Prelum specimen: site-runtime-speed-static: 7 errors
+- ❌ Prelum specimen: site-runtime-speed-static: 2 errors
   - B7: https://prelum.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://prelum.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
-  - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 24 KiB
-  - D4: https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB
-  - A3: https://prelum.dustinedwards.info/ desktop Lighthouse performance 95 (bar 100)
-- ❌ Capsid explorer: site-runtime-speed: 42 errors
+- ❌ Capsid explorer: site-runtime-speed: 40 errors
   - B7: https://capsid.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsid.dustinedwards.info/systems/ no ETag or Last-Modified, so a repeat visit downloads the page again
   - B7: https://capsid.dustinedwards.info/flows/ no ETag or Last-Modified, so a repeat visit downloads the page again
@@ -182,12 +156,7 @@ Builder: Complete shared charts. Verifier: Verify backups, repo settings and rem
 - ❌ Package: no verifier has checked the package
 - ❌ dustinedwards.info: chart-audit: 1 errors
   - C2: https://dustinedwards.info/writing/site-search-on-d1 "Search latency on dustinedwards.info, 25 requests, November " (bar): no source line
-- ❌ Capsid Portal: chart-audit: 24 errors
-  - B2: https://portal.dustinedwards.info/demos/ "Open handoffs" (table): no SVG with scripts off
-  - B2: https://portal.dustinedwards.info/demos/ "Recent threads" (table): no SVG with scripts off
-  - B3: https://portal.dustinedwards.info/demos/ "Open handoffs" (table): 5 text under 12 px, smallest "Handoff" at 11.0 px
-  - B3: https://portal.dustinedwards.info/demos/ "Recent threads" (table): 3 text under 12 px, smallest "Thread" at 11.0 px
-  - C2: https://portal.dustinedwards.info/demos/ "Open handoffs" (table): no source line
+- 🟡 Capsid Portal: failed on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 
 ### 11. AI and MCP
 

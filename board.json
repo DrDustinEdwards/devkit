@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T19:49:58.039Z",
+ "as_of": "2026-12-06T16:18:55.176Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -131,7 +131,7 @@
       "https://dustinedwards.info/sitemap.xml",
       "https://dustinedwards.info/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "germomics": {
      "status": "complete",
@@ -142,7 +142,7 @@
       "https://germomics.com/sitemap.xml",
       "https://germomics.com/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "julieedwards-info": {
      "status": "complete",
@@ -153,58 +153,12 @@
       "https://julieedwards.info/sitemap.xml",
       "https://julieedwards.info/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
-     "status": "missing",
-     "reason": "prelum-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "sitemap-missing",
-       "detail": "https://txasm.org/privacy an indexable page the site links to is not in the sitemap, so search engines find it only by following links"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2026/abstracts/43 \"Elucidating the Genes Underlying Hydrocarbon Degradation in...\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2025/abstracts/82 \"Elucidating the Genes Underlying Hydrocarbon Degradation in...\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2026/abstracts/53 \"The Effects of Historical Adaptation of Microbes in New Stressful...\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2025/abstracts/26 \"The Effects of Historical Adaptation of Microbes in New Stressful...\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2025/abstracts/21 \"Coevolution of Pseudomonas aeruginosa and Drosophila...\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2025/abstracts/77 \"Coevolution of Pseudomonas aeruginosa and Drosophila...\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2025/abstracts/65 \"The Isolation and Characterization of the Bacteriophage...\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2025/abstracts/66 \"The Isolation and Characterization of the Bacteriophage...\" is on 2 pages"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "bsw": {
      "status": "n/a",
@@ -219,7 +173,7 @@
       "https://foxhoundapp.com/sitemap.xml",
       "https://foxhoundapp.com/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxing": {
      "status": "complete",
@@ -230,7 +184,7 @@
       "https://foxing.app/sitemap.xml",
       "https://foxing.app/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "carrel": {
      "status": "complete",
@@ -241,7 +195,7 @@
       "https://carrel.dustinedwards.info/sitemap.xml",
       "https://carrel.dustinedwards.info/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "enarratio": {
      "status": "partial",
@@ -252,7 +206,7 @@
       "https://enarratio.dustinedwards.info/sitemap.xml",
       "https://enarratio.dustinedwards.info/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsomer": {
      "status": "partial",
@@ -263,7 +217,7 @@
       "https://capsomer.dustinedwards.info/sitemap.xml",
       "https://capsomer.dustinedwards.info/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "prelum": {
      "status": "partial",
@@ -274,7 +228,7 @@
       "https://prelum.dustinedwards.info/sitemap.xml",
       "https://prelum.dustinedwards.info/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid": {
      "status": "partial",
@@ -285,7 +239,7 @@
       "https://capsid.dustinedwards.info/sitemap.xml",
       "https://capsid.dustinedwards.info/index.md"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -346,7 +300,7 @@
      "evidence": [
       "https://dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "germomics": {
      "status": "complete",
@@ -354,7 +308,7 @@
      "evidence": [
       "https://germomics.com/"
      ],
-     "clean_days": 31
+     "clean_days": 32
     },
     "julieedwards-info": {
      "status": "complete",
@@ -362,7 +316,7 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "txasm": {
      "status": "complete",
@@ -370,7 +324,7 @@
      "evidence": [
       "https://txasm.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "bsw": {
      "status": "complete",
@@ -378,7 +332,7 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxhound": {
      "status": "complete",
@@ -386,7 +340,7 @@
      "evidence": [
       "https://foxhoundapp.com/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxing": {
      "status": "complete",
@@ -394,7 +348,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "carrel": {
      "status": "complete",
@@ -402,7 +356,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "enarratio": {
      "status": "complete",
@@ -410,7 +364,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsomer": {
      "status": "complete",
@@ -418,7 +372,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 28
+     "clean_days": 29
     },
     "prelum": {
      "status": "complete",
@@ -426,7 +380,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid": {
      "status": "complete",
@@ -434,7 +388,7 @@
      "evidence": [
       "https://capsid.dustinedwards.info/"
      ],
-     "clean_days": 33
+     "clean_days": 34
     },
     "capsid-mcp": {
      "status": "complete",
@@ -442,7 +396,7 @@
      "evidence": [
       "https://mcp.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -450,7 +404,7 @@
      "evidence": [
       "https://admin-mcp.foxhoundapp.com/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -458,7 +412,7 @@
      "evidence": [
       "https://admin-mcp.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "carrel-mcp": {
      "status": "complete",
@@ -466,7 +420,7 @@
      "evidence": [
       "https://carrel-mcp.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxing-mcp": {
      "status": "complete",
@@ -474,7 +428,7 @@
      "evidence": [
       "https://admin-mcp.foxing.app/"
      ],
-     "clean_days": 33
+     "clean_days": 34
     },
     "capsid-portal": {
      "status": "complete",
@@ -483,12 +437,12 @@
       "https://portal.dustinedwards.info/",
       "https://mcp.dustinedwards.info/reports/signed-in-security.json"
      ],
-     "clean_days": 33
+     "clean_days": 34
     },
     "carrel-desk": {
      "status": "partial",
      "reason": "failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 11
+     "clean_days": 12
     }
    }
   },
@@ -524,7 +478,7 @@
       "https://dustinedwards.info/lab-bench",
       "https://dustinedwards.info/admin"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "germomics": {
      "status": "complete",
@@ -533,7 +487,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/routes/admin.tsx#L56",
       "https://germomics.com/admin"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "julieedwards-info": {
      "status": "n/a",
@@ -547,7 +501,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/auth.server.ts#L50",
       "https://txasm.dustin-edwards.workers.dev/api/auth/passkey/generate-authenticate-options"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "bsw": {
      "status": "n/a",
@@ -562,7 +516,7 @@
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/app/routes/oauth/authorize.tsx",
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/app/routes/health.ts"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxing": {
      "status": "complete",
@@ -573,7 +527,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/test/security-notice.integration.test.ts#L81",
       "https://foxing.app/login"
      ],
-     "clean_days": 33
+     "clean_days": 34
     },
     "carrel": {
      "status": "n/a",
@@ -599,7 +553,7 @@
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/portal-auth.ts#L318",
       "https://portal.dustinedwards.info/health"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid-mcp": {
      "status": "complete",
@@ -608,7 +562,7 @@
       "https://mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/index.ts"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -617,7 +571,7 @@
       "https://admin-mcp.foxhoundapp.com/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/mcp/src/index.ts"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -626,7 +580,7 @@
       "https://admin-mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/mcp"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "carrel-mcp": {
      "status": "complete",
@@ -635,7 +589,7 @@
       "https://carrel-mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/app/lib/mcp/door.ts"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxing-mcp": {
      "status": "complete",
@@ -644,7 +598,7 @@
       "https://admin-mcp.foxing.app/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/mcp/src/index.ts"
      ],
-     "clean_days": 33
+     "clean_days": 34
     },
     "capsid-portal": {
      "status": "complete",
@@ -653,7 +607,7 @@
       "https://portal.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/portal-auth.ts#L63"
      ],
-     "clean_days": 33
+     "clean_days": 34
     },
     "carrel-desk": {
      "status": "complete",
@@ -663,7 +617,7 @@
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/workers/gate.ts#L50",
       "https://desk.dustinedwards.info/"
      ],
-     "clean_days": 33
+     "clean_days": 34
     }
    }
   },
@@ -696,7 +650,7 @@
       "https://dustinedwards.info/about",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/main/package.json"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "germomics": {
      "status": "partial",
@@ -705,7 +659,7 @@
       "https://germomics.com/writing",
       "https://germomics.com/carrel-conformance-7e19650b-renamed"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "julieedwards-info": {
      "status": "partial",
@@ -713,7 +667,7 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "complete",
@@ -724,7 +678,7 @@
       "https://txasm.dustin-edwards.workers.dev/awardees",
       "https://txasm.dustin-edwards.workers.dev/trail"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "bsw": {
      "status": "complete",
@@ -732,12 +686,12 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/cookie-policy"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-24, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 2
+     "clean_days": 3
     },
     "foxing": {
      "status": "complete",
@@ -746,7 +700,7 @@
       "https://foxing.app/books",
       "https://github.com/DrDustinEdwards/foxing/blob/main/apps/web/package.json"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "carrel": {
      "status": "complete",
@@ -755,7 +709,7 @@
       "https://carrel.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/carrel/blob/main/package.json"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "enarratio": {
      "status": "partial",
@@ -763,7 +717,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsomer": {
      "status": "partial",
@@ -772,7 +726,7 @@
       "https://github.com/DrDustinEdwards/capsomer/blob/main/site/markdown.ts",
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "prelum": {
      "status": "partial",
@@ -780,7 +734,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid": {
      "status": "complete",
@@ -789,7 +743,7 @@
       "https://capsid.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/capsid/blob/main/explorer/package.json"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -857,7 +811,7 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/editor/publish.server.ts",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 13
+     "clean_days": 14
     },
     "germomics": {
      "status": "complete",
@@ -870,7 +824,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/routes/admin.content.$key.tsx",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 13
+     "clean_days": 14
     },
     "julieedwards-info": {
      "status": "partial",
@@ -883,7 +837,7 @@
       "https://julieedwards.info/api/carrel/v1/meta",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 21
+     "clean_days": 22
     },
     "txasm": {
      "status": "partial",
@@ -895,7 +849,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/site-meta.ts",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 21
+     "clean_days": 22
     },
     "bsw": {
      "status": "n/a",
@@ -915,7 +869,7 @@
       "https://foxhoundapp.com/api/carrel/v1/meta",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 13
+     "clean_days": 14
     },
     "foxing": {
      "status": "complete",
@@ -928,7 +882,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/packages/core/src/repositories/admin-journal.ts#L357",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 13
+     "clean_days": 14
     },
     "carrel": {
      "status": "n/a",
@@ -1017,12 +971,12 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/media/images.mjs#L15-L19",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/content/pipeline.mjs#L244"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-02, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "julieedwards-info": {
      "status": "partial",
@@ -1032,7 +986,7 @@
       "https://julieedwards.info/media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=640",
       "https://julieedwards.info/sitemap.xml"
      ],
-     "clean_days": 33
+     "clean_days": 34
     },
     "txasm": {
      "status": "partial",
@@ -1042,7 +996,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/routes/admin.documents.tsx#L226-L256",
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/carrel/render.server.ts#L64"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "bsw": {
      "status": "partial",
@@ -1051,7 +1005,7 @@
       "https://bsw.dustin-edwards.workers.dev/",
       "https://bsw.dustin-edwards.workers.dev/sitemap.xml"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxhound": {
      "status": "partial",
@@ -1060,7 +1014,7 @@
       "https://foxhoundapp.com/og/default",
       "https://foxhoundapp.com/blog/stripe-billing-descriptor"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxing": {
      "status": "partial",
@@ -1071,7 +1025,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/app/lib/journal-images.server.ts#L76-L120",
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/package.json#L22"
      ],
-     "clean_days": 17
+     "clean_days": 18
     },
     "carrel": {
      "status": "complete",
@@ -1080,7 +1034,7 @@
       "https://carrel.dustinedwards.info/",
       "https://carrel.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "enarratio": {
      "status": "complete",
@@ -1089,7 +1043,7 @@
       "https://enarratio.dustinedwards.info/",
       "https://enarratio.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 30
+     "clean_days": 31
     },
     "capsomer": {
      "status": "complete",
@@ -1098,7 +1052,7 @@
       "https://capsomer.dustinedwards.info/",
       "https://capsomer.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 28
+     "clean_days": 29
     },
     "prelum": {
      "status": "complete",
@@ -1107,7 +1061,7 @@
       "https://prelum.dustinedwards.info/",
       "https://prelum.dustinedwards.info/share-card.png"
      ],
-     "clean_days": 33
+     "clean_days": 34
     },
     "capsid": {
      "status": "complete",
@@ -1116,7 +1070,7 @@
       "https://capsid.dustinedwards.info/",
       "https://capsid.dustinedwards.info/assets/og-card.png"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1173,203 +1127,8 @@
     },
     "dustinedwards-info": {
      "status": "missing",
-     "reason": "site-runtime-speed: 40 errors",
+     "reason": "site-runtime-speed: 1 errors",
      "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/about no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/writing no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/research/publications no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/contact no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/site-map no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/colophon no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/features no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/systems no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/teaching no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/software no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/cv no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/privacy no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/terms no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/writing/carrel-ai-drafts-beside-mine no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/research no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/systems/capsid no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/teaching/phage-discovery no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/software/foxhound no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/writing/carrel-one-api-for-every-site no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/research/retroviruses no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/systems/d1-dump no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/teaching/virus-isolation no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/software/foxing no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/writing/carrel-a-writing-desk-apart-from-the-site no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/research/retroviruses/human no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/systems/devkit no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/teaching/virus-isolation/faq no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/software/foxing-edu no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/writing/observable-plot-inside-a-worker no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/research/retroviruses/avian no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/systems/site-runtime no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/teaching/phage-bioinformatics no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/software/germomics no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/writing/policy-in-the-api-not-the-mcp no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/research/bacteriophages no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/systems/prelum no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://dustinedwards.info/teaching/central-dogma no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
       {
        "severity": "error",
        "check": "C5",
@@ -1389,147 +1148,62 @@
     },
     "germomics": {
      "status": "missing",
-     "reason": "site-runtime-speed: 29 errors",
+     "reason": "site-runtime-speed: 12 errors",
      "findings": [
       {
        "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/ no ETag or Last-Modified, so a repeat visit downloads the page again"
+       "check": "B1",
+       "detail": "https://germomics.com/subscribe not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://germomics.com/rabies-day-out not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://germomics.com/one-flew-over-the-kuru-nest not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://germomics.com/on-the-right-taq not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://germomics.com/data/cholera-soho-1854 not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
       },
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/episodes no ETag or Last-Modified, so a repeat visit downloads the page again"
+       "detail": "https://germomics.com/writing a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/writing no ETag or Last-Modified, so a repeat visit downloads the page again"
+       "detail": "https://germomics.com/rabies-day-out a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/archive no ETag or Last-Modified, so a repeat visit downloads the page again"
+       "detail": "https://germomics.com/confessions-of-a-cholera-girl a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/data no ETag or Last-Modified, so a repeat visit downloads the page again"
+       "detail": "https://germomics.com/a-sky-full-of-sars a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/games no ETag or Last-Modified, so a repeat visit downloads the page again"
+       "detail": "https://germomics.com/about/dustin-edwards a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/subscribe no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/about no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/privacy no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/terms no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/contact no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/txasm no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/season/1 no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/antitoxin-togo-please no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/hell-on-weils no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/rabies-day-out no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/a-boy-named-flu no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/theres-something-about-typhoid-mary no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/its-on-the-syphilis no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/one-flew-over-the-kuru-nest no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/confessions-of-a-cholera-girl no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/on-the-right-taq no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/a-sky-full-of-sars no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/data/cholera-soho-1854 no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/games/phage-defense no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/about/dustin-edwards no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/data/influenza-1918 no ETag or Last-Modified, so a repeat visit downloads the page again"
+       "detail": "https://germomics.com/data/influenza-1918 a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
@@ -1550,23 +1224,8 @@
     },
     "julieedwards-info": {
      "status": "missing",
-     "reason": "site-runtime-speed: 4 errors",
+     "reason": "site-runtime-speed: 1 errors",
      "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://julieedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://julieedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://julieedwards.info/privacy no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
       {
        "severity": "error",
        "check": "C5",
@@ -1585,300 +1244,19 @@
      ]
     },
     "txasm": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 13 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/award-nominations not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo IAD then IAD"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/newsletters/fall-1991-newsletter not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/newsletters/fall-1988-newsletter not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/awards/charlie-gauntt-award not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/awards/graduate-student-award not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo IAD then IAD"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/meetings/spring-2026/abstracts/2 not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo IAD then IAD"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://txasm.dustin-edwards.workers.dev/award-nominations a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://txasm.dustin-edwards.workers.dev/accessibility a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://txasm.dustin-edwards.workers.dev/awards/thomas-s-matney-award a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://txasm.dustin-edwards.workers.dev/meetings/spring-2026/program a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://txasm.dustin-edwards.workers.dev/newsletters/fall-1988-newsletter a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://txasm.dustin-edwards.workers.dev/newsletters/spring-1966-newsletter a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://txasm.dustin-edwards.workers.dev/meetings/spring-2026/abstracts/2 a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "warning",
-       "check": "D1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/ no 103 Early Hints before the page: workers.dev never sends Early Hints; the site needs its own domain"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://txasm.dustin-edwards.workers.dev/ desktop: no Chrome field data for this page yet"
-      }
-     ]
-    },
-    "bsw": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
      "clean_days": 1
     },
+    "bsw": {
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 2
+    },
     "foxhound": {
      "status": "missing",
-     "reason": "site-runtime-speed: 42 errors",
+     "reason": "site-runtime-speed: 1 errors",
      "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/pricing no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/products no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/product/audit no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/features no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/about no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/contact no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/demos no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/docs no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/audit no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/privacy no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/terms no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/security no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/product/recovery no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/docs/platform no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog/archive no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/insufficient-funds no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/product/disputes no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/docs/audit no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog/stripe-billing-descriptor no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/do-not-honor no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/product/intelligence no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/docs/recovery no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog/payment-failure-as-churn-signal no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/generic-decline no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/docs/disputes no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog/mrr-movement-explained no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/card-declined no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/docs/intelligence no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog/how-to-reduce-saas-churn no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/transaction-not-allowed no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog/annual-to-monthly-churn-signal no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/withdrawal-count-limit-exceeded no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog/customer-health-score-stripe no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/processing-error no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/blog/win-back-churned-customers no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/card-error no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
       {
        "severity": "error",
        "check": "C5",
@@ -1890,11 +1268,6 @@
        "detail": "https://foxhoundapp.com/ mobile: no Chrome field data for this page yet"
       },
       {
-       "severity": "error",
-       "check": "A3",
-       "detail": "https://foxhoundapp.com/ desktop Lighthouse performance 99 (bar 100)"
-      },
-      {
        "severity": "warning",
        "check": "A1",
        "detail": "https://foxhoundapp.com/ desktop: no Chrome field data for this page yet"
@@ -1903,208 +1276,8 @@
     },
     "foxing": {
      "status": "missing",
-     "reason": "site-runtime-speed: 41 errors",
+     "reason": "site-runtime-speed: 1 errors",
      "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/book-of-the-month no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/about no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/features no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/guide no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/app-guide no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/privacy no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/terms no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-a-milne no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/813-leblanc no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/james-tait-black no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/anthony-jeselnik no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/archive no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-e-w-mason no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-bid-for-fortune-boothby no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/newbery-medal no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/audacious no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/frankenstein-monster-meaning no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-merritt no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-bride-of-a-summers-day-pirkis no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/nobel-literature no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/barnes-noble no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/great-gatsby-green-light-meaning no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-n-afanasyev no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-christmas-carol-dickens no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/pulitzer-fiction no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/belletrist no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/moby-dick-whale-symbolism no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-p-herbert no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-confession-tolstoy no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/pulitzer-poetry no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/bookofthemonthclub-orig no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/how-to-read-moby-dick no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-w-tozer no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-connecticut-yankee-in-king-arthurs-court-twain no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
       {
        "severity": "warning",
        "check": "C2",
@@ -2129,7 +1302,7 @@
     },
     "carrel": {
      "status": "missing",
-     "reason": "site-runtime-speed-static: 4 errors",
+     "reason": "site-runtime-speed-static: 2 errors",
      "findings": [
       {
        "severity": "error",
@@ -2142,7 +1315,7 @@
        "detail": "https://carrel.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
       },
       {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://carrel.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 15 KiB"
       },
@@ -2152,7 +1325,7 @@
        "detail": "https://carrel.dustinedwards.info/ mobile: no Chrome field data for this page yet"
       },
       {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://carrel.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 15 KiB"
       },
@@ -2165,7 +1338,7 @@
     },
     "enarratio": {
      "status": "missing",
-     "reason": "site-runtime-speed-static: 11 errors",
+     "reason": "site-runtime-speed-static: 8 errors",
      "findings": [
       {
        "severity": "error",
@@ -2208,7 +1381,7 @@
        "detail": "https://enarratio.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
       },
       {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 26 KiB"
       },
@@ -2218,14 +1391,9 @@
        "detail": "https://enarratio.dustinedwards.info/ mobile: no Chrome field data for this page yet"
       },
       {
-       "severity": "error",
-       "check": "A3",
-       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse performance 98 (bar 100)"
-      },
-      {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
-       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 26 KiB"
+       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 25 KiB"
       },
       {
        "severity": "warning",
@@ -2457,7 +1625,7 @@
     },
     "prelum": {
      "status": "missing",
-     "reason": "site-runtime-speed-static: 7 errors",
+     "reason": "site-runtime-speed-static: 2 errors",
      "findings": [
       {
        "severity": "error",
@@ -2470,12 +1638,12 @@
        "detail": "https://prelum.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
       },
       {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 24 KiB"
       },
       {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB"
       },
@@ -2485,17 +1653,12 @@
        "detail": "https://prelum.dustinedwards.info/ mobile: no Chrome field data for this page yet"
       },
       {
-       "severity": "error",
-       "check": "A3",
-       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse performance 95 (bar 100)"
-      },
-      {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 23 KiB"
       },
       {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse unused-javascript: Est savings of 41 KiB"
       },
@@ -2508,7 +1671,7 @@
     },
     "capsid": {
      "status": "missing",
-     "reason": "site-runtime-speed: 42 errors",
+     "reason": "site-runtime-speed: 40 errors",
      "findings": [
       {
        "severity": "error",
@@ -2711,7 +1874,7 @@
        "detail": "https://capsid.dustinedwards.info/s/capsomer/containers/ no ETag or Last-Modified, so a repeat visit downloads the page again"
       },
       {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://capsid.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 54 KiB"
       },
@@ -2721,7 +1884,7 @@
        "detail": "https://capsid.dustinedwards.info/ mobile: no Chrome field data for this page yet"
       },
       {
-       "severity": "error",
+       "severity": "warning",
        "check": "D4",
        "detail": "https://capsid.dustinedwards.info/ desktop Lighthouse unused-javascript: Est savings of 54 KiB"
       },
@@ -2791,12 +1954,12 @@
       "https://dustinedwards.info/health",
       "https://github.com/DrDustinEdwards/dustinedwards-info/actions/runs/45023620671"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 2
+     "clean_days": 3
     },
     "julieedwards-info": {
      "status": "complete",
@@ -2805,12 +1968,12 @@
       "https://julieedwards.info/health",
       "https://github.com/DrDustinEdwards/julieedwards-info/actions/runs/45023650785"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 2
+     "clean_days": 3
     },
     "bsw": {
      "status": "complete",
@@ -2818,12 +1981,12 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/health"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 9
+     "clean_days": 10
     },
     "foxing": {
      "status": "complete",
@@ -2832,7 +1995,7 @@
       "https://foxing.app/health",
       "https://github.com/DrDustinEdwards/foxing/actions/runs/45023710978"
      ],
-     "clean_days": 16
+     "clean_days": 17
     },
     "carrel": {
      "status": "n/a",
@@ -2860,7 +2023,7 @@
      "evidence": [
       "https://mcp.dustinedwards.info/health"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -2868,7 +2031,7 @@
      "evidence": [
       "https://admin-mcp.foxhoundapp.com/health"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -2876,7 +2039,7 @@
      "evidence": [
       "https://admin-mcp.dustinedwards.info/health"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "carrel-mcp": {
      "status": "complete",
@@ -2885,7 +2048,7 @@
       "https://carrel-mcp.dustinedwards.info/health",
       "https://github.com/DrDustinEdwards/carrel/actions/runs/45023690833"
      ],
-     "clean_days": 13
+     "clean_days": 14
     },
     "foxing-mcp": {
      "status": "complete",
@@ -2893,7 +2056,7 @@
      "evidence": [
       "https://admin-mcp.foxing.app/health"
      ],
-     "clean_days": 27
+     "clean_days": 28
     },
     "capsid-portal": {
      "status": "n/a",
@@ -2935,7 +2098,7 @@
      "evidence": [
       "https://dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "germomics": {
      "status": "partial",
@@ -2944,7 +2107,7 @@
       "https://germomics.com/",
       "https://germomics.com/data/cholera-soho-1854"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "julieedwards-info": {
      "status": "complete",
@@ -2952,7 +2115,7 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "complete",
@@ -2963,7 +2126,7 @@
       "https://txasm.dustin-edwards.workers.dev/awardees",
       "https://txasm.dustin-edwards.workers.dev/no-such-page-devkit-a11y"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "bsw": {
      "status": "partial",
@@ -2971,7 +2134,7 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxhound": {
      "status": "complete",
@@ -2979,7 +2142,7 @@
      "evidence": [
       "https://foxhoundapp.com/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxing": {
      "status": "partial",
@@ -2987,7 +2150,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "carrel": {
      "status": "complete",
@@ -2995,7 +2158,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "enarratio": {
      "status": "partial",
@@ -3004,7 +2167,7 @@
       "https://enarratio.dustinedwards.info/",
       "https://enarratio.dustinedwards.info/astro"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsomer": {
      "status": "partial",
@@ -3014,7 +2177,7 @@
       "https://capsomer.dustinedwards.info/components/contact-card/",
       "https://capsomer.dustinedwards.info/components/not-found-report/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "prelum": {
      "status": "complete",
@@ -3022,7 +2185,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid": {
      "status": "partial",
@@ -3031,7 +2194,7 @@
       "https://capsid.dustinedwards.info/",
       "https://capsid.dustinedwards.info/numbers/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -3096,7 +2259,7 @@
      "evidence": [
       "https://germomics.com/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "julieedwards-info": {
      "status": "n/a",
@@ -3116,7 +2279,7 @@
      "evidence": [
       "https://foxhoundapp.com/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxing": {
      "status": "complete",
@@ -3124,7 +2287,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "carrel": {
      "status": "complete",
@@ -3132,7 +2295,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "enarratio": {
      "status": "complete",
@@ -3140,7 +2303,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsomer": {
      "status": "complete",
@@ -3148,7 +2311,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "prelum": {
      "status": "complete",
@@ -3156,7 +2319,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid": {
      "status": "complete",
@@ -3164,7 +2327,7 @@
      "evidence": [
       "https://capsid.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -3187,195 +2350,9 @@
      "reason": "no check for a worker"
     },
     "capsid-portal": {
-     "status": "missing",
-     "reason": "chart-audit: 24 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B2",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Open handoffs\" (table): no SVG with scripts off"
-      },
-      {
-       "severity": "error",
-       "check": "B2",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Recent threads\" (table): no SVG with scripts off"
-      },
-      {
-       "severity": "error",
-       "check": "B3",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Open handoffs\" (table): 5 text under 12 px, smallest \"Handoff\" at 11.0 px"
-      },
-      {
-       "severity": "error",
-       "check": "B3",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Recent threads\" (table): 3 text under 12 px, smallest \"Thread\" at 11.0 px"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Open handoffs\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"How many threads started each day?\" (bar): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Recent threads\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Open handoffs\" (table): no source line"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Recent threads\" (table): no source line"
-      },
-      {
-       "severity": "error",
-       "check": "B3",
-       "detail": "https://portal.dustinedwards.info/demos/agents \"Live agents\" (table+sparkline): 7 text under 12 px, smallest \"Agent\" at 11.0 px"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/agents \"Live agents\" (table+sparkline): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/agents \"Live agents\" (table+sparkline): no source line"
-      },
-      {
-       "severity": "error",
-       "check": "B2",
-       "detail": "https://portal.dustinedwards.info/demos/agents?tab=claims \"Live agents\" (table): no SVG with scripts off"
-      },
-      {
-       "severity": "error",
-       "check": "B3",
-       "detail": "https://portal.dustinedwards.info/demos/agents?tab=claims \"Live agents\" (table+sparkline): 7 text under 12 px, smallest \"Agent\" at 11.0 px"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/agents?tab=claims \"Live agents\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/agents?tab=claims \"Live agents\" (table): no source line"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Backup runs, last 14 days\" (timeline): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Daily\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Weekly\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Monthly\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "C1",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Daily\" (heat-strip): no CSV link"
-      },
-      {
-       "severity": "error",
-       "check": "C1",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Weekly\" (heat-strip): no CSV link"
-      },
-      {
-       "severity": "error",
-       "check": "C1",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Monthly\" (heat-strip): no CSV link"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Daily\" (heat-strip): no source line"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Weekly\" (heat-strip): no source line"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Monthly\" (heat-strip): no source line"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample-b\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "C1",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample\" (heat-strip): no CSV link"
-      },
-      {
-       "severity": "error",
-       "check": "C1",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample-b\" (heat-strip): no CSV link"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample\" (heat-strip): no source line"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample-b\" (heat-strip): no source line"
-      },
-      {
-       "severity": "error",
-       "check": "B2",
-       "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): no SVG with scripts off"
-      },
-      {
-       "severity": "error",
-       "check": "B3",
-       "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): 6 text under 12 px, smallest \"Pull request\" at 11.0 px"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "C2",
-       "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): no source line"
-      },
-      {
-       "severity": "unmeasured",
-       "check": "G",
-       "detail": "https://portal.dustinedwards.info/demos/queue could not measure: the browser could not open it: answered 404"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "carrel-desk": {
      "status": "complete",
@@ -3383,7 +2360,7 @@
      "evidence": [
       "https://desk.dustinedwards.info/"
      ],
-     "clean_days": 14
+     "clean_days": 15
     }
    }
   },
@@ -3419,7 +2396,7 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/search/ask.server.ts",
       "https://dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "germomics": {
      "status": "complete",
@@ -3428,7 +2405,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/lib/media/suggest.server.ts",
       "https://germomics.com/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "julieedwards-info": {
      "status": "complete",
@@ -3439,7 +2416,7 @@
       "https://github.com/DrDustinEdwards/site-api/blob/b850638bfe26136ba617a99fcc96a5bad8514ed0/src/media-kit.ts#L73-L215",
       "https://julieedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "txasm": {
      "status": "complete",
@@ -3448,7 +2425,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/media/suggest.server.ts",
       "https://txasm.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "bsw": {
      "status": "complete",
@@ -3459,12 +2436,12 @@
       "https://github.com/DrDustinEdwards/site-api/blob/b850638bfe26136ba617a99fcc96a5bad8514ed0/src/media-kit.ts#L73-L215",
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 10
+     "clean_days": 11
     },
     "foxing": {
      "status": "complete",
@@ -3474,7 +2451,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/packages/core/src/domain/recommendations.ts",
       "https://foxing.app/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "carrel": {
      "status": "complete",
@@ -3484,7 +2461,7 @@
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/app/lib/social/routine.server.ts",
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "enarratio": {
      "status": "complete",
@@ -3492,7 +2469,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsomer": {
      "status": "complete",
@@ -3500,7 +2477,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "prelum": {
      "status": "complete",
@@ -3508,7 +2485,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid": {
      "status": "partial",
@@ -3516,32 +2493,32 @@
      "evidence": [
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/doc-index.ts"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid-mcp": {
      "status": "partial",
      "reason": "failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "foxhound-mcp": {
      "status": "partial",
      "reason": "failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 10
+     "clean_days": 11
     },
     "dustinedwards-mcp": {
      "status": "partial",
      "reason": "failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "carrel-mcp": {
      "status": "partial",
      "reason": "failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 10
+     "clean_days": 11
     },
     "foxing-mcp": {
      "status": "partial",
      "reason": "failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 10
+     "clean_days": 11
     },
     "capsid-portal": {
      "status": "n/a",
