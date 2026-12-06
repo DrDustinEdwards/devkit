@@ -715,3 +715,11 @@ test("the error-rate verdict: too few requests, worse only past both the ratio a
   // Above both but under MIN_ERRORS.
   assert.equal(verdict({ requests: 100, errors: 2 }, { requests: 900, errors: 0 }, limits), "fine");
 });
+
+test("the caller's verify command reaches the new version in a gradual rollout through curl's own config", () => {
+  assert.match(
+    code,
+    /printf 'header = "Cloudflare-Workers-Version-Overrides: %s=\\\\"%s\\\\""\\n' "\$WORKER" "\$VERSION_ID" > "\$verify_home\/\.curlrc"/,
+  );
+  assert.match(code, /CURL_HOME="\$verify_home" env -u CLOUDFLARE_API_TOKEN .* -c "\$VERIFY"/);
+});

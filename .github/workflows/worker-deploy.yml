@@ -701,7 +701,16 @@ jobs:
                   ;;
                 *)
                   # The Cloudflare token is here for the analytics reads above, never for the caller's command.
-                  env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID bash -euo pipefail -c "$VERIFY"
+                  # In a gradual rollout every curl in the caller's command reaches the new version, not the split: curl reads
+                  # $CURL_HOME/.curlrc, which holds the override header. (A command that passes -q ignores it; the header is
+                  # also in WORKERS_VERSION_OVERRIDE for a command that sends its own.)
+                  verify_home="$RUNNER_TEMP/verify-curl"
+                  mkdir -p "$verify_home"
+                  : > "$verify_home/.curlrc"
+                  if [ -n "$VERSION_ID" ]; then
+                    printf 'header = "Cloudflare-Workers-Version-Overrides: %s=\\"%s\\""\n' "$WORKER" "$VERSION_ID" > "$verify_home/.curlrc"
+                  fi
+                  CURL_HOME="$verify_home" env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID bash -euo pipefail -c "$VERIFY"
                   code=$?
                   ;;
               esac
