@@ -88,11 +88,11 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.190.0 (DrDustinEdwards/site-runtime)
+## site-runtime 0.191.0 (DrDustinEdwards/site-runtime)
 
-- `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
+- `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
-- `./csp`: `generateNonce`, `scriptHash`, `integrityHash`, `buildPolicy`, `cloudflareBeaconAttributes`, `broadSource`, `buildContentSecurityPolicy`, `CSP_REPORT_PATH`, `CSP_REPORT_GROUP`, `CLOUDFLARE_WEB_ANALYTICS`, `buildStagedPolicy`, `integrityPolicy`, `renewNonce`, `reportingEndpoints`
+- `./csp`: `generateNonce`, `scriptHash`, `integrityHash`, `buildPolicy`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `broadSource`, `buildContentSecurityPolicy`, `CSP_REPORT_PATH`, `CSP_REPORT_GROUP`, `CLOUDFLARE_WEB_ANALYTICS`, `buildStagedPolicy`, `integrityPolicy`, `renewNonce`, `reportingEndpoints`
 - `./page-headers`: `pageSecurity`
 - `./context`: `cloudflareContext`, `cspNonceContext`, `serverTimingContext`, `previewContext`, `getEnv`, `getExecutionContext`, `getNonce`, `getTimings`
 - `./kv-cache`: `kvCached`, `KV_MIN_TTL`
@@ -107,7 +107,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./r2-object`: `retryR2Read`, `contentDisposition`, `attachmentResponse`, `r2ObjectResponse`
 - `./prefetch`: `speculationRules`, `speculationRulesResponse`, `SPECULATION_RULES_PATH`, `NEVER_PREFETCH`, `FILE_EXTENSIONS`
 - `./preload`: `preloads`, `rootStylesheets`, `pageStylesheets`, `withPreloadHeader`
-- `./edge-cache`: `compressUntransformed`, `publicPageHeaders`, `cacheKey`, `settleCacheHeaders`, `stampValidator`, `forRenderer`, `forReader`, `privateRender`, `SHARED_CACHE_CONTROL`, `UNCACHED`, `PRIVATE_PAGE_HEADERS`, `EDGE_CACHE_HEADER`, `TRACKING_PARAMS`, `purgeTags`, `recordPurge`, `purgeCoalesced`, `withPurgePages`, `purgeAfterWrite`, `purgeViaRenderer`, `PAGES_CACHE_TAG`, `PURGE_FAILED_KEY`
+- `./edge-cache`: `compressUntransformed`, `untransformedPage`, `publicPageHeaders`, `cacheKey`, `settleCacheHeaders`, `stampValidator`, `forRenderer`, `forReader`, `privateRender`, `SHARED_CACHE_CONTROL`, `UNCACHED`, `PRIVATE_PAGE_HEADERS`, `EDGE_CACHE_HEADER`, `TRACKING_PARAMS`, `purgeTags`, `recordPurge`, `purgeCoalesced`, `withPurgePages`, `purgeAfterWrite`, `purgeViaRenderer`, `PAGES_CACHE_TAG`, `PURGE_FAILED_KEY`
 - `./server-timing`: `serverTiming`, `timed`, `timedRender`
 - `./embeds`: `permissionsAllowingEmbeds`, `EMBED_FRAME_SOURCES`, `EMBED_FEATURES`
 - `./static-site`: `staticHeaders`, `staticSite`
