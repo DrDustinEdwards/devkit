@@ -279,31 +279,25 @@ jobs:
 
       # A GRADUAL ROLLOUT NEEDS AN OLD VERSION THAT CAN STILL READ THE DATABASE. A migration the guard leaves to a person (it
       # rewrites or deletes rows, drops a column, or says `-- contract:`) is applied before this deploy, and the version still
-      # serving most traffic then answers with errors until the new one takes over. When this push changed such a migration,
-      # the deploy goes out at once (gradual-percent 0). The files come from GitHub's compare of the push, so no history is
-      # fetched; a push with no usable "before" (a new branch) keeps the caller's setting.
+      # serving most traffic then answers with errors until the new one takes over. So the deploy goes out at once
+      # (gradual-percent 0) when such a migration changed between the commit /health reports as live and this one. That is
+      # every migration this deploy crosses, not only this push's: a re-run, or a push after a deploy that failed or was
+      # skipped, still crosses the earlier one. When the live commit or the changes since it cannot be read, it goes out at once.
       - name: Choose the rollout
         id: rollout
         env:
           GRADUAL: ${{ inputs.gradual-percent }}
-          BEFORE: ${{ github.event.before }}
+          HEALTH_URL: ${{ inputs.health-url }}
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          percent="$GRADUAL"
-          if [ "$GRADUAL" != "0" ] && [[ "$BEFORE" =~ ^[0-9a-f]{40}$ ]] && [[ ! "$BEFORE" =~ ^0+$ ]]; then
-            files=$(gh api "repos/${REPO}/compare/${BEFORE}...${GITHUB_SHA}" --paginate --jq '.files[] | select(.filename | endswith(".sql")) | select(.status != "removed") | .filename')
-            if [ -n "$files" ]; then
-              # shellcheck disable=SC2086 # one path per line, none with a space
-              if [ "$(cd "$GITHUB_WORKSPACE" && node .devkit/bin/rollout-percent.mjs $files 2>"$RUNNER_TEMP/rollout.why")" = "0" ]; then
-                percent=0
-                {
-                  echo "This push changed a migration a person must apply, so ${GITHUB_SHA} deploys at once, not gradually: the old version cannot read the new data."
-                  sed 's/^/- /' "$RUNNER_TEMP/rollout.why"
-                } >> "$GITHUB_STEP_SUMMARY"
-              fi
-            fi
+          percent=$(cd "$GITHUB_WORKSPACE" && node .devkit/bin/rollout-percent.mjs --live 2>"$RUNNER_TEMP/rollout.why")
+          if [ "$GRADUAL" != "0" ] && [ "$percent" = "0" ]; then
+            {
+              echo "${GITHUB_SHA} deploys at once, not gradually: the old version may not be able to read what this deploy leaves behind."
+              sed 's/^/- /' "$RUNNER_TEMP/rollout.why"
+            } >> "$GITHUB_STEP_SUMMARY"
           fi
           echo "percent=${percent}" >> "$GITHUB_OUTPUT"
 
