@@ -52,7 +52,7 @@ on:
         description: The Node.js version file setup-node reads when `build` is true.
         required: false
         type: string
-        default: .node-version
+        default: .nvmrc
     outputs:
       created:
         description: "'true' when this run created the tag and the release."
