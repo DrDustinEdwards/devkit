@@ -205,7 +205,11 @@ export function classify(change, parseYaml = noYaml) {
         t.replace(/^([ \t]*node-version-file:[ \t]*)(["']?)\.nvmrc\2[ \t]*\r?\n/gm, "");
       const toStandard = (/** @type {string} */ t) =>
         t.replace(/^([ \t]*node-version-file:[ \t]*)(["']?)\.node-version\2/gm, "$1.nvmrc");
-      if (pinless(standardNode(toStandard(was))) !== pinless(standardNode(is)) && RUNS_CHECK.test(`${was}\n${is}`)) workflow.push(p);
+      if (
+        pinless(standardNode(toStandard(was))) !== pinless(standardNode(is)) &&
+        RUNS_CHECK.test(`${was}\n${is}`)
+      )
+        workflow.push(p);
       refused.push(...workflowInputs(p, was, is, parseYaml));
       continue;
     }
