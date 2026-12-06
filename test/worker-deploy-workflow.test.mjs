@@ -723,3 +723,10 @@ test("the caller's verify command reaches the new version in a gradual rollout t
   );
   assert.match(code, /CURL_HOME="\$verify_home" env -u CLOUDFLARE_API_TOKEN .* -c "\$VERIFY"/);
 });
+
+test("Choose the rollout compares against the commit /health reports as live, not the push's previous commit", () => {
+  const choose = step("Choose the rollout");
+  assert.match(choose, /rollout-percent\.mjs --live/);
+  assert.match(choose, /HEALTH_URL: \$\{\{ inputs\.health-url \}\}/);
+  assert.doesNotMatch(choose, /event\.before/);
+});
