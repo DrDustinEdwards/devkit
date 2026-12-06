@@ -188,12 +188,18 @@ jobs:
             if [ "$dir" != . ] && own "$dir"; then (cd "$dir" && npm ci) || { echo "::error::npm ci fails in ${CONSUMER}/$dir at its own pins."; exit 1; }; fi
           done
           run_all before "$RUNNER_TEMP/before.txt"
+          broke=0
           for manifest in $MANIFESTS; do
             dir="$(dirname "$manifest")"
-            if own "$dir"; then (cd "$dir" && npm install --no-save --ignore-scripts "$tarball"); else npm install --no-save --ignore-scripts -w "$dir" "$tarball"; fi
+            if own "$dir"; then (cd "$dir" && npm install --no-save --ignore-scripts "$tarball") || installed=0; else npm install --no-save --ignore-scripts -w "$dir" "$tarball" || installed=0; fi
+            if [ "${installed:-1}" = 0 ]; then
+              broke=1
+              installed=1
+              echo "::error::${CONSUMER}: ${PACKAGE} ${VERSION} does not install in $dir, so its scripts cannot run against it."
+            fi
           done
+          [ "$broke" = 0 ] || exit 1
           run_all with "$RUNNER_TEMP/with.txt"
-          broke=0
           while read -r dir script r; do
             if [ "$r" = pass ] && grep -qx "$dir $script fail" "$RUNNER_TEMP/with.txt"; then
               broke=1

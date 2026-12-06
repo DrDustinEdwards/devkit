@@ -201,14 +201,21 @@ export async function main() {
           const compare = behind
             ? await github(`/repos/${values.repo}/compare/${head.body.sha}...${body.sha}`)
             : undefined;
-          findings.push(
-            ...shaFindings({
-              url: health.url,
-              liveSha: body.sha,
-              head: { sha: head.body.sha, date, url: head.body.html_url },
-              liveContainsHead: ["ahead", "identical"].includes(compare?.body?.status),
-            }),
-          );
+          // A compare that could not be read says nothing about the deploy: unmeasured, never a failure. A 404 is
+          // GitHub saying the two commits share no history, which is an answer.
+          if (compare?.error && compare.status !== 404) {
+            unread.push({ item: "H4", url: health.url, reason: compare.error });
+            say(`compare: ${compare.error}`);
+          } else {
+            findings.push(
+              ...shaFindings({
+                url: health.url,
+                liveSha: body.sha,
+                head: { sha: head.body.sha, date, url: head.body.html_url },
+                liveContainsHead: ["ahead", "identical"].includes(compare?.body?.status),
+              }),
+            );
+          }
         }
       }
       if (values["drill-workflow"]) {
