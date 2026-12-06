@@ -41,6 +41,9 @@
 //              .oxlintrc.json), a root `lint` script other than LINT_SCRIPT, or no workflow running `npm run lint`
 //              and the same for the shared Oxfmt config (a root oxfmt.config.ts with @dustinedwards/devkit/oxfmt, no
 //              Prettier config, the `format:check` script FORMAT_CHECK_SCRIPT, a workflow running `npm run format:check`);
+//   node       an app (a package.json with "private": true, not kind "package") whose engines.node is not exactly its
+//              .nvmrc, which is itself an exact version (26.13.1); a library keeps an engines range and is not checked
+//              (a warning until 0.75.0, so the apps can repin first);
 //   config     .shared.json itself: an unknown key or kind stops the check (exit 2), and an exception that excused
 //              nothing in this run is a warning.
 //
@@ -92,6 +95,7 @@ import { capsomerTokens, checkFakes, checkTokens } from "./shared/tokens.mjs";
 import { checkFeatures } from "./shared/features.mjs";
 import { checkLint, checkWorkflows } from "./shared/workflows.mjs";
 import { checkAi, checkJobs } from "./shared/jobs.mjs";
+import { checkNode } from "./shared/node.mjs";
 import { checkSpelling } from "./shared/spelling.mjs";
 import { listMarkdown, peersOf, readCatalog } from "./shared/catalog.mjs";
 
@@ -225,6 +229,7 @@ async function findingsAt(root, locate, from, fix) {
     ...checkAi(tree, config, self?.label),
     ...checkJobs(tree, config, name),
     ...checkLint(tree, config, self?.repo),
+    ...checkNode(tree, config),
   ];
   if (missing.length) {
     const tokens =
@@ -302,6 +307,7 @@ async function main(/** @type {string[]} */ argv) {
     "ai",
     "lint",
     "jobs",
+    "node",
     "config",
   ]
     .map((c) => `${c} ${findings.filter((f) => f.check === c).length}`)

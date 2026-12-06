@@ -6,6 +6,7 @@ import test from "node:test";
 import { againstBase } from "../bin/shared.mjs";
 import { isWarning } from "../bin/shared/core.mjs";
 import { checkJobs } from "../bin/shared/jobs.mjs";
+import { checkNode } from "../bin/shared/node.mjs";
 import { FORMAT_CHECK_SCRIPT, LINT_SCRIPT, checkLint } from "../bin/shared/workflows.mjs";
 import { tree } from "./fixtures/shared.mjs";
 
@@ -112,4 +113,71 @@ test("PLANT: on a pull request a failure the base already has is a warning, and 
   assert.match(judged[0].message, /already on the base branch/);
   // A warning on the base excuses nothing: only a failure there is the repository's state.
   assert.equal(isWarning(againstBase([added], [{ ...added, warn: true }])[0]), false);
+});
+
+test("PLANT: an app whose engines.node is not its exact .nvmrc is told, as a warning until 0.75.0; a library, a waiver and a matching app pass", () => {
+  const app = (/** @type {Record<string, unknown>} */ pkg) =>
+    JSON.stringify({ private: true, ...pkg });
+  const good = { "package.json": app({ engines: { node: "26.13.1" } }), ".nvmrc": "26.13.1\n" };
+  assert.deepEqual(checkNode(tree(good), {}), []);
+  assert.deepEqual(
+    checkNode(tree({ ...good, ".nvmrc": "v26.13.1" }), {}),
+    [],
+    "a leading v is the same version",
+  );
+
+  const differs = checkNode(tree({ ...good, ".nvmrc": "26.14.0" }), {});
+  assert.equal(differs.length, 1);
+  assert.match(differs[0].message, /engines\.node is "26\.13\.1" but \.nvmrc is 26\.14\.0/);
+  assert.ok(isWarning(differs[0], "0.74.0") && !isWarning(differs[0], "0.75.0"));
+
+  const range = checkNode(
+    tree({ ...good, "package.json": app({ engines: { node: ">=26" } }) }),
+    {},
+  );
+  assert.match(range[0].message, /engines\.node is ">=26" but \.nvmrc is 26\.13\.1/);
+  assert.match(
+    checkNode(tree({ ...good, "package.json": app({}) }), {})[0].message,
+    /engines\.node is missing/,
+  );
+  assert.match(
+    checkNode(tree({ ...good, ".nvmrc": "26" }), {})[0].message,
+    /an app pins an exact version/,
+  );
+  assert.match(
+    checkNode(tree({ "package.json": app({ engines: { node: "26.13.1" } }) }), {})[0].message,
+    /no \.nvmrc/,
+  );
+  assert.deepEqual(
+    checkNode(tree({ ...good, ".node-version": "24.1.0" }), {}).map((f) => f.file),
+    [".node-version"],
+  );
+  assert.deepEqual(checkNode(tree({ ...good, ".node-version": "26.13.1\n" }), {}), []);
+
+  // A library keeps a range: no "private": true, or kind "package", or a waiver.
+  const library = {
+    "package.json": JSON.stringify({ engines: { node: ">=24" } }),
+    ".nvmrc": "26.13.1",
+  };
+  assert.deepEqual(checkNode(tree(library), {}), []);
+  assert.deepEqual(
+    checkNode(tree({ ...library, "package.json": app({ engines: { node: ">=24" } }) }), {
+      apps: { ".": "package" },
+    }),
+    [],
+  );
+  const waived = { waive: { node: "why" } };
+  assert.deepEqual(checkNode(tree({ ...good, ".nvmrc": "24.0.0" }), waived), []);
+
+  // A workspace: the root is judged; a private member only when it declares engines.node, against the nearest .nvmrc.
+  const workspace = {
+    "package.json": app({ engines: { node: "26.13.1" } }),
+    ".nvmrc": "26.13.1",
+    "apps/web/package.json": app({}),
+    "apps/api/package.json": app({ engines: { node: "24.1.0" } }),
+  };
+  assert.deepEqual(
+    checkNode(tree(workspace), {}).map((f) => f.file),
+    ["apps/api/package.json"],
+  );
 });
