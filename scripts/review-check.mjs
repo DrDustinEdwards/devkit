@@ -17,6 +17,8 @@
 
 import { appendFileSync } from "node:fs";
 
+import { isMain } from "../node/is-main.mjs";
+
 const CAPSID = "https://mcp.dustinedwards.info";
 const AUDIENCE = "capsid-review";
 const CHECK_NAME = "review verdict";
@@ -118,7 +120,7 @@ async function writeCheck(output) {
     );
 }
 
-if (import.meta.main) {
+if (isMain(import.meta.url)) {
   const output = checkOutput(await askCapsid());
   console.log(`${output.title}\n\n${output.summary}`);
   if (process.env.GITHUB_STEP_SUMMARY)

@@ -124,8 +124,21 @@ async function main() {
   const n = totals(rows, fresh);
   const o = totals(rows, old);
   const minRequests = Number(env.MIN_REQUESTS);
+  const minErrors = Number(env.MIN_ERRORS);
+  // A missing or blank limit reads as NaN, which no count is ever below: the gate would pass whatever the rates.
+  if (
+    !Number.isFinite(minRequests) ||
+    !Number.isFinite(minErrors) ||
+    !env.MIN_REQUESTS ||
+    !env.MIN_ERRORS
+  ) {
+    console.log(
+      "::error::MIN_REQUESTS and MIN_ERRORS must be set to numbers; nothing was promoted or rolled back.",
+    );
+    return 3;
+  }
   console.log(`new ${fresh}: ${pct(n)}; old ${old}: ${pct(o)}`);
-  const v = verdict(n, o, { minRequests, minErrors: Number(env.MIN_ERRORS) });
+  const v = verdict(n, o, { minRequests, minErrors });
   if (v === "few") {
     console.log(
       `::warning::version ${fresh} served ${n.requests} requests since the split, under ${minRequests}, too few to compare error rates; promoting on the live gate alone.`,

@@ -87,7 +87,8 @@ test("pr.yml runs each check after any other check failed, and fails at the end 
     );
     if (id) ids.push(id);
   }
-  const result = pr.slice(pr.indexOf("- name: Result"));
+  const resultAt = pr.indexOf("- name: Result");
+  const result = pr.slice(resultAt, pr.indexOf("\n  review:", resultAt));
   assert.match(result, /if: \$\{\{ !cancelled\(\) \}\}/);
   for (const id of ids) assert.ok(result.includes(`steps.${id}.outcome`), `the result reads ${id}`);
   assert.match(result, /exit 1/);
