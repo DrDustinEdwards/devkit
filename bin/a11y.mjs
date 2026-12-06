@@ -128,6 +128,10 @@ export async function main() {
     );
     return 2;
   }
+  if (!/^\d+$/.test(values["max-pages"] ?? "")) {
+    console.error(`devkit-a11y: --max-pages must be a whole number, got "${values["max-pages"]}"`);
+    return 2;
+  }
   const origin = values.origin.replace(/\/$/, "");
   const base = values.from?.replace(/\/$/, "") ?? origin;
   const playwright = load("playwright");
@@ -145,10 +149,6 @@ export async function main() {
     return 2;
   }
   const max = Number(values["max-pages"]);
-  if (!Number.isInteger(max) || max < 0) {
-    console.error(`devkit-a11y: --max-pages must be a whole number, got "${values["max-pages"]}"`);
-    return 2;
-  }
   let picks = pickPages(base, await sitemapUrls(origin, base), max);
   if (picks.length < 3) {
     // A sitemap of one or two pages: the home page's own links fill it out.
