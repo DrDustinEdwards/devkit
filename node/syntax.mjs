@@ -410,7 +410,8 @@ export function bindingUses(sf, binding) {
   // Aliases first, in one pass, so a use before its textual declaration is still resolved.
   /** @param {ts.Node} n */
   const collect = (n) => {
-    if (ts.isVariableDeclaration(n)) {
+    // A destructured parameter, `fetch(req, { MEDIA_REVISIONS })`, aliases the binding as a declaration does.
+    if (ts.isVariableDeclaration(n) || ts.isParameter(n)) {
       if (ts.isIdentifier(n.name) && n.initializer && refersTo(n.initializer)) {
         aliases.add(n.name.text);
       }

@@ -138,6 +138,8 @@ await test("a delete through an alias, a destructure or a bracket is caught", ()
     "const b = env.MEDIA_REVISIONS; await b.delete(k);",
     "const { MEDIA_REVISIONS: m } = env; await m.delete(k);",
     'await env["MEDIA_REVISIONS"].delete(k);',
+    "async function fetch(req, { MEDIA_REVISIONS }) { await MEDIA_REVISIONS.delete(k); }",
+    "async function fetch(req, { MEDIA_REVISIONS: m }) { await m.delete(k); }",
   ]) {
     assert.equal(bindingUses(parseSource("x.ts", src), "MEDIA_REVISIONS").deletes.length, 1, src);
   }
