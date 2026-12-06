@@ -365,12 +365,20 @@ jobs:
           # A version upload leaves the Worker's triggers as they were (Cloudflare Docs, "Deployment management"): routes,
           # custom domains and cron schedules apply only through `triggers deploy`, from the same config, so a changed
           # cron is never left behind the code that expects it.
-          npx --yes "wrangler@${WRANGLER_VERSION}" triggers deploy --name "$WORKER"
+          # The split is live now, so the ids are recorded before anything else can fail, for the live gate and the rollback.
           {
             echo "version-id=${version}"
             echo "previous-version-id=${previous}"
             echo "split-at=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
           } >> "$GITHUB_OUTPUT"
+          # A failure here fails the deploy job, which skips the live gate and its rollback, so this step sends every request
+          # back to the version it shared with before it exits.
+          if ! npx --yes "wrangler@${WRANGLER_VERSION}" triggers deploy --name "$WORKER"; then
+            echo "::error::triggers deploy failed after the version went live at ${GRADUAL}%; sending all traffic back to ${previous}."
+            npx --yes "wrangler@${WRANGLER_VERSION}" versions deploy "${previous}@100%" --name "$WORKER" --message "${GITHUB_SHA} refused: triggers deploy failed" --yes
+            echo "triggers deploy failed; ${previous} is back at 100%" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
           {
             echo "deployed ${GITHUB_SHA} as ${WORKER} version ${version} to ${GRADUAL}% of traffic, beside ${previous}, in attempt ${GITHUB_RUN_ATTEMPT}. To send everything back:"
             echo ""
