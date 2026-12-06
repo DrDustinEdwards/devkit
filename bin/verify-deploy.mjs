@@ -55,17 +55,16 @@ async function read(origin, path, tag) {
  * @returns {{ code: 0 | 1 | 3, lines: string[] }}
  */
 export function verdict(got) {
-  const reads = [...got.pages, ...(got.health ? [got.health] : [])];
-  const unreachable = reads.filter((r) => r.error);
-  if (unreachable.length > 0)
-    return { code: 3, lines: unreachable.map((r) => `${r.path} could not be read: ${r.error}`) };
+  const unreachable = [...got.pages, ...(got.health ? [got.health] : [])].filter((r) => r.error);
   const lines = [];
   let code = /** @type {0 | 1 | 3} */ (0);
+  // A refusal in any read that completed decides it, whatever else could not be read: a 500 beside a timeout still rolls back.
   for (const p of got.pages) {
+    if (p.error) continue;
     lines.push(`${p.path} answered ${p.status}`);
     if (p.status !== 200) code = 1;
   }
-  if (got.health) {
+  if (got.health && !got.health.error) {
     let status = "";
     try {
       status = String(JSON.parse(got.health.text)?.status ?? "");
@@ -77,7 +76,10 @@ export function verdict(got) {
     );
     if (status === "fail" || !status) code = 1;
   }
-  if (code === 0 && got.assetProblems) {
+  for (const r of unreachable) lines.push(`${r.path} could not be read: ${r.error}`);
+  if (code === 1) return { code, lines };
+  if (unreachable.length > 0) return { code: 3, lines };
+  if (got.assetProblems) {
     if (got.assetProblems.length > 0) {
       lines.push(`assets not answering 200: ${got.assetProblems.join(", ")}`);
       code = 3;

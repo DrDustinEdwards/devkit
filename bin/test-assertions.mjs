@@ -27,8 +27,10 @@ import { isMain, walkFiles } from "../node/index.mjs";
 import { escapeAnnotation, fail } from "./annotate.mjs";
 import { readConfig } from "./site-config.mjs";
 
+// The callee is one of the stems itself (`assert.equal(`, `expect(`), or a stem continued in camelCase or snake_case and called
+// (`assertSame(`, `check_order(`). `checkout.clone()`, `checkbox.click()` and `shouldUpdate.current` are other names.
 const ASSERTING =
-  /\b(?:assert|expect|check|verify|ensure|validate|must|fail|should|done)\w*\s*[.(]|\.(?:rejects|resolves)\b|\bt\.assert\b/i;
+  /(?<![\w$])(?:(?:assert|expect|check|verify|ensure|validate|must|fail|should|done)\s*[.(]|(?:assert|expect|check|verify|ensure|validate|must|fail|should|done)(?:[A-Z_]\w*)\s*\()|\.(?:rejects|resolves)\b|(?<![\w$])t\.assert\b/;
 const CALL = /(?<![\w.$])(?:test|it)\s*\(/g;
 const REGEX_CAN_START_AFTER =
   /[(,=:!&|?{};[+\-*%<>~^]$|(?:^|[^\w$.])(?:return|typeof|case|void|delete|in|of|await|yield)$/;
@@ -88,12 +90,74 @@ function endOfTemplate(source, start) {
 }
 
 /**
+ * The source with every comment, string, template literal and regex literal blanked to spaces (newlines kept), so a word in
+ * one of them is never read as code and every index still points at the same place in the original.
+ *
+ * @param {string} source
+ * @returns {string}
+ */
+export function maskSource(source) {
+  const out = source.split("");
+  const blank = (/** @type {number} */ from, /** @type {number} */ to) => {
+    for (let k = from; k < to && k < out.length; k += 1) if (out[k] !== "\n") out[k] = " ";
+  };
+  for (let i = 0; i < source.length; i += 1) {
+    const ch = source[i];
+    const next = source[i + 1];
+    let end = i;
+    if (ch === "/" && next === "/") {
+      end = source.indexOf("\n", i);
+      if (end < 0) end = source.length;
+      blank(i, end);
+      i = end - 1;
+      continue;
+    }
+    if (ch === "/" && next === "*") {
+      end = source.indexOf("*/", i + 2);
+      end = end < 0 ? source.length : end + 2;
+      blank(i, end);
+      i = end - 1;
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      let k = i + 1;
+      for (; k < source.length && source[k] !== ch && source[k] !== "\n"; k += 1)
+        if (source[k] === "\\") k += 1;
+      blank(i + 1, k);
+      i = k;
+      continue;
+    }
+    if (ch === "`") {
+      end = endOfTemplate(source, i);
+      blank(i + 1, end);
+      i = end;
+      continue;
+    }
+    if (ch === "/" && REGEX_CAN_START_AFTER.test(source.slice(Math.max(0, i - 12), i).trimEnd())) {
+      let inClass = false;
+      let k = i + 1;
+      for (; k < source.length; k += 1) {
+        if (source[k] === "\\") k += 1;
+        else if (source[k] === "[") inClass = true;
+        else if (source[k] === "]") inClass = false;
+        else if (source[k] === "/" && !inClass) break;
+        else if (source[k] === "\n") break;
+      }
+      blank(i + 1, k);
+      i = k;
+      continue;
+    }
+  }
+  return out.join("");
+}
+
+/**
  * Functions this file declares whose bodies assert, so a test that calls one is asserting.
  *
  * @param {string} source
  * @returns {string[]}
  */
-function assertingHelpers(source) {
+function assertingHelpers(source, masked = source) {
   /** @type {string[]} */
   const names = [];
   const declaration =
@@ -102,7 +166,7 @@ function assertingHelpers(source) {
     const name = match[1] ?? match[2];
     const open = source.indexOf("{", (match.index ?? 0) + match[0].length);
     if (open < 0 || !name) continue;
-    if (ASSERTING.test(source.slice(open, closeOf(source, open)))) names.push(name);
+    if (ASSERTING.test(masked.slice(open, closeOf(source, open)))) names.push(name);
   }
   return names;
 }
@@ -112,13 +176,14 @@ function assertingHelpers(source) {
  * @returns {Array<{ line: number, name: string }>} the tests that assert nothing, by the line of the call
  */
 export function testsWithoutAssertions(source) {
-  const helpers = assertingHelpers(source);
+  const masked = maskSource(source);
+  const helpers = assertingHelpers(source, masked);
   /** @type {Array<{ line: number, name: string }>} */
   const found = [];
-  for (const match of source.matchAll(CALL)) {
+  for (const match of masked.matchAll(CALL)) {
     const open = (match.index ?? 0) + match[0].length - 1;
     const end = closeOf(source, open);
-    const call = source.slice(open, end);
+    const call = masked.slice(open, end);
     // `test.skip`, `test.todo` and `test.each` are not matched by CALL; a call with no function in it is not a test.
     if (!/=>|\bfunction\b/.test(call)) continue;
     if (
@@ -126,7 +191,7 @@ export function testsWithoutAssertions(source) {
       helpers.some((helper) => new RegExp(`(?<![\\w.$])${helper}\\s*\\(`).test(call))
     )
       continue;
-    const name = /^\(\s*(["'`])([^]*?)\1/.exec(call)?.[2] ?? "(unnamed)";
+    const name = /^\(\s*(["'`])([^]*?)\1/.exec(source.slice(open, end))?.[2] ?? "(unnamed)";
     found.push({ line: source.slice(0, open).split("\n").length, name });
   }
   return found;
@@ -154,7 +219,7 @@ function main() {
     })) {
       files++;
       const source = readFileSync(file, "utf8");
-      scanned += [...source.matchAll(CALL)].length;
+      scanned += [...maskSource(source).matchAll(CALL)].length;
       for (const f of testsWithoutAssertions(source))
         problems.push(
           `${relative(root, file).replaceAll("\\", "/")}:${f.line} "${f.name}" calls no assertion, so it cannot fail`,

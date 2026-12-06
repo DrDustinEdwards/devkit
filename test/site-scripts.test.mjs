@@ -13,6 +13,7 @@ import { fileURLToPath } from "node:url";
 import { plan } from "../bin/db-migrate.mjs";
 import { countGates } from "../bin/gates.mjs";
 import { testsWithoutAssertions } from "../bin/test-assertions.mjs";
+import { verdict } from "../bin/verify-deploy.mjs";
 import { scanContent } from "../bin/tokens.mjs";
 import { siteScript } from "../vite/site-script.mjs";
 
@@ -185,6 +186,13 @@ test("test-assertions: flags a test that asserts nothing, accepts every assertio
     "a",
   ]);
   assert.deepEqual(names('test("a", () => { const s = `${ {a: 1}.a }`; assert.ok(s); });'), []);
+  // A word in a comment or a string is not a call, and a longer name that only starts with a stem is another name.
+  assert.deepEqual(names(`test("a", () => { // assert.equal(1, 1)\n run(1); });`), ["a"]);
+  assert.deepEqual(names(`test("a", () => { const s = "assert.equal(1, 1)"; run(s); });`), ["a"]);
+  assert.deepEqual(names(`test("a", () => { checkout.clone(); checkbox.click(); });`), ["a"]);
+  assert.deepEqual(names(`test("a", () => { run(shouldUpdate.current); });`), ["a"]);
+  assert.deepEqual(names(`test("a", () => { assertSame(run(1), 2); });`), []);
+  assert.deepEqual(names(`// test("c", () => {})\ntest("a", () => { assert.ok(1); });`), []);
   const files = (/** @type {string} */ body) => ({ "t/a.test.mjs": body });
   const cfg = (/** @type {object} */ o) => JSON.stringify({ dirs: ["t"], ...o });
   const bare = `test("x", () => { run(); });`;
@@ -244,4 +252,15 @@ test("verify-deploy: 0 on a served site, 1 on a refusal, 3 when it could not dec
     server.close();
   }
   assert.equal(await verify(["http://127.0.0.1:1"]), 3);
+});
+
+test("verify-deploy: a refusal beside an unreadable page is still a refusal", () => {
+  const ok = { path: "/", status: 200, text: "", error: "" };
+  const refused = { path: "/broken", status: 500, text: "", error: "" };
+  const lost = { path: "/slow", status: 0, text: "", error: "timed out" };
+  const got = (/** @type {object[]} */ pages) => ({ pages, health: null, assetProblems: null });
+  assert.equal(verdict(got([refused, lost])).code, 1);
+  assert.match(verdict(got([refused, lost])).lines.join("\n"), /\/broken answered 500/);
+  assert.equal(verdict(got([ok, lost])).code, 3);
+  assert.equal(verdict(got([ok])).code, 0);
 });
