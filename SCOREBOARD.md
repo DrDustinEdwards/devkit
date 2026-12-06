@@ -156,7 +156,7 @@ Builder: Complete shared charts. Verifier: Verify backups, repo settings and rem
 - ❌ Package: no verifier has checked the package
 - ❌ dustinedwards.info: chart-audit: 1 errors
   - C2: https://dustinedwards.info/writing/site-search-on-d1 "Search latency on dustinedwards.info, 25 requests, November " (bar): no source line
-- 🟡 Capsid Portal: failed on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- 🟡 Capsid Portal: could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 
 ### 11. AI and MCP
 
@@ -164,13 +164,13 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 
 - 🟡 Package: Closed since 2026-10-31: toolsForGrant, icons, cancel on close and toolListHash exist and are used by Carrel, Foxing, Capsid and dustinedwards MCP; fireOnce is used by Carrel; the tool-call log has export, 90 day retention, a health alert and an owner page per server (linked from the Portal Agents view); shared agent keys exist in ./agent-keys; the suggester in site-api 0.46.1 has feature metadata, a timeout, a JSON schema, a prose check and leaves Llama out of the Claude-only prose checks; a reusable conformance workflow exists. Still open: devkit has no static AI rules and no tool-list pin comparison (areas.json passes no --tools-hash, so T12 only warns); the live check lists about 25 item ids but the old 89 item checklist could not be found, so coverage is not proven; the live tools/list, conformance and burst checks run only with a test grant, which this sandbox lacks.
 - 🟡 dustinedwards.info: Closed: site-api is pinned at 0.46.1 (current); a cut answer is never cached; gateway tags use {app, feature}; ai-audit live: 0 errors, 0 warnings. Still open: Ask's question is not wrapped in untrusted() (C10; wrapping breaks AI Search retrieval, so this is a known limit, not a pass); that Ask's calls reach the gateway is set on the AI Search instance and cannot be checked from here.
-- 🟡 Foxhound: failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
+- 🟡 Foxhound: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Capsid explorer: Closed: the AI Search call is raced against an 8 s timeout and an upstream error goes to the log only, so the caller gets a fixed sentence. Still open: the gateway is attached only when the AI_GATEWAY_ID dashboard var is set, and whether it is set live cannot be checked from here.
-- 🟡 Capsid MCP: failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
-- 🟡 Foxhound admin MCP: failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
-- 🟡 Dustin Edwards admin MCP: failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
-- 🟡 Carrel MCP: failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
-- 🟡 Foxing admin MCP: failed on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
+- 🟡 Capsid MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
+- 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
+- 🟡 Dustin Edwards admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
+- 🟡 Carrel MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
+- 🟡 Foxing admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 
 ### 12. Checks and tooling
 
