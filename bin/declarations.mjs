@@ -160,7 +160,13 @@ async function main() {
     try {
       execFileSync(tsc, ["-p", work], { cwd: root, encoding: "utf8", stdio: "pipe" });
     } catch (error) {
-      const out = /** @type {{ stdout?: string }} */ (error).stdout ?? String(error);
+      const failure = /** @type {{ stdout?: string, status?: number | null }} */ (error);
+      if (typeof failure.stdout !== "string" || typeof failure.status !== "number") {
+        console.log(`::error::${escapeAnnotation(`declarations: tsc did not run: ${String(error)}`)}`);
+        process.exitCode = 1;
+        return;
+      }
+      const out = failure.stdout;
       const lines = out.split("\n").filter((line) => line.includes("error TS2883"));
       if (lines.length > 0) {
         console.log(

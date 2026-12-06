@@ -314,13 +314,15 @@ export async function scanPage(
   /** @type {Record<string, any>} */
   const scan = { url, why };
   // bypassCSP: a style-src 'self' policy would refuse the injected text spacing, as it refuses the bookmarklet.
-  const context = await browser.newContext({
-    viewport: { width: 1440, height: 900 },
-    colorScheme: "light",
-    bypassCSP: true,
-  });
-  await context.addInitScript(SELECTOR + STYLE);
+  /** @type {any} */
+  let context;
   try {
+    context = await browser.newContext({
+      viewport: { width: 1440, height: 900 },
+      colorScheme: "light",
+      bypassCSP: true,
+    });
+    await context.addInitScript(SELECTOR + STYLE);
     const page = await context.newPage();
     scan.status = (await page.goto(url, { waitUntil: "load", timeout: 45_000 }))?.status();
     await settle(page, 800);
@@ -362,7 +364,7 @@ export async function scanPage(
       .split("\n")[0]
       .slice(0, 200);
   } finally {
-    await context.close().catch(() => {});
+    await context?.close().catch(() => {});
   }
   await sleep(PAUSE_MS);
   return scan;

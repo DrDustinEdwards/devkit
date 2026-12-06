@@ -12,7 +12,7 @@ export function callWithKey(
   /** @type {string} */ fn,
   /** @type {string} */ key,
 ) {
-  const named = new RegExp(String.raw`(?<![\w$.])${key}\s*:`, "y");
+  const named = new RegExp(String.raw`(?<![\w$.])${key}\s*(?::|(?=[,}]))`, "y");
   for (const m of text.matchAll(new RegExp(String.raw`\b${fn}\(\{`, "g")))
     for (let i = m.index + m[0].length, depth = 1; i < text.length && depth > 0; i++) {
       const c = text[i];

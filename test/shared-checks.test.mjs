@@ -181,3 +181,12 @@ test("PLANT: an app whose engines.node is not its exact .nvmrc is told, as a war
     ["apps/api/package.json"],
   );
 });
+
+test("callWithKey: a shorthand key counts as passed", async () => {
+  const { callWithKey } = await import("../bin/shared/core.mjs");
+  assert.equal(callWithKey("standardSiteApi({ indexNow })", "standardSiteApi", "indexNow"), true);
+  assert.equal(callWithKey("standardSiteApi({ indexNow, a: 1 })", "standardSiteApi", "indexNow"), true);
+  assert.equal(callWithKey("standardSiteApi({ indexNow: key })", "standardSiteApi", "indexNow"), true);
+  assert.equal(callWithKey("standardSiteApi({ other })", "standardSiteApi", "indexNow"), false);
+  assert.equal(callWithKey("standardSiteApi({ x: { indexNow } })", "standardSiteApi", "indexNow"), false);
+});
