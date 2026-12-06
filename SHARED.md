@@ -219,7 +219,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `.`: `COMPLETE_MARKER`, `DEFAULT_PREFIX`, `LATEST_POINTER`, `latestPointerKey`, `SCHEMA_SIDECAR`, `dumpDatabase`, `runIdFor`, `writeCompleteMarker`, `BackupIncomplete`, `CREDENTIAL_COLUMN`, `columnNames`, `credentialProblems`, `runCheckedBackup`, `standardProblems`, `restoreDump`, `DEFAULT_MIN_KEPT`, `DEFAULT_RETENTION`, `DEFAULT_RETENTION_DAYS`, `DEFAULT_STALE_HOURS`, `backupHealth`, `latestDump`, `pruneDumps`, `rotatedDump`, `rotationIds`, `selectStaleRuns`, `readDumpJson`, `listAllKeys`, `readPlan`, `DEFAULT_KEEP_DELETED_DAYS`, `DEFAULT_MAX_OBJECTS`, `DEFAULT_TIME_BUDGET_MS`, `FILES_COMPLETE`, `FILES_PREFIX`, `SOURCE_ETAG`, `backupFiles`, `filesHealth`, `restoreFiles`, `D1_MAX_STATEMENT_BYTES`, `SCRATCH_PREFIX`, `guardStatements`, `runRestoreDrill`, `scratchName`, `createSiteBackup`
 - bins: `d1-dump`
 
-## devkit 0.74.1 (DrDustinEdwards/devkit)
+## devkit 0.74.2 (DrDustinEdwards/devkit)
 
 - `./node`: `assertFloor`, `createTally`, `walkFiles`, `readDevVar`, `isMain`, `parseJsonc`
 - `./node/syntax`: `parseSource`, `propertyReads`, `interfaceMembers`, `findAction`, `intentBranches`, `objectConst`, `stringArrayConst`, `propertyValue`, `isLiteralString`, `bindingUses`, `ts`
@@ -238,7 +238,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - bins: `devkit-a11y`, `devkit-bootstrap`, `devkit-check-trailers`, `devkit-conformance`, `devkit-console`, `devkit-css-vars`, `devkit-db-migrate`, `devkit-declarations`, `devkit-deploy-install`, `devkit-destructive`, `devkit-gates`, `devkit-keep-assets`, `devkit-live`, `devkit-migrations`, `devkit-mutation-report`, `devkit-no-bloat`, `devkit-ops-audit`, `devkit-pre-push`, `devkit-rollout-percent`, `devkit-route-weight`, `devkit-secrets`, `devkit-shared`, `devkit-test-assertions`, `devkit-tokens`, `devkit-verify-deploy`, `devkit-warm`
 - Claude Code hooks (`claude/hooks`, run from `.claude/settings.json`, README "The shared Claude Code hooks"): `no-em-dash.sh`, `scoped-git-add.sh`, `pre-push.sh`
 
-## Capsomer 0.165.1 (DrDustinEdwards/capsomer)
+## Capsomer 0.166.0 (DrDustinEdwards/capsomer)
 
 - `./token-check`: `stripCss`, `readDeclarations`, `resolveToken`, `tokenScale`, `rawValues`, `invalidValues`, `fixCss`
 - `./build`: `CAPSOMER_ROOT`, `inlineCss`, `capsomerStylesheet`, `copyFonts`, `minifyCss`, `bundleScript`
@@ -339,7 +339,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./behavior/offline-keep`: `DEFAULT_CACHE`, `keepSupported`, `workerUrl`, `filesOfPage`, `isKept`, `keep`, `remove`, `enhance`
 - `./behavior/pagination`: `pageItems`, `showingRange`, `statusText`, `pageCountOf`, `parsePage`, `pageEnvelope`, `pageHref`, `pageRelLinks`, `render`, `setPage`, `enhance`
 - `./behavior/pdf-viewer`: `MIN_SCALE`, `MAX_SCALE`, `SCALE_STEP`, `DEFAULT_SCALE`, `clampView`, `start`, `enhance`
-- `./behavior/people-roles`: `SOON_DAYS`, `REASON_MISSING`, `dayText`, `timeText`, `daysLeft`, `accessText`, `endsSoon`, `syncText`, `actionText`, `cloudflareText`, `endHelp`, `tallyText`, `confirmRemove`, `rowActions`, `followTitle`, `updateTally`, `enhance`, `pluralTitle`, `manageLead`, `personFromParam`, `roleSavedText`, `roleFailedText`, `personName`
+- `./behavior/people-roles`: `SOON_DAYS`, `REASON_MISSING`, `dayText`, `timeText`, `daysLeft`, `accessText`, `endsSoon`, `actionText`, `endHelp`, `tallyText`, `confirmRemove`, `rowActions`, `followTitle`, `updateTally`, `enhance`, `pluralTitle`, `manageLead`, `personFromParam`, `roleSavedText`, `roleFailedText`, `personName`
 - `./behavior/permission-matrix`: `holdings`, `holders`, `showView`, `enhance`
 - `./behavior/player`: `RATE_MIN`, `RATE_MAX`, `RATE_STEP`, `SPEEDS`, `SLEEP_MINUTES`, `RESUME_TAIL_SECONDS`, `RESUME_SAVE_SECONDS`, `RESTART_SECONDS`, `clampRate`, `clampVolume`, `resumePoint`, `playerStorage`, `formatTime`, `spokenTime`, `formatRate`, `sleepLabel`, `activeChapterIndex`, `mediaSession`, `setPositionState`, `clearPositionState`, `trackMetadata`, `setSessionHandlers`, `STARTED_ATTRIBUTE`, `AUDIO_SELECTOR`, `loadTrack`, `startTrack`, `playheadCue`, `TRANSCRIPT_TRACK_LABEL`, `wireClip`, `enhance`
 - `./behavior/poll`: `shares`, `setShares`, `enhance`
