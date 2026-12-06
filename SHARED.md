@@ -88,11 +88,12 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.191.0 (DrDustinEdwards/site-runtime)
+## site-runtime 0.192.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
-- `./csp`: `generateNonce`, `scriptHash`, `integrityHash`, `buildPolicy`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `broadSource`, `buildContentSecurityPolicy`, `CSP_REPORT_PATH`, `CSP_REPORT_GROUP`, `CLOUDFLARE_WEB_ANALYTICS`, `buildStagedPolicy`, `integrityPolicy`, `renewNonce`, `reportingEndpoints`
+- `./csp`: `generateNonce`, `scriptHash`, `integrityHash`, `buildPolicy`, `broadSource`, `buildContentSecurityPolicy`, `CSP_REPORT_PATH`, `CSP_REPORT_GROUP`, `buildStagedPolicy`, `integrityPolicy`, `renewNonce`, `reportingEndpoints`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`
+- `./page-tags`: `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CLOUDFLARE_WEB_ANALYTICS`
 - `./page-headers`: `pageSecurity`
 - `./context`: `cloudflareContext`, `cspNonceContext`, `serverTimingContext`, `previewContext`, `getEnv`, `getExecutionContext`, `getNonce`, `getTimings`
 - `./kv-cache`: `kvCached`, `KV_MIN_TTL`
@@ -145,13 +146,12 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./doc-room`: `DocRoom`, `viewerRequest`, `readViewer`, `withinLimit`, `suggestOnly`, `applyComment`, `viewerOf`, `messageBytes`, `DOC_ROOM_VIEWER_HEADER`, `ROLE_RECHECK_MS`, `MAX_SUGGESTION`, `MAX_EDIT`, `MAX_COMMENT`, `MAX_QUOTE`, `MAX_ANCHOR`
 - `./access-login`: `accessSaas`, `newSignIn`, `authorizationUrl`, `forgetKeys`, `remoteKeys`, `verifyJwt`, `verifyIdToken`, `finishSignIn`, `KEYS_MAX_AGE_MS`, `REFETCH_COOLDOWN_MS`
 - `./mcp-login`: `describeRedirect`, `loginHandler`, `isAdminUser`, `CONSENT_STYLE`, `DCR_CALLBACKS`, `allowedRedirects`, `registrationLimited`, `registrationRefusal`
-- `./audit-log`: `correlationId`, `loggedArgs`, `loggedResult`, `exportAuditLog`, `auditLogCheck`, `appendAudit`, `recordAudit`, `auditChainKey`, `verifyAuditChain`, `AUDIT_KEEP_DAYS`, `ToolCallLog`
+- `./audit-log`: `correlationId`, `loggedArgs`, `loggedResult`, `exportAuditLog`, `auditLogCheck`, `appendAudit`, `recordAudit`, `auditChainKey`, `verifyAuditChain`, `AUDIT_KEEP_DAYS`, `ToolCallLog`, `principalId`, `withoutEmails`
 - `./mcp-server`: `checkRateLimit`, `refuse`, `unauthorized`, `audienceRefusal`, `mcpOriginRefusal`, `mcpScopes`, `callerName`, `toolScope`, `toolsForGrant`, `authorizeCall`, `toolScopeChallenge`, `invokeTool`, `registerTools`, `outsideResult`, `MCP_PER_MINUTE`, `OUTSIDE_DATA_NOTICE`, `ApiLegError`, `callApi`, `routeMcpEra`, `withMcpHeaders`, `PROBE_METHODS`, `probeDoor`, `probeRefusal`, `mcpCacheHints`, `toolListHash`, `toolListProblems`
 - `./admin-mcp`: `adminMcpJobs`, `adminMcpOrigin`, `adminMcpWorker`, `ADMIN_MCP_OPERATOR_ROUTE`, `ADMIN_MCP_ROUTE`, `ADMIN_MCP_ORIGINS`
 - `./agent-keys`: `bearerToken`, `agentPrincipal`, `agentKeyNames`, `agentScopes`, `agentCaller`, `isProbeKey`, `probeCaller`, `AGENT_KEY_PREFIX`, `PROBE_KEY_SECRET`, `PROBE_PRINCIPAL`
 - `./owner-page`: `respond`, `originOf`, `listOwnerGrants`, `revokeOwnerGrant`, `readAuditLog`, `ownerPage`, `OWNER_PATH`, `OWNER_STYLE`
 - `./access`: `accessIssuer`, `accessKeys`, `accessToken`, `verifyAccessRequest`, `adminRoster`, `adminEmails`, `isAdminEmail`, `isMainAdmin`, `accessAdmin`, `accessSignInUrl`, `safeAdminNext`, `adminIdle`, `withAdminIdle`, `ACCESS_JWT_HEADER`, `ACCESS_COOKIE`, `ADMIN_IDLE_SECONDS`, `ADMIN_SEEN_COOKIE`, `ACCESS_LOGOUT_PATH`, `BACKGROUND_HEADER`
-- `./access-sync`: `postAccessSync`, `CAPSID_ORIGIN`
 - `./members`: `normalizeEmail`, `defineTitles`, `isExpired`, `reviewOpen`, `resolveActor`, `can`, `defaultEndDate`, `checkChange`, `auditRow`, `allowList`, `PRIMARY_OWNER`, `OWNER`, `MANAGE_MEMBERS`, `REVIEW_DAYS`
 - `./prose`: `VOICE_THRESHOLD`, `copiedRuns`, `describeFeature`, `distanceFrom`, `nearestPassages`, `profileOf`, `thresholdFor`, `NOT_JUST`, `OUT_OF_PLACE`, `PATTERNS`, `SIGNS`, `TELLS`, `WRITING_RULES`, `checkProse`, `sentenceSpread`, `voiceExcerpts`, `instructionFor`, `slopScan`
 - `./anthropic`: `untrusted`, `messages`, `structured`, `stream`, `UNTRUSTED_DATA_RULE`, `ANTHROPIC_VERSION`, `FAILURE_TEXT`, `DEPRECATIONS_URL`, `MODELS`, `MODEL_IDS`, `deprecationProblems`, `modelStatus`, `parseDeprecations`
