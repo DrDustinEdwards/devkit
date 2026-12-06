@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T16:18:55.176Z",
+ "as_of": "2026-12-06T22:56:33.124Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -303,12 +303,55 @@
      "clean_days": 35
     },
     "germomics": {
-     "status": "complete",
-     "reason": "Complete apart from Dustin's steps (CAA, DNSSEC, HSTS preload, TLS 1.2 minimum: /mnt/project-files/area2-round3/dustin-steps.md). Re-run live 21 Nov 2026 22:55 UTC with site-runtime 0.173.5 (`node bin/site-runtime-security.mjs --origin https://germomics.com`): 0 errors. Live headers by `curl -sI https://germomics.com`: CSP frame-src lists the embed hosts (C16) and COEP is Report-Only (credentialless) on this content site, on purpose (I3).",
-     "evidence": [
-      "https://germomics.com/"
-     ],
-     "clean_days": 32
+     "status": "missing",
+     "reason": "site-runtime-security: 4 errors",
+     "findings": [
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-wMbkK+Zdcg2foGzjSmzAtQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+      },
+      {
+       "severity": "error",
+       "check": "C15",
+       "detail": "https://germomics.com/ (200) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://germomics.com/episodes (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-A00VlnsXEN6Nkey3OOfXmg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+      },
+      {
+       "severity": "error",
+       "check": "C15",
+       "detail": "https://germomics.com/episodes (200) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://germomics.com/site-runtime-security-d14ec28b-44d1-4423-b4c4-455f0150401b (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-VCV1tYRloBZeafnMxHiRuQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+      },
+      {
+       "severity": "error",
+       "check": "C15",
+       "detail": "https://germomics.com/site-runtime-security-d14ec28b-44d1-4423-b4c4-455f0150401b (404) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-CP5C47VZlz8TFoEgBaUSPQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://germomics.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-h00eeo3CCU3ExcwiY5TTWQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+      },
+      {
+       "severity": "error",
+       "check": "C15",
+       "detail": "https://germomics.com/ (405) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match"
+      }
+     ]
     },
     "julieedwards-info": {
      "status": "complete",
@@ -979,14 +1022,40 @@
      "clean_days": 4
     },
     "julieedwards-info": {
-     "status": "partial",
-     "reason": "Photo is now in the library with srcset, sizes, width and height, placeholder, immutable size URLs and a sitemap image entry. Open: the fallback img path in the repo could not be read (the repo is not reachable from this session), so its sizing is unverified. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.",
-     "evidence": [
-      "https://julieedwards.info/",
-      "https://julieedwards.info/media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=640",
-      "https://julieedwards.info/sitemap.xml"
-     ],
-     "clean_days": 34
+     "status": "missing",
+     "reason": "site-runtime-images: 6 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is loading=\"lazy\" above the fold (y≈270 at 390, y≈283 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://julieedwards.info/media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.avif?v=a78445bc0643&w=640 is 640 px wide for /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 shown about 420 px wide at 1440 (DPR 1) on https://julieedwards.info/: 1.5 times what the screen needs"
+      },
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is the largest image above the fold at 390 px, likely the largest paint, and it is loading=\"lazy\""
+      },
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is the largest image above the fold at 390 px, likely the largest paint, with no fetchpriority=\"high\""
+      },
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is the largest image above the fold at 1440 px, likely the largest paint, and it is loading=\"lazy\""
+      },
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is the largest image above the fold at 1440 px, likely the largest paint, with no fetchpriority=\"high\""
+      }
+     ]
     },
     "txasm": {
      "status": "partial",
@@ -1148,32 +1217,17 @@
     },
     "germomics": {
      "status": "missing",
-     "reason": "site-runtime-speed: 12 errors",
+     "reason": "site-runtime-speed: 11 errors",
      "findings": [
       {
        "severity": "error",
        "check": "B1",
-       "detail": "https://germomics.com/subscribe not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
+       "detail": "https://germomics.com/theres-something-about-typhoid-mary not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo ORD then ORD"
       },
       {
        "severity": "error",
        "check": "B1",
-       "detail": "https://germomics.com/rabies-day-out not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://germomics.com/one-flew-over-the-kuru-nest not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://germomics.com/on-the-right-taq not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://germomics.com/data/cholera-soho-1854 not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX"
+       "detail": "https://germomics.com/a-sky-full-of-sars not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo ORD then ORD"
       },
       {
        "severity": "error",
@@ -1183,12 +1237,22 @@
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/rabies-day-out a conditional request with the page's own validator answered 200, not 304"
+       "detail": "https://germomics.com/archive a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/confessions-of-a-cholera-girl a conditional request with the page's own validator answered 200, not 304"
+       "detail": "https://germomics.com/privacy a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://germomics.com/terms a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://germomics.com/theres-something-about-typhoid-mary a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
@@ -1198,7 +1262,7 @@
       {
        "severity": "error",
        "check": "B7",
-       "detail": "https://germomics.com/about/dustin-edwards a conditional request with the page's own validator answered 200, not 304"
+       "detail": "https://germomics.com/games/phage-defense a conditional request with the page's own validator answered 200, not 304"
       },
       {
        "severity": "error",
@@ -1255,12 +1319,72 @@
     },
     "foxhound": {
      "status": "missing",
-     "reason": "site-runtime-speed: 1 errors",
+     "reason": "site-runtime-speed: 12 errors",
      "findings": [
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxhoundapp.com/pricing not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxhoundapp.com/product/disputes not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxhoundapp.com/docs/intelligence not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxhoundapp.com/decline-codes/processing-error not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxhoundapp.com/pricing a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxhoundapp.com/about a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxhoundapp.com/product/recovery a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxhoundapp.com/product/disputes a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxhoundapp.com/product/intelligence a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxhoundapp.com/docs/intelligence a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxhoundapp.com/decline-codes/processing-error a conditional request with the page's own validator answered 200, not 304"
+      },
       {
        "severity": "error",
        "check": "C5",
        "detail": "http://www.foxhoundapp.com/pricing/ http www page, other slash: 2 redirects (301 http://www.foxhoundapp.com/pricing/ > 301 https://foxhoundapp.com/pricing/ > 200 https://foxhoundapp.com/pricing)"
+      },
+      {
+       "severity": "warning",
+       "check": "F2",
+       "detail": "https://foxhoundapp.com/?speedcheck=tgliw34f an uncached render took 854 ms to the first byte (bar 600 ms)"
       },
       {
        "severity": "warning",
@@ -1276,8 +1400,213 @@
     },
     "foxing": {
      "status": "missing",
-     "reason": "site-runtime-speed: 1 errors",
+     "reason": "site-runtime-speed: 42 errors",
      "findings": [
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/awards not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/authors/a-a-milne not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/books/813-leblanc not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/awards/newbery-medal not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/authors/a-n-afanasyev not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/picks/bookofthemonthclub-orig not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/authors/a-w-tozer not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/ a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/books a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/picks a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/book-of-the-month a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/journal a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/about a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/accessibility a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/features a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/guide a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/app-guide a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/privacy a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/terms a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/awards/james-tait-black a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/picks/anthony-jeselnik a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/journal/archive a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/books/a-bid-for-fortune-boothby a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/picks/audacious a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/journal/frankenstein-monster-meaning a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/authors/a-merritt a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/books/a-bride-of-a-summers-day-pirkis a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/awards/nobel-literature a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/picks/barnes-noble a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/journal/great-gatsby-green-light-meaning a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/authors/a-n-afanasyev a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/books/a-christmas-carol-dickens a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/awards/pulitzer-fiction a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/picks/belletrist a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/journal/moby-dick-whale-symbolism a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/authors/a-p-herbert a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/books/a-confession-tolstoy a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/awards/pulitzer-poetry a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/picks/bookofthemonthclub-orig a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/journal/how-to-read-moby-dick a conditional request with the page's own validator answered 200, not 304"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/authors/a-w-tozer a conditional request with the page's own validator answered 200, not 304"
+      },
       {
        "severity": "warning",
        "check": "C2",
@@ -1301,311 +1630,19 @@
      ]
     },
     "carrel": {
-     "status": "missing",
-     "reason": "site-runtime-speed-static: 2 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://carrel.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://carrel.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://carrel.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 15 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://carrel.dustinedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://carrel.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 15 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://carrel.dustinedwards.info/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "enarratio": {
-     "status": "missing",
-     "reason": "site-runtime-speed-static: 8 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://enarratio.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://enarratio.dustinedwards.info/example no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://enarratio.dustinedwards.info/capsomer no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://enarratio.dustinedwards.info/shadcn no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://enarratio.dustinedwards.info/radix no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://enarratio.dustinedwards.info/material no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://enarratio.dustinedwards.info/astro no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://enarratio.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 26 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://enarratio.dustinedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 25 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://enarratio.dustinedwards.info/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "capsomer": {
      "status": "missing",
-     "reason": "site-runtime-speed-static: 41 errors",
+     "reason": "site-runtime-speed-static: 1 errors",
      "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/themes/color/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/not-found-report/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/data/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/icons/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/colors/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/accessibility/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/themes/typography/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/admin-shell/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/dialog/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/themes/radius/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/ai-engine-settings/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/form-hooks/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/themes/spacing/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/ai-job-buttons/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/hooks/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/themes/shadows/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/ai-sample/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/listbox/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/themes/motion/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/ambient/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/format/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/themes/dark-mode/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/anchor-bar/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/popover/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/annotated-document/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/router/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/annotated-figure/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/route-hooks/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/app-frame/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/state-hooks/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/approval-queue/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/primitives/trusted-html/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/approval-sheet/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/ask-panel/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/attention-list/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/author-list/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/authorship/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/switch-reason/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsomer.dustinedwards.info/components/avatar/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
       {
        "severity": "error",
        "check": "A3",
@@ -1624,276 +1661,14 @@
      ]
     },
     "prelum": {
-     "status": "missing",
-     "reason": "site-runtime-speed-static: 2 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://prelum.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://prelum.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 24 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://prelum.dustinedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 23 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse unused-javascript: Est savings of 41 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://prelum.dustinedwards.info/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "capsid": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 40 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/systems/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/numbers/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/code/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/capsid/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/accessibility/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/doc-search/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/capsid/containers/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_start_session/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/doc-search/1/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/d1-dump/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_find_docs/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/doc-search/2/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/d1-dump/containers/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_read_doc/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/doc-search/3/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/devkit/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_write_doc/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/doc-search/4/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/devkit/containers/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_delete_doc/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/doc-search/5/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/site-runtime/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_lint_namespace/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/doc-search/6/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/site-runtime/containers/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_read_repo/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/session-start/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/prelum/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_inspect_repo/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/session-start/1/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/prelum/containers/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_close_pr/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/session-start/2/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/capsomer/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_read_status/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/flows/session-start/3/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://capsid.dustinedwards.info/s/capsomer/containers/ no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://capsid.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 54 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://capsid.dustinedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://capsid.dustinedwards.info/ desktop Lighthouse unused-javascript: Est savings of 54 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://capsid.dustinedwards.info/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1976,12 +1751,15 @@
      "clean_days": 3
     },
     "bsw": {
-     "status": "complete",
-     "reason": "devkit-ops-audit (devkit live run --areas 8, by hand, 22 Nov 2026): pass, 0 errors, 0 warnings, 0 not measured, with GitHub read through the session's repository access. /health pass with backup pass; deployed sha read against the branch head. No restore drill workflow for this one (BSW is a mockup; the admin MCPs have no database of their own).",
-     "evidence": [
-      "https://bsw.dustin-edwards.workers.dev/health"
-     ],
-     "clean_days": 15
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "R1",
+       "detail": "https://github.com/DrDustinEdwards/bsw/actions/workflows/restore-drill.yml the restore drill has no completed run on the branch"
+      }
+     ]
     },
     "foxhound": {
      "status": "partial",

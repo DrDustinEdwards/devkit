@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-06 16:18 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-06 22:56 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -9,13 +9,13 @@ Newest run 2026-12-06 16:18 UTC. Filled only from the live checks and the verifi
 | Area | Package | dustinedwards.info | Germomics | julieedwards.info | TXASM | BSW | Foxhound | Foxing | Carrel | Enarratio | Capsomer | Prelum specimen | Capsid explorer | Capsid MCP | Foxhound admin MCP | Dustin Edwards admin MCP | Carrel MCP | Foxing admin MCP | Capsid Portal | Carrel Desk | Lines added | Lines removed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
 | 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
-| 2. Security headers and CSP | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
+| 2. Security headers and CSP | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
-| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | 🟡 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | · | · | · | · | · | · | · | +6536 | −3234 |
-| 8. Running and recovery | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
+| 6. Images and media | ✅ | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
+| 7. Speed and caching | 🟡 | ❌ | ❌ | ❌ | 🟡 | 🟡 | ❌ | ❌ | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
+| 8. Running and recovery | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❌ | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | ❌ | ✅ | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
@@ -38,6 +38,11 @@ Builder: Share SEO and other key site code. Verifier: Fresh verifier: re-sign of
 
 Builder: Complete shared security headers and CSP. Verifier: Verify security headers.
 
+- ❌ Germomics: site-runtime-security: 4 errors
+  - C15: https://germomics.com/ (200) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match
+  - C15: https://germomics.com/episodes (200) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match
+  - C15: https://germomics.com/site-runtime-security-d14ec28b-44d1-4423-b4c4-455f0150401b (404) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match
+  - C15: https://germomics.com/ (405) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
 ### 3. Sign-in and access
@@ -74,7 +79,12 @@ Builder: Complete shared images and media. Verifier: Re-sign partial devkit area
 
 - 🟡 dustinedwards.info: Open: the cohort photos on /teaching/phage-discovery carry no placeholder (the library picture on /about does). Closed and seen live: size URLs immutable, sitemap image entries, own post cards, Carrel share-image field, diagram sizes wired, transcript link on the home audio. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings. No diagram image was live to see.
 - 🟡 Germomics: failed on 2026-12-02, after Re-sign partial devkit areas signed; needs a fresh verifier
-- 🟡 julieedwards.info: Photo is now in the library with srcset, sizes, width and height, placeholder, immutable size URLs and a sitemap image entry. Open: the fallback img path in the repo could not be read (the repo is not reachable from this session), so its sizing is unverified. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
+- ❌ julieedwards.info: site-runtime-images: 6 errors
+  - A6: https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&amp;w=2048 is loading="lazy" above the fold (y≈270 at 390, y≈283 at 1440), so it waits for layout
+  - A7: https://julieedwards.info/media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.avif?v=a78445bc0643&amp;w=640 is 640 px wide for /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&amp;w=2048 shown about 420 px wide at 1440 (DPR 1) on https://julieedwards.info/: 1.5 times what the screen needs
+  - A5: https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&amp;w=2048 is the largest image above the fold at 390 px, likely the largest paint, and it is loading="lazy"
+  - A5: https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&amp;w=2048 is the largest image above the fold at 390 px, likely the largest paint, with no fetchpriority="high"
+  - A5: https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&amp;w=2048 is the largest image above the fold at 1440 px, likely the largest paint, and it is loading="lazy"
 - 🟡 TXASM: Open and cannot change now: og:image only resolves on workers.dev because txasm.org is still WordPress (Apache). Closed: brand-image upload goes through prepareUpload (byte check, GPS strip), card has CORP cross-origin, placeholder is passed from the library row. Unverified: credit and ImageObject (no content pictures on the live pages). Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 BSW: Now serves the logo through /media with srcset and sizes, has Carrel's API (401 without a key), 6 sitemap image entries, and the images check passes. Open: the repo is not reachable from this session, so uploads, the library and placeholder could not be read; the share card is still only the logo card. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 Foxhound: Closed live: footer SVG has loading and decoding, card has CORP cross-origin and a type. Open: the repo is not reachable from this session, so whether cover-picture.tsx now uses pictureProps could not be checked; no blog post with a cover was live; no image sitemap entries. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
@@ -88,44 +98,34 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Package: Three of the four check bugs are fixed in site-runtime 0.67.1 and proven. D1: the check sends a Chrome agent; on the devkit runner (run 41252992440, 1 Nov 00:10 UTC, check v0.67.1) D1 passes on all ten custom domains and fails only on txasm and bsw (workers.dev, accepted); curl with that agent gets 103 then 200 on all ten. B4: a 404 is judged by its cache-control; passes on Carrel, Capsomer, Enarratio, Prelum and the explorer (no B4 in the run). hashed(): needs a hash-like token; apple-touch-icon.png is no longer hashed (4 unit tests pass). Still wrong: the old path shortcut in hashed() treats every file under /assets/ or /islands/ as hashed, so C1 fails 5 times on the Capsid explorer, whose /assets files (capsomer.css, enarratio.css, explorer.css, theme.js, explorer.js) are deliberately unhashed (explorer/worker.mjs says so) and send public, max-age=3600, which is right for them. Until the check judges those by their names, or the explorer hashes them, the board stays red on that cell. A1/A3 have no data without the CrUX key (Dustin's; the run shows PageSpeed 429). Not caught in round 2 because a cloud session's Node cannot decode zstd, so the home page body was empty and no files were sampled.
 - ❌ dustinedwards.info: site-runtime-speed: 1 errors
   - C5: http://www.dustinedwards.info/about/ http www page, other slash: 2 redirects (301 http://www.dustinedwards.info/about/ &gt; 301 https://dustinedwards.info/about/ &gt; 200 https://dustinedwards.info/about)
-- ❌ Germomics: site-runtime-speed: 12 errors
-  - B1: https://germomics.com/subscribe not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
-  - B1: https://germomics.com/rabies-day-out not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
-  - B1: https://germomics.com/one-flew-over-the-kuru-nest not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
-  - B1: https://germomics.com/on-the-right-taq not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
-  - B1: https://germomics.com/data/cholera-soho-1854 not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo PDX then PDX
+- ❌ Germomics: site-runtime-speed: 11 errors
+  - B1: https://germomics.com/theres-something-about-typhoid-mary not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo ORD then ORD
+  - B1: https://germomics.com/a-sky-full-of-sars not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo ORD then ORD
+  - B7: https://germomics.com/writing a conditional request with the page's own validator answered 200, not 304
+  - B7: https://germomics.com/archive a conditional request with the page's own validator answered 200, not 304
+  - B7: https://germomics.com/privacy a conditional request with the page's own validator answered 200, not 304
 - ❌ julieedwards.info: site-runtime-speed: 1 errors
   - C5: http://www.julieedwards.info/accessibility/ http www page, other slash: 2 redirects (301 http://www.julieedwards.info/accessibility/ &gt; 301 https://julieedwards.info/accessibility/ &gt; 200 https://julieedwards.info/accessibility)
 - 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ Foxhound: site-runtime-speed: 1 errors
-  - C5: http://www.foxhoundapp.com/pricing/ http www page, other slash: 2 redirects (301 http://www.foxhoundapp.com/pricing/ &gt; 301 https://foxhoundapp.com/pricing/ &gt; 200 https://foxhoundapp.com/pricing)
-- ❌ Foxing: site-runtime-speed: 1 errors
-  - C5: http://www.foxing.app/books/ http www page, other slash: 2 redirects (301 http://www.foxing.app/books/ &gt; 301 https://foxing.app/books/ &gt; 200 https://foxing.app/books)
-- ❌ Carrel: site-runtime-speed-static: 2 errors
-  - B7: https://carrel.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://carrel.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Enarratio: site-runtime-speed-static: 8 errors
-  - B7: https://enarratio.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://enarratio.dustinedwards.info/example no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://enarratio.dustinedwards.info/capsomer no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://enarratio.dustinedwards.info/shadcn no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://enarratio.dustinedwards.info/radix no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Capsomer: site-runtime-speed-static: 41 errors
-  - B7: https://capsomer.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://capsomer.dustinedwards.info/themes/color/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://capsomer.dustinedwards.info/components/not-found-report/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://capsomer.dustinedwards.info/primitives/data/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://capsomer.dustinedwards.info/icons/ no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Prelum specimen: site-runtime-speed-static: 2 errors
-  - B7: https://prelum.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://prelum.dustinedwards.info/accessibility no ETag or Last-Modified, so a repeat visit downloads the page again
-- ❌ Capsid explorer: site-runtime-speed: 40 errors
-  - B7: https://capsid.dustinedwards.info/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://capsid.dustinedwards.info/systems/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://capsid.dustinedwards.info/flows/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://capsid.dustinedwards.info/numbers/ no ETag or Last-Modified, so a repeat visit downloads the page again
-  - B7: https://capsid.dustinedwards.info/code/ no ETag or Last-Modified, so a repeat visit downloads the page again
+- ❌ Foxhound: site-runtime-speed: 12 errors
+  - B1: https://foxhoundapp.com/pricing not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH
+  - B1: https://foxhoundapp.com/product/disputes not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH
+  - B1: https://foxhoundapp.com/docs/intelligence not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH
+  - B1: https://foxhoundapp.com/decline-codes/processing-error not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH
+  - B7: https://foxhoundapp.com/pricing a conditional request with the page's own validator answered 200, not 304
+- ❌ Foxing: site-runtime-speed: 42 errors
+  - B1: https://foxing.app/awards not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH
+  - B1: https://foxing.app/authors/a-a-milne not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH
+  - B1: https://foxing.app/books/813-leblanc not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH
+  - B1: https://foxing.app/awards/newbery-medal not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH
+  - B1: https://foxing.app/authors/a-n-afanasyev not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH
+- 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- 🟡 Enarratio: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ Capsomer: site-runtime-speed-static: 1 errors
+  - A3: https://capsomer.dustinedwards.info/ mobile Lighthouse performance 89 (bar 95)
+- 🟡 Prelum specimen: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- 🟡 Capsid explorer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 
 ### 8. Running and recovery
 
@@ -134,6 +134,8 @@ Builder: Complete shared running and recovery. Verifier: Verify backups, repo se
 - 🟡 Package: Built but off: gradual rollout and previews in worker-deploy (no caller turns them on; D4 never compares error rates); goneResponse/renameRedirect unused; no shared redirect table (N5); no drill restores files; R2/R5 still owed; ops-audit exits 0 when its GitHub reads fail and never tests bindings (H5) or the shared 404 page (N6); probe filter misses .zip, .tar.gz, /web.config, /server-status
 - 🟡 Germomics: failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 TXASM: failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❌ BSW: ops-audit: 1 errors
+  - R1: https://github.com/DrDustinEdwards/bsw/actions/workflows/restore-drill.yml the restore drill has no completed run on the branch
 - 🟡 Foxhound: failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 
 ### 9. Accessibility and components
