@@ -21,7 +21,7 @@ export function readDevVar(name, options = {}) {
 
   // A `#` inside quotes is part of the value, so trailing comments are stripped only when unquoted.
   let value = match[1].trim();
-  const quoted = /^(["'])(.*)\1$/.exec(value);
+  const quoted = /^(["'])(.*?)\1(?:\s+#.*)?$/.exec(value);
   if (quoted) return quoted[2];
   value = value.replace(/\s+#.*$/, "").trim();
   return value.length > 0 ? value : null;

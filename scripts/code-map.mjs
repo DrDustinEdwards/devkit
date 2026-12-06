@@ -337,7 +337,7 @@ export function codeMap({
         SOURCE.test(f) &&
         !DECLARATION.test(f) &&
         !TEST.test(f) &&
-        include.some((p) => p === "." || rel(f).startsWith(p)) &&
+        include.some((p) => p === "." || `${rel(f)}/`.startsWith(p.replace(/\/?$/, "/"))) &&
         !exclude.some((p) => rel(f).startsWith(p)),
     )
     .sort();

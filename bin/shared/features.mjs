@@ -239,7 +239,14 @@ export function checkFeatures(tree, config, now = Date.now()) {
     // reminder, a month ahead.
     for (const f of mine.filter((file) => SOURCE.test(file))) {
       const m = /\bSECURITY_TXT_EXPIRES\s*=\s*["'`]([^"'`]+)["'`]/.exec(tree.read(f));
-      if (m && Date.parse(m[1]) - now < 30 * 86_400_000) {
+      const left = m ? Date.parse(m[1]) - now : 0;
+      if (m && Number.isNaN(left)) {
+        found.push({
+          check: "features",
+          file: f,
+          message: `SECURITY_TXT_EXPIRES is "${m[1]}", which is not a date, so nothing can tell when security.txt lapses`,
+        });
+      } else if (m && left < 30 * 86_400_000) {
         found.push({
           check: "features",
           file: f,

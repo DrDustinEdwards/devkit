@@ -137,7 +137,11 @@ export function stubGitHub({
 
   /** @param {string} path @param {unknown} _body @param {URLSearchParams} query */
   async function getContents(path, _body, query) {
-    const target = decodeURI(path.slice(`${prefix}/contents/`.length));
+    const target = path
+      .slice(`${prefix}/contents/`.length)
+      .split("/")
+      .map((segment) => decodeURIComponent(segment))
+      .join("/");
     const ref = query.get("ref");
     const tree = !ref || ref === branch ? files : trees.get(commits.get(ref)?.tree ?? "");
     if (!tree) return json({ message: "Not Found" }, 404);

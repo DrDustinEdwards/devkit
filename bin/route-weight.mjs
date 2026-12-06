@@ -43,7 +43,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { gzipSync } from "node:zlib";
 
-import { appendSummary, fail, shortHead } from "./annotate.mjs";
+import { appendSummary, escapeAnnotation, fail, shortHead } from "./annotate.mjs";
 import { readConfig } from "./site-config.mjs";
 import { isMain } from "../node/index.mjs";
 /**
@@ -246,8 +246,8 @@ function main() {
       : "No route is over its budget or grown past its baseline.",
   ].join("\n");
   console.log(table);
-  for (const e of errors) console.log(`::error title=Route weight::${e}`);
-  for (const w of warnings) console.log(`::warning title=Route weight::${w}`);
+  for (const e of errors) console.log(`::error title=Route weight::${escapeAnnotation(e)}`);
+  for (const w of warnings) console.log(`::warning title=Route weight::${escapeAnnotation(w)}`);
   appendSummary(table);
   if (config.enforce && config.budget_bytes === undefined) {
     console.log(

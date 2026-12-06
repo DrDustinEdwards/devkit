@@ -41,7 +41,9 @@ import { readConfig } from "./site-config.mjs";
 
 const CSS_DECLARATION = /(--[\w-]+)\s*:/g;
 const STYLE_KEY = /["'`](--[\w-]+)["'`]\s*[:,\]]/g;
-const COMMENT = /\/\*[\s\S]*?\*\/|(^|[^:])\/\/[^\n]*/g;
+// A quoted string is matched first and kept, so a glob such as "src/*.css" or a URL in quotes does not open a comment.
+const COMMENT =
+  /("(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'|`(?:[^`\\]|\\.)*`)|\/\*[\s\S]*?\*\/|(^|[^:])\/\/[^\n]*/g;
 const USE = /var\(\s*(--[\w-]+)\s*([,)])/g;
 
 /**
@@ -71,9 +73,8 @@ export function uses(content) {
 
 /** The text with each comment blanked to spaces, so line numbers and offsets hold. @param {string} content */
 function blankComments(content) {
-  return content.replace(
-    COMMENT,
-    (m, lead = "") => lead + m.slice(lead.length).replace(/[^\n]/g, " "),
+  return content.replace(COMMENT, (m, quoted, lead = "") =>
+    quoted ? m : lead + m.slice(lead.length).replace(/[^\n]/g, " "),
   );
 }
 

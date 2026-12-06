@@ -8,7 +8,7 @@
 //     {import.meta.env.DEV && <script type="module" src="/@devkit/toolbar.js" />}
 //
 // The audit's accessibility half is axe-core, served at /@devkit/axe.js from the site's own node_modules, so this
-// package still has no dependencies. A site without axe-core gets the performance half and a note saying so.
+// package takes no dependency for it. A site without axe-core gets the performance half and a note saying so.
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { join } from "node:path";

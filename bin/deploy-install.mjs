@@ -85,7 +85,7 @@ export function build({ name, url, sha }) {
   try {
     mkdirSync(src);
     run("git", ["init", "-q"], src);
-    run("git", ["fetch", "-q", "--depth", "1", url, sha], src);
+    run("git", ["fetch", "-q", "--depth", "1", "--", url, sha], src);
     run("git", ["checkout", "-q", "FETCH_HEAD"], src);
     run("npm", ["install", "--ignore-scripts", "--no-audit", "--no-fund"], src);
     run("npm", ["pack", "--pack-destination", work], src);

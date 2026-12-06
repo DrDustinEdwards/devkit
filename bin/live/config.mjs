@@ -86,8 +86,10 @@ export function lintConfig(
   const siteIds = new Set();
   for (const site of sites) {
     if (typeof site.id !== "string" || !site.id) problems.push(`a site has no string id`);
-    if (siteIds.has(site.id)) problems.push(`site ${site.id} is listed twice`);
-    siteIds.add(site.id);
+    else {
+      if (siteIds.has(site.id)) problems.push(`site ${site.id} is listed twice`);
+      siteIds.add(site.id);
+    }
     if (!KINDS.includes(site.kind))
       problems.push(`site ${site.id} has kind ${site.kind}, not one of ${KINDS.join(", ")}`);
     if (typeof site.origin !== "string") problems.push(`site ${site.id} has no origin`);

@@ -14,7 +14,7 @@
 // measure: <reason>` in devkit-live's form, and 2 when the site did not answer. Read-only: it never signs in and never
 // submits a form.
 //
-// It needs `playwright` and `@axe-core/playwright`, which this package does not install (it has no dependencies): they
+// It needs `playwright` and `@axe-core/playwright`, which this package does not install (its one dependency is the TypeScript compiler): they
 // are found from the working directory's package first, then beside devkit, then NODE_PATH. Chromium comes from
 // `npx playwright install --with-deps chromium`, as live.yml does. When the installed Playwright's own Chromium build is
 // missing (a Playwright version other than the one whose browser was installed), it launches the newest Chromium build

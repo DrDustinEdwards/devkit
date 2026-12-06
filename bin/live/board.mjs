@@ -128,13 +128,15 @@ function siteCell(
         .join("; "),
       findings: unmeasured.flatMap((r) => r.findings),
     };
-  let clean_days = 0;
+  // Distinct days: two runs on one day are one clean day.
+  const cleanDays = new Set();
   for (
     let i = ordered.length - 1;
     i >= 0 && passed(cellOf(ordered[i], area.id, site.id), names);
     i--
   )
-    clean_days++;
+    cleanDays.add(ordered[i].at.slice(0, 10));
+  const clean_days = cleanDays.size;
   const entry = verdict?.cells?.[site.id];
   if (!entry) return { status: "partial", reason: "checks pass; no verifier yet", clean_days };
   if (signedByBuilder)
@@ -143,12 +145,16 @@ function siteCell(
     (/** @type {Json} */ run) =>
       run.at.slice(0, 10) > verdict.date && !passed(cellOf(run, area.id, site.id), names),
   );
-  if (failedAfter)
+  if (failedAfter) {
+    const measured = cellOf(failedAfter, area.id, site.id).some(
+      (/** @type {Json} */ r) => r.status === "fail",
+    );
     return {
       status: "partial",
-      reason: `failed on ${failedAfter.at.slice(0, 10)}, after ${verdict.verifier} signed; needs a fresh verifier`,
+      reason: `${measured ? "failed" : "could not be measured"} on ${failedAfter.at.slice(0, 10)}, after ${verdict.verifier} signed; needs a fresh verifier`,
       clean_days,
     };
+  }
   return {
     status: entry.verdict,
     reason: entry.note ?? `${verdict.verifier}, ${verdict.date}`,

@@ -17,7 +17,12 @@ export function parseJsonc(text) {
     } else if (c === "/" && text[i + 1] === "*") {
       const end = text.indexOf("*/", i + 2);
       i = end === -1 ? text.length : end + 1;
+    } else if (c === "}" || c === "]") {
+      // A comma before a closer is dropped here, where the strings are already set apart.
+      const kept = out.trimEnd();
+      if (kept.endsWith(",")) out = kept.slice(0, -1) + out.slice(kept.length);
+      out += c;
     } else out += c;
   }
-  return JSON.parse(out.replace(/,(\s*[}\]])/g, "$1"));
+  return JSON.parse(out);
 }
