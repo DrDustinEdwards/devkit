@@ -97,8 +97,8 @@ function endOfTemplate(source, start) {
  * @returns {string}
  */
 export function maskSource(source) {
-  const out = [...source];
-  const blank = (from, to) => {
+  const out = source.split("");
+  const blank = (/** @type {number} */ from, /** @type {number} */ to) => {
     for (let k = from; k < to && k < out.length; k += 1) if (out[k] !== "\n") out[k] = " ";
   };
   for (let i = 0; i < source.length; i += 1) {
@@ -121,7 +121,8 @@ export function maskSource(source) {
     }
     if (ch === '"' || ch === "'") {
       let k = i + 1;
-      for (; k < source.length && source[k] !== ch && source[k] !== "\n"; k += 1) if (source[k] === "\\") k += 1;
+      for (; k < source.length && source[k] !== ch && source[k] !== "\n"; k += 1)
+        if (source[k] === "\\") k += 1;
       blank(i + 1, k);
       i = k;
       continue;
