@@ -1,0 +1,5 @@
+---
+"@dustinedwards/devkit": patch
+---
+
+Small fixes from a line-by-line review. `parseJsonc` no longer drops a comma inside a string, and `readDevVar` returns a quoted value without its quotes even when a comment follows. The GitHub stub decodes each path segment, so a name with `&` or `+` is found. `devkit-a11y` reports a statement it could not read (no answer, 429, 5xx) as not measured instead of as missing. `devkit-ops-audit` says so when a commit time cannot be read and matches check names in any case. `devkit-css-vars` no longer lets a glob in a string hide later uses. The dev toolbar sees a `<source srcset>` beside an image in a `<picture>`. `devkit-live` counts clean days as days, says "could not be measured" for an unmeasured run, and names a site with no id once. `devkit-code-map` `--include src` means the folder, not `src-old/`. `devkit-shared` reports a `SECURITY_TXT_EXPIRES` that is not a date. `devkit-route-weight` escapes its annotations. The deploy install ends git's options before a URL. The package ships `live/`, which `devkit-live` reads. Several comments and declarations that no longer matched the code are corrected.

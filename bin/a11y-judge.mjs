@@ -207,13 +207,16 @@ export function judgeSite({ statement, pages }) {
     if (urls.length > 1)
       for (const url of urls.slice(1))
         add("warning", "S2", url, `the title "${title}" is also ${urls[0]}'s`);
-  if (statement.status !== 200)
+  // No answer, a rate limit or a server error says nothing about whether the statement exists.
+  if (statement.status === 0 || statement.status === 429 || statement.status >= 500)
     add(
-      "error",
+      "unmeasured",
       "S6",
       statement.url,
-      `no accessibility statement: it answers ${statement.status || "nothing"}`,
+      `the accessibility statement could not be read: it answers ${statement.status || "nothing"}`,
     );
+  else if (statement.status !== 200)
+    add("error", "S6", statement.url, `no accessibility statement: it answers ${statement.status}`);
   return findings;
 }
 

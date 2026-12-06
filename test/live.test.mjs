@@ -295,6 +295,33 @@ test("a failure after the verdict voids it, even once the check is green again",
   );
 });
 
+test("an unmeasured run after the verdict says it could not be measured, not that it failed", () => {
+  const runs = [run(2, "pass"), run(3, "unmeasured"), run(4, "pass")];
+  const board = buildBoard({ sites, areas, verdicts: [verdict("Verify search")] }, runs);
+  assert.match(cell(board).reason, /could not be measured on 2026-11-03/);
+  assert.doesNotMatch(cell(board).reason, /failed/);
+});
+
+test("clean days count days, so two runs on one day are one", () => {
+  const twice = { ...run(2, "pass"), at: `${day(2)}T18:00:00Z` };
+  const board = buildBoard({ sites, areas, verdicts: [verdict("Verify search")] }, [
+    run(2, "pass"),
+    twice,
+    run(3, "pass"),
+  ]);
+  assert.equal(cell(board).clean_days, 2);
+});
+
+test("two sites with no id are each named once and are not called duplicates", () => {
+  const problems = lintConfig({
+    sites: [{ kind: "site", origin: "https://a.example.com" }, { kind: "site" }],
+    areas,
+    verdicts: [],
+  });
+  assert.equal(problems.filter((p) => /no string id/.test(p)).length, 2);
+  assert.equal(problems.filter((p) => /listed twice/.test(p)).length, 0);
+});
+
 test("finished only when every cell is complete and clean for the full run of days", () => {
   const verdicts = [verdict("Verify search")];
   const days = Array.from({ length: CLEAN_DAYS }, (_, i) => run(i + 2, "pass"));

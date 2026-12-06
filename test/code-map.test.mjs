@@ -54,6 +54,15 @@ test("it maps the included modules only, and resolves their imports to mapped pa
   assert.equal(map.date, "2026-10-17");
 });
 
+test("an included folder is a folder with or without its slash, never a longer name", () => {
+  const paths = (/** @type {string[]} */ include) =>
+    codeMap({ ...base, include }).modules.map((/** @type {any} */ m) => m.path);
+  assert.deepEqual(paths(["src"]), paths(["src/"]));
+  assert.ok(paths(["src"]).length > 0);
+  assert.deepEqual(paths(["sr"]), []);
+  assert.deepEqual(paths(["src/a.ts"]), ["src/a.ts"]);
+});
+
 test("an import cycle is found and its modules are marked; a module outside it is not", () => {
   const map = codeMap(base);
   assert.deepEqual(map.cycles, [["src/a.ts", "src/b-helper.ts", "src/b.ts"]]);

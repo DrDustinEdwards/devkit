@@ -8,7 +8,7 @@ declare const __DEVKIT_MODULES__:
   | Record<string, { integrity: string; imports: string[]; lazy?: string[] }>
   | undefined;
 
-/** The helpers bin/a11y.mjs injects into every page it measures (SELECTOR and STYLE), for the type check only. */
+/** The helpers bin/a11y/page.mjs injects into every page it measures (SELECTOR and STYLE), for the type check only. */
 interface Window {
   __sel(el: Element | null | undefined): string;
   __style(el: Element): Record<string, string>;

@@ -7,7 +7,7 @@ import ts from "@typescript/typescript6";
 export { ts };
 
 /**
- * @param {string} fileName decides the dialect: .tsx is TSX, .mjs/.js/.jsx are JS, anything else TS
+ * @param {string} fileName decides the dialect: .tsx and .jsx are TSX, .mjs and .js are JS, anything else TS
  * @param {string} text
  */
 export function parseSource(fileName, text) {
@@ -320,7 +320,7 @@ function constInit(sf, constName) {
 }
 
 /**
- * The initializer of a property in an exported object literal, e.g. `TOOL_DESCRIPTORS.decide_mention`.
+ * The object literal of `const NAME = { ... }`, or null when NAME is not initialized with one.
  *
  * @param {ts.SourceFile} sf
  * @param {string} constName
@@ -346,6 +346,8 @@ export function stringArrayConst(sf, constName) {
 }
 
 /**
+ * The initializer of a property of an object literal, e.g. `decide_mention` in `TOOL_DESCRIPTORS`.
+ *
  * @param {ts.ObjectLiteralExpression} obj
  * @param {string} key
  * @returns {ts.Expression | null}

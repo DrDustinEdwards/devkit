@@ -104,7 +104,8 @@ const PERF_RULES = [
     selector: "img:not([srcset])",
     async match(el) {
       const src = el.getAttribute("src");
-      if (!src || src.startsWith("data:") || el.closest("picture source[srcset]")) return false;
+      if (!src || src.startsWith("data:") || el.closest("picture")?.querySelector("source[srcset]"))
+        return false;
       if (src.endsWith(".svg")) return false;
       // Under 20 KB a srcset gains nothing; remote images are not fetched, as in Astro.
       return EXTERNAL.test(src) || (await bytesOf(el)) >= 20480;

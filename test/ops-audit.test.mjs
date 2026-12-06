@@ -198,3 +198,45 @@ test("N2 and M1: /404 answering 200 is an error, and the maintenance page on the
   assert.deepEqual(maintenanceFindings({ url, status: 503 }), []);
   assert.deepEqual(maintenanceFindings({ url, status: 200, retryAfter: "3600" }), []);
 });
+
+test("H4 with a commit time that cannot be read is a warning that says so, not NaN minutes", () => {
+  const found = shaFindings({
+    url,
+    liveSha: "fedcba9",
+    head: {
+      sha: "0123abcdef0123abcdef0123abcdef0123abcdef",
+      date: "not a date",
+      url: "https://github.com/x",
+    },
+    now: Date.parse("2026-10-30T12:00:00Z"),
+  });
+  assert.equal(found.length, 1);
+  assert.equal(found[0].severity, "warning");
+  assert.match(found[0].detail, /at a time that could not be read/);
+  assert.doesNotMatch(found[0].detail, /NaN/);
+});
+
+test("H5 names a check in any case: a lone D1 binding is covered by a check named for its kind", () => {
+  const bindings = [{ name: "DATABASE", kind: "d1" }];
+  const found = bindingFindings({
+    url,
+    configUrl: "wrangler.jsonc",
+    bindings,
+    checks: [{ name: "Db" }],
+    exempt: {},
+  });
+  assert.deepEqual(found, []);
+  assert.deepEqual(
+    bindingFindings({
+      url,
+      configUrl: "wrangler.jsonc",
+      bindings: [
+        { name: "BLOG_IMAGES", kind: "r2" },
+        { name: "MEDIA", kind: "r2" },
+      ],
+      checks: [{ name: "Audio" }],
+      exempt: { checks: { MEDIA: "audio" } },
+    }).map((f) => f.detail.match(/probes ([A-Z_]+)/)?.[1]),
+    ["BLOG_IMAGES"],
+  );
+});

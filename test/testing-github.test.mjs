@@ -143,3 +143,15 @@ test("another host, another repository, another branch and an unrecorded route a
   assert.equal((await fetch(`${API}/git/ref/heads/trunk`)).status, 200);
   await assert.rejects(fetch(`${API}/pulls`, { method: "POST" }), /no recorded shape for POST/);
 });
+
+test("a path whose name needs percent-encoding is found when the caller encodes it", async (t) => {
+  const gh = stubGitHub({
+    owner: "Owner",
+    repo: "site",
+    files: { "content/a&b+c.md": "x" },
+  });
+  t.after(gh.restore);
+  const res = await fetch(`${API}/contents/content/${encodeURIComponent("a&b+c.md")}`);
+  assert.equal(res.status, 200);
+  assert.equal((await res.json()).name, "a&b+c.md");
+});

@@ -404,6 +404,17 @@ test("PLANT: security.txt's fixed Expires fails the check a month before it laps
   assert.equal(expiry(Date.parse("2027-09-01")).length, 1);
 });
 
+test("an unreadable SECURITY_TXT_EXPIRES is reported, not passed", () => {
+  const files = { "app/security-txt.ts": 'export const SECURITY_TXT_EXPIRES = "next year";' };
+  const found = checkFeatures(
+    tree(files),
+    { apps: { ".": "worker" } },
+    Date.parse("2027-01-01"),
+  ).filter((f) => /SECURITY_TXT_EXPIRES/.test(f.message));
+  assert.equal(found.length, 1);
+  assert.match(found[0].message, /not a date/);
+});
+
 test("the spelling fix rewrites a word inside a name and keeps its case, but never a contract", () => {
   const none = /$^/g;
   // oxfmt-ignore

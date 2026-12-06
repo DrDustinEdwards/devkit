@@ -29,7 +29,8 @@
 // same bytes in another repository is a copy too, counted in "baseline". And "names" ratchets the distinctive exported
 // names (devkit-shared's rule) two or more repositories each define, none a shared package: the same job written twice
 // under one name, which jscpd misses whenever the code differs. "packages" ratchets the names two or more shared packages
-// each export, the overlap between the packages themselves.
+// each export, the overlap between the packages themselves. "packagesAccepted" maps an overlapping name to why it stays;
+// it is the written record for a reader, and no check reads it.
 
 import { execFileSync } from "node:child_process";
 import {

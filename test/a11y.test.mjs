@@ -237,3 +237,18 @@ test("--max-pages that is not a whole number exits 2 before any request", async 
     assert.match(run.stderr, /--max-pages must be a whole number/);
   }
 });
+
+test("a statement that could not be read is not measured, and one that is missing is an error", () => {
+  const severity = (status) =>
+    judgeSite({
+      statement: { url: "https://a.example.com/accessibility", status },
+      pages: [],
+    })
+      .filter((f) => f.item === "S6")
+      .map((f) => f.severity);
+  assert.deepEqual(severity(0), ["unmeasured"]);
+  assert.deepEqual(severity(429), ["unmeasured"]);
+  assert.deepEqual(severity(503), ["unmeasured"]);
+  assert.deepEqual(severity(404), ["error"]);
+  assert.deepEqual(severity(200), []);
+});

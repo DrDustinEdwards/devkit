@@ -71,9 +71,9 @@ export function bindingFindings({ url, configUrl, bindings, checks, exempt = {} 
   const findings = [];
   const unprobed = exempt.unprobed ?? {};
   const named = exempt.checks ?? {};
-  const names = checks.map((c) => c.name);
+  const names = checks.map((c) => c.name.toLowerCase());
   const covered = (/** @type {{ name: string, kind: string }} */ b) => {
-    if (Object.hasOwn(named, b.name)) return names.includes(named[b.name]);
+    if (Object.hasOwn(named, b.name)) return names.includes(String(named[b.name]).toLowerCase());
     const want = plain(b.name);
     const lone = bindings.filter((other) => other.kind === b.kind).length === 1;
     if (lone && (KIND_CHECKS[b.kind] ?? []).some((n) => names.includes(n))) return true;

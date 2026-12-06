@@ -19,6 +19,22 @@ test("PLANT: an undeclared var() is found with its line; a fallback or a comment
   assert.deepEqual(uses(css), [{ name: "--fx-shadow-md", line: 1 }]);
 });
 
+test("a glob in a string does not open a comment that hides a later var()", () => {
+  const source = [
+    'const files = "src/*.css";',
+    'const x = "var(--missing)"; // var(--in-comment)',
+    "/* var(--also-comment) */",
+  ].join("\n");
+  assert.deepEqual(
+    uses(source).map((u) => u.name),
+    ["--missing"],
+  );
+  assert.deepEqual(
+    uses('a { b: var(--x); } /* c */ d { e: "/*"; f: var(--y); }').map((u) => u.name),
+    ["--x", "--y"],
+  );
+});
+
 test("declarations: CSS, a style-object key and setProperty", () => {
   const found = declarations(
     ':root { --shadow-m: 0 1px; }\nconst s = { "--w": 3 };\nel.style.setProperty("--h", "1px");',

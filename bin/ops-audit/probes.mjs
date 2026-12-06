@@ -209,13 +209,15 @@ export function shaFindings({ url, liveSha, head, liveContainsHead = false, now 
   const sha = head.sha.toLowerCase();
   if (liveContainsHead || sha.startsWith(live) || live.startsWith(sha)) return [];
   const minutes = Math.round((now - Date.parse(head.date)) / 60_000);
-  const severity = minutes > DEPLOY_GRACE_MINUTES ? "error" : "warning";
+  // A commit time that cannot be read cannot be held to the grace, so it is a warning that says so.
+  const known = Number.isFinite(minutes);
+  const severity = known && minutes > DEPLOY_GRACE_MINUTES ? "error" : "warning";
   return [
     finding(
       severity,
       "H4",
       url,
-      `serves ${live}, not the branch head ${sha} (${head.url}), committed ${minutes} minutes ago`,
+      `serves ${live}, not the branch head ${sha} (${head.url}), committed ${known ? `${minutes} minutes ago` : "at a time that could not be read"}`,
     ),
   ];
 }
