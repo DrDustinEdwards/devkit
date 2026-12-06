@@ -34,10 +34,15 @@ on:
         required: true
         type: string
       node-version:
-        description: The Node version.
+        description: A Node version to run on instead of the caller's own (empty, the default, runs the Node its CI runs).
         required: false
         type: string
-        default: "24"
+        default: ""
+      node-version-file:
+        description: The caller's file that names its Node, read when node-version is empty, as actions/setup-node reads it. If it is missing the caller's package.json engines.node is read instead.
+        required: false
+        type: string
+        default: .nvmrc
     secrets:
       ACCESS_READ_TOKEN:
         description: A Cloudflare API token with Access Apps and Policies Read (and Zero Trust Read for email lists).
@@ -62,9 +67,38 @@ jobs:
     permissions:
       contents: read
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            package.json
+            ${{ inputs.node-version-file }}
+          sparse-checkout-cone-mode: false
+
+      # The Node the caller's own CI runs: its .nvmrc, else the engines.node of its package.json, so the job never runs on a
+      # different Node than the repository's tests. `node-version` set by a caller wins.
+      - name: Pick the Node
+        id: node
+        env:
+          NODE_VERSION: ${{ inputs.node-version }}
+          NODE_VERSION_FILE: ${{ inputs.node-version-file }}
+          PACKAGE_JSON: package.json
+        run: |
+          if [ -n "$NODE_VERSION" ]; then
+            echo "version=$NODE_VERSION" >> "$GITHUB_OUTPUT"
+          elif [ -f "$NODE_VERSION_FILE" ]; then
+            echo "file=$NODE_VERSION_FILE" >> "$GITHUB_OUTPUT"
+          elif [ -f "$PACKAGE_JSON" ] && node -e 'process.exit(require("./"+process.argv[1]).engines?.node ? 0 : 1)' "$PACKAGE_JSON" 2> /dev/null; then
+            echo "file=$PACKAGE_JSON" >> "$GITHUB_OUTPUT"
+          else
+            echo "::error::${NODE_VERSION_FILE} is not in the caller's repository and ${PACKAGE_JSON} has no engines.node: set node-version, or add .nvmrc."
+            exit 1
+          fi
+
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: ${{ inputs.node-version }}
+          node-version: ${{ steps.node.outputs.version }}
+          node-version-file: ${{ steps.node.outputs.file }}
           package-manager-cache: false
 
       - name: Compare Access with the site's admin list

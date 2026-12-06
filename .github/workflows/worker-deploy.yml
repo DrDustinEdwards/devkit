@@ -103,7 +103,7 @@ on:
         description: With gradual-percent, the longest the new version serves its share of real traffic before the verify command runs (0 to 25). The wait ends sooner, at the first read that shows it served MIN_REQUESTS, enough to compare error rates.
         required: false
         type: number
-        default: 3
+        default: 10
       preview:
         description: Opt in to a preview per pull request (D6). For a pull request from this repository, it uploads a version that is not deployed, with the preview alias pr-<number>, and writes its URL to the summary. Needs Version URLs on (workers_dev or preview_urls); none for a Worker with a Durable Object.
         required: false

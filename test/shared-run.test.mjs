@@ -649,7 +649,7 @@ test(
     );
     assert.match(
       site.lines.at(-1) ?? "",
-      /^devkit-shared: \d+ to fix \(pins 0, copies 1, libraries 0, features 0, tokens 1, spelling 0, workflows \d+, fakes 0, ai 0, lint \d+, jobs 0, config 1\)/,
+      /^devkit-shared: \d+ to fix \(pins 0, copies 1, libraries 0, features 0, tokens 1, spelling 0, workflows \d+, fakes 0, ai 0, lint \d+, jobs 0, node \d+, config 1\)/,
     );
     assert.match(readFileSync(summary, "utf8"), /^### Shared-code check\n\npins 0, copies 1,/);
 
