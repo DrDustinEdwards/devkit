@@ -88,12 +88,12 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.192.0 (DrDustinEdwards/site-runtime)
+## site-runtime 0.193.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
-- `./csp`: `generateNonce`, `scriptHash`, `integrityHash`, `buildPolicy`, `broadSource`, `buildContentSecurityPolicy`, `CSP_REPORT_PATH`, `CSP_REPORT_GROUP`, `buildStagedPolicy`, `integrityPolicy`, `renewNonce`, `reportingEndpoints`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`
-- `./page-tags`: `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CLOUDFLARE_WEB_ANALYTICS`
+- `./csp`: `generateNonce`, `scriptHash`, `integrityHash`, `buildPolicy`, `broadSource`, `buildContentSecurityPolicy`, `CSP_REPORT_PATH`, `CSP_REPORT_GROUP`, `buildStagedPolicy`, `integrityPolicy`, `renewNonce`, `reportingEndpoints`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `pageTagsHtml`, `searchForAgentsMeta`
+- `./page-tags`: `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `pageTagsHtml`, `CLOUDFLARE_WEB_ANALYTICS`
 - `./page-headers`: `pageSecurity`
 - `./context`: `cloudflareContext`, `cspNonceContext`, `serverTimingContext`, `previewContext`, `getEnv`, `getExecutionContext`, `getNonce`, `getTimings`
 - `./kv-cache`: `kvCached`, `KV_MIN_TTL`
@@ -167,7 +167,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./not-found`: `notFoundKey`, `referrerHost`, `recordNotFound`, `countNotFound`, `pruneNotFound`, `pruneNotFoundJob`, `notFoundReport`, `redirectEntry`, `tableRedirect`, `d1Redirects`, `addRedirect`, `removeRedirect`, `listRedirects`, `NOT_FOUND_PATH_MAX`, `NOT_FOUND_MAX_PENDING`, `NOT_FOUND_PROBE`, `NOT_FOUND_SQL`, `NOT_FOUND_UPGRADE_SQL`, `NOT_FOUND_DAILY_ROWS`, `NOT_FOUND_OVERFLOW`, `REDIRECTS_SQL`
 - `./cron`: `runJobs`, `runJobNow`, `runJobTool`, `backupStatusTool`, `operatorJobTools`, `describeRuns`, `runsSucceeded`, `siteApiMaintenanceJob`, `backupJob`, `CRON_ERROR_MAX`, `CRON_TIMEOUT_MS`, `CRON_SQL`, `CRON_LOG_SQL`, `CRON_SKIPPED`, `CRON_LEASE_MS`, `CRON_RESULT_MAX`, `DAILY_MINUTES`, `CRON_EVENT_WINDOW_MS`, `cronCheck`, `cronFindings`, `cronStates`, `readCronRuns`
 - `./signed-in-crawl`: `crawlApp`, `guardedCrawl`, `signedInReport`, `signedInSummary`, `signedInReportResponse`, `SIGNED_IN_CHECK`, `SIGNED_IN_REPORT_PATH`, `SIGNED_IN_MISSING_PATH`
-- `./access-drift`: `parseAdminList`, `accessAllowed`, `accessDrift`, `adminHash`, `adminListResponse`, `fetchAdminList`, `accessDriftHashed`, `ADMIN_LIST_PATH`
+- `./access-drift`: `parseAdminList`, `accessAllowed`, `rosterGatedFindings`, `accessDrift`, `adminHash`, `adminListResponse`, `fetchAdminList`, `accessDriftHashed`, `ADMIN_LIST_PATH`
 - `./nonce`: `useNonce`, `NonceContext`
 - `./react-entry`: `reactEntry`, `streamTimeout`, `handleError`
 - `./deferred-scripts`: `routeHydrates`, `bootJson`, `HydrationScripts`, `StreamBuffer`
@@ -193,7 +193,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./cron-lock/durable-object`: `CronTicker`, `tickerFor`, `CronLock`
 - `./health-alert`: `notifyOnChange`, `HEALTH_STATE_SQL`
 - `./health-snapshot`: `healthTile`, `snapshotFromBody`, `storeHealthSnapshot`, `readHealthTile`, `HEALTH_SNAPSHOT_KEY`, `HEALTH_SNAPSHOT_EVERY_MINUTES`
-- `./print-pdf`: `pagedContent`, `pagedScripts`, `quickPdf`, `pagedPdf`, `PAGED_DONE_ATTRIBUTE`, `PAGED_JS_PAGE_TEMPLATE`, `PAGED_JS_CONFIG`, `PAGED_JS_TRUSTED_TYPES`
+- `./print-pdf`: `pagedContent`, `pagedScripts`, `quickPdf`, `withBase`, `pagedPdf`, `PAGED_DONE_ATTRIBUTE`, `PAGED_JS_PAGE_TEMPLATE`, `PAGED_JS_CONFIG`, `PAGED_JS_TRUSTED_TYPES`
 - `./cron-alert`: `describeAge`, `alertOnce`, `cronAlert`, `ALERTS_SQL`
 - `./ai-caps`: `pacedAllowance`, `secondsPerPacedUnit`, `kvCounter`, `reserveSettle`, `windowKey`, `consume`, `spent`, `ensureBudgetTable`, `resetBudget`
 - `./ai-caps/durable-object`: `DailyBudget`
