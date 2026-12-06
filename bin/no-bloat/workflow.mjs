@@ -12,6 +12,9 @@ const CHECK_INPUTS = {
   "no-bloat": ["node-version-file", "package-manager", "install", "prepare", "config"],
 };
 
+/** The file every repository names its Node version in, which pr.yml reads when `node-version-file` is not given. */
+const NODE_VERSION_FILE = ".nvmrc";
+
 /** A job's `uses` that calls devkit's pr.yml or no-bloat.yml, at any pin. */
 const CALLS = /^DrDustinEdwards\/devkit\/\.github\/workflows\/(pr|no-bloat)\.yml@/i;
 
@@ -84,7 +87,7 @@ function needsOf(/** @type {Record<string, any>} */ jobs, /** @type {string} */ 
  * What a change to a workflow does to the check itself, which no pull request may do. The workflow is parsed as YAML,
  * as GitHub reads it, and for each job that calls pr.yml or no-bloat.yml at the base it refuses: dropping the job; any
  * change to it but its pin and the inputs that are not CHECK_INPUTS; a change to an input that turns the check off or
- * decides what runs before it; any change to a job it waits for; and any change outside `jobs` (`on`, `concurrency`,
+ * decides what runs before it (but a `node-version-file` moved to the standard `.nvmrc`); any change to a job it waits for; and any change outside `jobs` (`on`, `concurrency`,
  * `permissions`), except a `schedule` added to `on` or `edited` dropped from its pull_request types. A file that no longer parses is refused too. The run that judges such
  * a change uses the change's own inputs, so a check it turns off never runs to refuse it: it is refused here whenever it
  * does run, pr.yml refuses the rest (`--inputs-from`), and Capsid's nightly watch reports any that merged. Pure, given the
@@ -165,7 +168,12 @@ export function workflowInputs(path, was, is, parseYaml) {
                 : `changes the job "${id}"'s ${key} from ${show(then.job[key])} to ${show(now.job[key])}`,
           );
       for (const k of CHECK_INPUTS[then.workflow])
-        if (canonical(then.inputs[k]) !== canonical(now.inputs[k]))
+        if (
+          canonical(then.inputs[k]) !== canonical(now.inputs[k]) &&
+          // Moving to the standard file (or dropping the input, so pr.yml's default applies) joins the one pin every
+          // repository uses. A missing file fails the install, so the check is never skipped by it.
+          !(k === "node-version-file" && (now.inputs[k] ?? NODE_VERSION_FILE) === NODE_VERSION_FILE)
+        )
           say(`changes ${k} from ${show(then.inputs[k])} to ${show(now.inputs[k])}`);
     }
     for (const dep of new Set([...needsOf(jobsA, id), ...needsOf(jobsB, id)]))

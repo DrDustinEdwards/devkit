@@ -126,6 +126,27 @@ test("classify: what counts as code, a change of measure, a workflow that runs t
     { code: false, definition: [], workflow: [], back: [], refused: [], removed: [], entries: {} },
   );
 
+  // The Node pin file is one standard (.nvmrc). A move to it, or dropping the input for pr.yml's default, is no change
+  // of the workflow; a move away from it, or to any other file, still is.
+  const caller = (/** @type {string} */ node) =>
+    `uses: DrDustinEdwards/devkit/.github/workflows/pr.yml@${sha("a")}\nwith:\n  review: true${node}\n`;
+  const moved = (/** @type {string} */ was, /** @type {string} */ is) => {
+    files[".github/workflows/checks.yml"] = [caller(was), caller(is)];
+    return classifyYaml(change([".github/workflows/checks.yml", "src/a.js"]));
+  };
+  for (const [was, is] of [
+    ["\n  node-version-file: .node-version", "\n  node-version-file: .nvmrc"],
+    ["\n  node-version-file: .node-version", ""],
+    ["\n  node-version-file: .nvmrc", ""],
+  ])
+    assert.deepEqual(moved(was, is).workflow, [], `${was} to ${is}`);
+  for (const [was, is] of [
+    ["\n  node-version-file: .nvmrc", "\n  node-version-file: .node-version"],
+    ["", "\n  node-version-file: .node-version"],
+    ["\n  node-version-file: .node-version", "\n  node-version-file: other.txt"],
+  ])
+    assert.deepEqual(moved(was, is).workflow, [".github/workflows/checks.yml"], `${was} to ${is}`);
+
   // devkit installed from anywhere but its own release tag, or overridden, runs another check.
   for (const pin of [
     "github:evil/devkit#v0.41.0",
@@ -429,6 +450,24 @@ test("a workflow change that turns the check off or changes what runs before it 
     base.replace("  pull_request:\n", "  pull_request:\n  schedule:\n    - cron: '17 5 * * *'\n"),
   ])
     assert.equal(check(same), "");
+  // The Node pin file is one standard: a move to .nvmrc, or dropping the input for pr.yml's default, is no change of the
+  // check; a move away from it or to another file is refused.
+  const nodeFile = (/** @type {string} */ v) =>
+    base.replace("      review: false\n", `      review: false\n${v}`);
+  for (const [was, is] of [
+    ["      node-version-file: .node-version\n", "      node-version-file: .nvmrc\n"],
+    ["      node-version-file: .node-version\n", ""],
+    ["      node-version-file: other\n", "      node-version-file: '.nvmrc'\n"],
+  ])
+    assert.deepEqual(workflowInputs("c.yml", nodeFile(was), nodeFile(is), parseYaml), [], was + is);
+  for (const [was, is] of [
+    ["", "      node-version-file: .node-version\n"],
+    ["      node-version-file: .nvmrc\n", "      node-version-file: other\n"],
+  ])
+    assert.match(
+      workflowInputs("c.yml", nodeFile(was), nodeFile(is), parseYaml).join(),
+      /changes node-version-file/,
+    );
   // Dropping `edited` stops only the runs a description edit started; any other change to the types is still refused.
   const typed = base.replace(
     "  pull_request:\n",
