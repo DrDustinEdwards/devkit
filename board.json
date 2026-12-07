@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T08:50:12.354Z",
+ "as_of": "2026-12-07T10:44:06.398Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -862,17 +862,12 @@
     },
     "indgamers": {
      "status": "missing",
-     "reason": "carrel-conformance: 2 errors",
+     "reason": "carrel-conformance: 1 errors",
      "findings": [
       {
        "severity": "error",
        "check": "M1",
-       "detail": "https://indgamers.com/api/carrel/v1 preview: a tiny source answers HTML that is never indexed failed"
-      },
-      {
-       "severity": "error",
-       "check": "M1",
-       "detail": "https://indgamers.com/api/carrel/v1 probe post: published, and its public page answers failed: publish: 422 refused (Write a summary before publishing: lists and search results show it.)"
+       "detail": "https://indgamers.com/api/carrel/v1 probe post: created as a draft failed: create: 422 refused (The front matter has no excerpt; it takes kind, title, summary, sprite, tags, status, playUrl, game.)"
       }
      ]
     },
@@ -1178,35 +1173,9 @@
      "clean_days": 1
     },
     "indgamers": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 3 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://indgamers.com/subscribe not from the edge on the second request: cf-cache-status BYPASS (first BYPASS), cache-control private, no-store, no-transform, colo IAD then IAD"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://indgamers.com/subscribe no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "E2",
-       "detail": "https://indgamers.com/subscribe a public page sent no-store, which keeps it out of the back/forward cache"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://indgamers.com/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://indgamers.com/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "checks pass; no verifier yet",
+     "clean_days": 1
     },
     "txasm": {
      "status": "partial",
