@@ -65,6 +65,9 @@ test("a check's bin gets a minimal environment: tokens, keys and MCP grants only
     ...base,
     PSI_API_KEY: "p",
   });
+  // A check that names GITHUB_TOKEN gets LIVE_GITHUB_TOKEN's value (the workflow's own token cannot see private repositories).
+  assert.deepEqual(checkEnv(env, { name: "ops", env: ["GITHUB_TOKEN"] }), { ...base, GITHUB_TOKEN: "l" });
+  assert.equal(checkEnv({ ...env, LIVE_GITHUB_TOKEN: undefined }, { name: "ops", env: ["GITHUB_TOKEN"] }).GITHUB_TOKEN, "t");
   // Only the grant for the host being probed, never another server's.
   assert.deepEqual(
     checkEnv(env, { name: "ai", grants: true }, { origin: "https://mcp.example.com" }),
