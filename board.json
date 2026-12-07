@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T13:24:30.425Z",
+ "as_of": "2026-12-07T17:45:28.451Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -823,15 +823,16 @@
      ]
     },
     "dustinedwards-info": {
-     "status": "missing",
-     "reason": "carrel-conformance: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "M1",
-       "detail": "https://dustinedwards.info/api/carrel/v1 probe post: each declared hook recorded a run for the publish failed: failed: indexnow"
-      }
-     ]
+     "status": "partial",
+     "reason": "Closed: pins site-api v0.46.1, site-api-live and conformance pass, deleted post answers 410 through tombstones, admin mentions page now uses the shared kit and the shared mentions adapter, backdated publish is settable. Open: no postFields and no authors, and the author filter is not offered (FILTERS is kind, tag, published). Open: the list's q matches title and slug only, no total, sort ignored. Open: no setTags on the post handler. Open: savePost still runs its own purgePosts beside the shared purge hook.",
+     "evidence": [
+      "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/carrel/content-kinds.server.ts",
+      "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/carrel/site-adapter.server.ts",
+      "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/workers/app.ts",
+      "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/editor/publish.server.ts",
+      "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
+     ],
+     "clean_days": 15
     },
     "germomics": {
      "status": "complete",
@@ -1268,13 +1269,15 @@
      ]
     },
     "dustinedwards-info": {
-     "status": "complete",
-     "reason": "devkit-ops-audit (devkit live run --areas 8, by hand, 22 Nov 2026): pass, 0 errors, 0 warnings, 0 not measured, with GitHub read through the session's repository access. /health pass with backup pass; deployed sha read against the branch head. Newest restore-drill run succeeded 22 Nov 2026 12:4x UTC.",
-     "evidence": [
-      "https://dustinedwards.info/health",
-      "https://github.com/DrDustinEdwards/dustinedwards-info/actions/runs/45023620671"
-     ],
-     "clean_days": 16
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head bf78fbf9184cbf813cf657b85fb6397dc352444b (https://github.com/DrDustinEdwards/dustinedwards-info/commit/bf78fbf9184cbf813cf657b85fb6397dc352444b), committed 76 minutes ago"
+      }
+     ]
     },
     "germomics": {
      "status": "partial",
@@ -1691,75 +1694,9 @@
      "reason": "no check for a worker"
     },
     "capsid-portal": {
-     "status": "missing",
-     "reason": "chart-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Open handoffs\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"How many threads started each day?\" (bar): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Recent threads\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "D5",
-       "detail": "https://portal.dustinedwards.info/demos/ at 1280 px, charts shift the page by 0.011 (layout shift); largest 0.011, tbody +7 px in \"Open handoffs\" at 3880 ms"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/agents \"Live agents\" (table+sparkline): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/agents?tab=claims \"Live agents\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Backup runs, last 14 days\" (timeline): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Daily\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Weekly\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Monthly\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample-b\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): the finding sentence is hidden from sight"
-      }
-     ]
+     "status": "partial",
+     "reason": "could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
+     "clean_days": 2
     },
     "carrel-desk": {
      "status": "complete",

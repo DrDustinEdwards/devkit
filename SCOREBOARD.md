@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-07 13:24 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-07 17:45 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -12,12 +12,12 @@ Newest run 2026-12-07 13:24 UTC. Filled only from the live checks and the verifi
 | 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
-| 5. Carrel editing contract | 🟡 | ❌ | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
+| 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
 | 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
-| 8. Running and recovery | 🟡 | ✅ | 🟡 | ✅ | ❔ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
+| 8. Running and recovery | 🟡 | ❌ | 🟡 | ✅ | ❔ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
-| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | ❌ | ✅ | +33215 | −9539 |
+| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
@@ -67,8 +67,7 @@ Builder: Complete shared writing and rendering. Verifier: Fresh verifier: re-sig
 Builder: Complete Carrel editing contract. Verifier: Re-sign partial devkit areas.
 
 - 🟡 Package: Closed since 2026-10-31: schedule and unschedule events (path null for an unpublished post), unknown fields now 400 unknown-field, site-api-live honors --from, one DNS-resolving outbound guard, shared purge hook (schedulePurgeHook), feature image, excerpt, authors and series boxes in Carrel, merge panel for a diverged copy, backlinks warning on trash and delete, sort is a select so aria-sort does not apply. Open: the post-life probe (301, 410, trash, preview-link life, hooks, field round-trips) is off by default and Carrel's live run does not turn it on (health.server.ts runConformance has no probePosts), so no live site is checked for those. Open: Carrel has no way to list or revoke a preview link (site-api client has it, no Carrel screen uses it). Open: no width preview in the editor (PreviewPane is one iframe). Open: no hand a11y pass, and whether Carrel's README is now right, could not be proven by a script.
-- ❌ dustinedwards.info: carrel-conformance: 1 errors
-  - M1: https://dustinedwards.info/api/carrel/v1 probe post: each declared hook recorded a run for the publish failed: failed: indexnow
+- 🟡 dustinedwards.info: Closed: pins site-api v0.46.1, site-api-live and conformance pass, deleted post answers 410 through tombstones, admin mentions page now uses the shared kit and the shared mentions adapter, backdated publish is settable. Open: no postFields and no authors, and the author filter is not offered (FILTERS is kind, tag, published). Open: the list's q matches title and slug only, no total, sort ignored. Open: no setTags on the post handler. Open: savePost still runs its own purgePosts beside the shared purge hook.
 - 🟡 julieedwards.info: Read main cf8ff79. Closed: site-api v0.46.1 pin; the webmention hook is wired (handler.server.ts) and sends the page itself on publish only; a save lands in a draft and never changes the live text; schedules and scheduled update; the unpublish, trash, rename and delete refusals are documented for a fixed set of sections. Still open: (1) a live section with a saved draft reads as status draft, not published with hasDraft (sections.server.ts:54-55); (2) revisions are capped at 50 and carry the literal author julieedwards, not the actor (sections.server.ts:234, 243); (3) no unpublish or delete by design (sections.server.ts:220-225), still wants a ruling recorded; (4) the preview is main plus HomeSections with no site header or footer (adapter.server.tsx:84-86).
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 TXASM: Closed: site-api-live honors --from and passes against the workers.dev copy, IndexNow uses publicOrigin so Carrel publishes are sent, preview renders through the site's own route, revisions are not pruned and old ones open, media shrink exists. Open: no delete or unpublish (every page is a live route; needs Dustin's ruling, none found in Capsid). Open: revision author is hard-coded 'Dustin Edwards' instead of the actor. Pre-cutover limit: txasm.org is still WordPress, so the site is served from workers.dev and passkey rpId follows the host; that cannot change now.
@@ -112,6 +111,8 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 Builder: Complete shared running and recovery. Verifier: Verify backups, repo settings and remaining charts.
 
 - 🟡 Package: Built but off: gradual rollout and previews in worker-deploy (no caller turns them on; D4 never compares error rates); goneResponse/renameRedirect unused; no shared redirect table (N5); no drill restores files; R2/R5 still owed; ops-audit exits 0 when its GitHub reads fail and never tests bindings (H5) or the shared 404 page (N6); probe filter misses .zip, .tar.gz, /web.config, /server-status
+- ❌ dustinedwards.info: ops-audit: 1 errors
+  - H4: https://dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head bf78fbf9184cbf813cf657b85fb6397dc352444b (https://github.com/DrDustinEdwards/dustinedwards-info/commit/bf78fbf9184cbf813cf657b85fb6397dc352444b), committed 76 minutes ago
 - 🟡 Germomics: failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - ❔ Ind[ie] Gamers: ops-audit could not measure: H4: https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN; H5: https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN; R1: https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN
 - 🟡 TXASM: failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
@@ -138,8 +139,7 @@ Builder: Complete shared charts. Verifier: Verify backups, repo settings and rem
 
 - ❌ Package: no verifier has checked the package
 - 🟡 dustinedwards.info: failed on 2026-12-05, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
-- ❌ Capsid Portal: chart-audit: 1 errors
-  - D5: https://portal.dustinedwards.info/demos/ at 1280 px, charts shift the page by 0.011 (layout shift); largest 0.011, tbody +7 px in "Open handoffs" at 3880 ms
+- 🟡 Capsid Portal: could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 
 ### 11. AI and MCP
 
