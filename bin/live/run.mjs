@@ -197,6 +197,9 @@ export function checkEnv(
       if (kept !== undefined) out[name] = kept;
     }
   }
+  // The workflow's own GITHUB_TOKEN sees public repositories only; a check that names GITHUB_TOKEN gets the fine-grained
+  // LIVE_GITHUB_TOKEN under that name when it is set, so a private repository can be measured.
+  if (named.has("GITHUB_TOKEN") && env.LIVE_GITHUB_TOKEN) out.GITHUB_TOKEN = env.LIVE_GITHUB_TOKEN;
   return out;
 }
 
