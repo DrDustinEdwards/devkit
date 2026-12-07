@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-07 08:03 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-07 08:50 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -18,7 +18,7 @@ Newest run 2026-12-07 08:03 UTC. Filled only from the live checks and the verifi
 | 8. Running and recovery | 🟡 | ✅ | 🟡 | ✅ | ❔ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
-| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
+| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
 ## Why a cell is not complete
@@ -98,7 +98,7 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Germomics: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 julieedwards.info: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - ❌ Ind[ie] Gamers: site-runtime-speed: 3 errors
-  - B1: https://indgamers.com/subscribe not from the edge on the second request: cf-cache-status BYPASS (first BYPASS), cache-control private, no-store, no-transform, colo SJC then SJC
+  - B1: https://indgamers.com/subscribe not from the edge on the second request: cf-cache-status BYPASS (first BYPASS), cache-control private, no-store, no-transform, colo IAD then IAD
   - B7: https://indgamers.com/subscribe no ETag or Last-Modified, so a repeat visit downloads the page again
   - E2: https://indgamers.com/subscribe a public page sent no-store, which keeps it out of the back/forward cache
 - 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
@@ -153,8 +153,7 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 Foxhound: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Capsid explorer: Closed: the AI Search call is raced against an 8 s timeout and an upstream error goes to the log only, so the caller gets a fixed sentence. Still open: the gateway is attached only when the AI_GATEWAY_ID dashboard var is set, and whether it is set live cannot be checked from here.
-- ❌ Capsid MCP: site-runtime-ai-audit: 1 errors
-  - P3: https://mcp.dustinedwards.info/ops/mcp conformance server-stateless passed 24/25 (failing: sep-2575-server-no-log-without-loglevel)
+- 🟡 Capsid MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Dustin Edwards admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Carrel MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
