@@ -185,6 +185,11 @@
       "automerge": true
     },
     {
+      "description": "puppeteer is held below 26.0.0. @mermaid-js/mermaid-cli, which Prelum and dustinedwards-info use to draw diagrams, peers puppeteer ^25.0.0 (12.2.0 is its newest release), so a puppeteer 26 PR cannot install: npm ci fails because the lockfile keeps 25.19.0 and the peer range refuses 26. Lift the ceiling when a mermaid-cli release peers puppeteer ^26.",
+      "matchPackageNames": ["puppeteer"],
+      "allowedVersions": "<26.0.0"
+    },
+    {
       "description": "katex never automerges, at any update type, and is held below 0.17.0. The floor above already refuses it; this rule states it rather than leaving it implied, because the reason is specific and outlives the floor: app/styles/katex.generated.css and the twenty woff2 faces under app/fonts/katex/ are committed and byte-compared by check:content against a fresh derivation from the installed package, so a bump that does not run build:katex in the same PR is red by construction. The version ceiling is rehype-katex 7's peer range.",
       "matchPackageNames": ["katex"],
       "automerge": false,
