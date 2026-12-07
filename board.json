@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T10:44:06.398Z",
+ "as_of": "2026-12-07T13:24:30.425Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -823,16 +823,15 @@
      ]
     },
     "dustinedwards-info": {
-     "status": "partial",
-     "reason": "Closed: pins site-api v0.46.1, site-api-live and conformance pass, deleted post answers 410 through tombstones, admin mentions page now uses the shared kit and the shared mentions adapter, backdated publish is settable. Open: no postFields and no authors, and the author filter is not offered (FILTERS is kind, tag, published). Open: the list's q matches title and slug only, no total, sort ignored. Open: no setTags on the post handler. Open: savePost still runs its own purgePosts beside the shared purge hook.",
-     "evidence": [
-      "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/carrel/content-kinds.server.ts",
-      "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/carrel/site-adapter.server.ts",
-      "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/workers/app.ts",
-      "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/editor/publish.server.ts",
-      "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
-     ],
-     "clean_days": 15
+     "status": "missing",
+     "reason": "carrel-conformance: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "M1",
+       "detail": "https://dustinedwards.info/api/carrel/v1 probe post: each declared hook recorded a run for the publish failed: failed: indexnow"
+      }
+     ]
     },
     "germomics": {
      "status": "complete",
@@ -861,15 +860,9 @@
      "clean_days": 23
     },
     "indgamers": {
-     "status": "missing",
-     "reason": "carrel-conformance: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "M1",
-       "detail": "https://indgamers.com/api/carrel/v1 probe post: created as a draft failed: create: 422 refused (The front matter has no excerpt; it takes kind, title, summary, sprite, tags, status, playUrl, game.)"
-      }
-     ]
+     "status": "partial",
+     "reason": "checks pass; no verifier yet",
+     "clean_days": 1
     },
     "txasm": {
      "status": "partial",
@@ -1698,9 +1691,75 @@
      "reason": "no check for a worker"
     },
     "capsid-portal": {
-     "status": "partial",
-     "reason": "could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 2
+     "status": "missing",
+     "reason": "chart-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/ \"Open handoffs\" (table): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/ \"How many threads started each day?\" (bar): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/ \"Recent threads\" (table): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "error",
+       "check": "D5",
+       "detail": "https://portal.dustinedwards.info/demos/ at 1280 px, charts shift the page by 0.011 (layout shift); largest 0.011, tbody +7 px in \"Open handoffs\" at 3880 ms"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/agents \"Live agents\" (table+sparkline): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/agents?tab=claims \"Live agents\" (table): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Backup runs, last 14 days\" (timeline): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Daily\" (heat-strip): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Weekly\" (heat-strip): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Monthly\" (heat-strip): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample\" (heat-strip): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample-b\" (heat-strip): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): the finding sentence is hidden from sight"
+      }
+     ]
     },
     "carrel-desk": {
      "status": "complete",
