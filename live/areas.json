@@ -53,6 +53,7 @@
       ],
       "skip": {
         "julieedwards-info": "no sign-in, admin pages or MCP server",
+        "indgamers": "no sign-in, admin pages or MCP server",
         "bsw": "no sign-in, admin pages or MCP server"
       }
     },
@@ -171,6 +172,12 @@
               "--drill-workflow",
               "restore-drill.yml"
             ],
+            "indgamers": [
+              "--repo",
+              "DrDustinEdwards/indgamers",
+              "--drill-workflow",
+              "restore-drill.yml"
+            ],
             "txasm": ["--repo", "DrDustinEdwards/txasm", "--drill-workflow", "restore-drill.yml"],
             "carrel-mcp": [
               "--repo",
@@ -282,6 +289,7 @@
       "skip": {
         "txasm": "nothing to chart: no charts, meters or data SVGs, and no numbers that should be one (charts audit, 30 Oct 2026)",
         "julieedwards-info": "nothing to chart: a one-page campaign site with no charts or data SVGs (charts audit, 30 Oct 2026)",
+        "indgamers": "nothing to chart: a studio site with no charts, meters or data SVGs (its pixel art is decoration)",
         "bsw": "nothing to chart: no charts; the pricing page is a table, as it should be (charts audit, 30 Oct 2026)"
       }
     },
