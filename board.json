@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T22:56:33.124Z",
+ "as_of": "2026-12-07T00:43:17.549Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -131,7 +131,7 @@
       "https://dustinedwards.info/sitemap.xml",
       "https://dustinedwards.info/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "germomics": {
      "status": "complete",
@@ -142,7 +142,7 @@
       "https://germomics.com/sitemap.xml",
       "https://germomics.com/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "julieedwards-info": {
      "status": "complete",
@@ -153,12 +153,12 @@
       "https://julieedwards.info/sitemap.xml",
       "https://julieedwards.info/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 1
+     "clean_days": 2
     },
     "bsw": {
      "status": "n/a",
@@ -173,7 +173,7 @@
       "https://foxhoundapp.com/sitemap.xml",
       "https://foxhoundapp.com/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "foxing": {
      "status": "complete",
@@ -184,7 +184,7 @@
       "https://foxing.app/sitemap.xml",
       "https://foxing.app/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "carrel": {
      "status": "complete",
@@ -195,7 +195,7 @@
       "https://carrel.dustinedwards.info/sitemap.xml",
       "https://carrel.dustinedwards.info/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "enarratio": {
      "status": "partial",
@@ -206,7 +206,7 @@
       "https://enarratio.dustinedwards.info/sitemap.xml",
       "https://enarratio.dustinedwards.info/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsomer": {
      "status": "partial",
@@ -217,7 +217,7 @@
       "https://capsomer.dustinedwards.info/sitemap.xml",
       "https://capsomer.dustinedwards.info/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "prelum": {
      "status": "partial",
@@ -228,7 +228,7 @@
       "https://prelum.dustinedwards.info/sitemap.xml",
       "https://prelum.dustinedwards.info/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid": {
      "status": "partial",
@@ -239,7 +239,7 @@
       "https://capsid.dustinedwards.info/sitemap.xml",
       "https://capsid.dustinedwards.info/index.md"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -300,58 +300,12 @@
      "evidence": [
       "https://dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "germomics": {
-     "status": "missing",
-     "reason": "site-runtime-security: 4 errors",
-     "findings": [
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-wMbkK+Zdcg2foGzjSmzAtQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
-      },
-      {
-       "severity": "error",
-       "check": "C15",
-       "detail": "https://germomics.com/ (200) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match"
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://germomics.com/episodes (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-A00VlnsXEN6Nkey3OOfXmg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
-      },
-      {
-       "severity": "error",
-       "check": "C15",
-       "detail": "https://germomics.com/episodes (200) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match"
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://germomics.com/site-runtime-security-d14ec28b-44d1-4423-b4c4-455f0150401b (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-VCV1tYRloBZeafnMxHiRuQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
-      },
-      {
-       "severity": "error",
-       "check": "C15",
-       "detail": "https://germomics.com/site-runtime-security-d14ec28b-44d1-4423-b4c4-455f0150401b (404) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match"
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-CP5C47VZlz8TFoEgBaUSPQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://germomics.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-h00eeo3CCU3ExcwiY5TTWQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
-      },
-      {
-       "severity": "error",
-       "check": "C15",
-       "detail": "https://germomics.com/ (405) the policy lets the Cloudflare Web Analytics beacon run: its script path prefix: script-src lacks https://static.cloudflareinsights.com/beacon.min.js/: the edge injects /beacon.min.js/v..., which the bare file URL does not match"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-12-06, after Verify security headers signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "julieedwards-info": {
      "status": "complete",
@@ -359,7 +313,7 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "txasm": {
      "status": "complete",
@@ -367,7 +321,7 @@
      "evidence": [
       "https://txasm.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "bsw": {
      "status": "complete",
@@ -375,7 +329,7 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxhound": {
      "status": "complete",
@@ -383,7 +337,7 @@
      "evidence": [
       "https://foxhoundapp.com/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxing": {
      "status": "complete",
@@ -391,7 +345,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "carrel": {
      "status": "complete",
@@ -399,7 +353,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "enarratio": {
      "status": "complete",
@@ -407,7 +361,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "capsomer": {
      "status": "complete",
@@ -415,7 +369,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "prelum": {
      "status": "complete",
@@ -423,7 +377,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "capsid": {
      "status": "complete",
@@ -431,7 +385,7 @@
      "evidence": [
       "https://capsid.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid-mcp": {
      "status": "complete",
@@ -439,7 +393,7 @@
      "evidence": [
       "https://mcp.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -447,7 +401,7 @@
      "evidence": [
       "https://admin-mcp.foxhoundapp.com/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -455,7 +409,7 @@
      "evidence": [
       "https://admin-mcp.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "carrel-mcp": {
      "status": "complete",
@@ -463,7 +417,7 @@
      "evidence": [
       "https://carrel-mcp.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxing-mcp": {
      "status": "complete",
@@ -471,7 +425,7 @@
      "evidence": [
       "https://admin-mcp.foxing.app/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid-portal": {
      "status": "complete",
@@ -480,12 +434,12 @@
       "https://portal.dustinedwards.info/",
       "https://mcp.dustinedwards.info/reports/signed-in-security.json"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "carrel-desk": {
      "status": "partial",
      "reason": "failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 12
+     "clean_days": 13
     }
    }
   },
@@ -521,7 +475,7 @@
       "https://dustinedwards.info/lab-bench",
       "https://dustinedwards.info/admin"
      ],
-     "clean_days": 30
+     "clean_days": 31
     },
     "germomics": {
      "status": "complete",
@@ -530,7 +484,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/routes/admin.tsx#L56",
       "https://germomics.com/admin"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "julieedwards-info": {
      "status": "n/a",
@@ -544,7 +498,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/auth.server.ts#L50",
       "https://txasm.dustin-edwards.workers.dev/api/auth/passkey/generate-authenticate-options"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "bsw": {
      "status": "n/a",
@@ -559,7 +513,7 @@
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/app/routes/oauth/authorize.tsx",
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/app/routes/health.ts"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxing": {
      "status": "complete",
@@ -570,7 +524,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/test/security-notice.integration.test.ts#L81",
       "https://foxing.app/login"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "carrel": {
      "status": "n/a",
@@ -596,7 +550,7 @@
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/portal-auth.ts#L318",
       "https://portal.dustinedwards.info/health"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "capsid-mcp": {
      "status": "complete",
@@ -605,7 +559,7 @@
       "https://mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/index.ts"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -614,7 +568,7 @@
       "https://admin-mcp.foxhoundapp.com/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/mcp/src/index.ts"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -623,7 +577,7 @@
       "https://admin-mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/mcp"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "carrel-mcp": {
      "status": "complete",
@@ -632,7 +586,7 @@
       "https://carrel-mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/app/lib/mcp/door.ts"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxing-mcp": {
      "status": "complete",
@@ -641,7 +595,7 @@
       "https://admin-mcp.foxing.app/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/mcp/src/index.ts"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid-portal": {
      "status": "complete",
@@ -650,7 +604,7 @@
       "https://portal.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/portal-auth.ts#L63"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "carrel-desk": {
      "status": "complete",
@@ -660,7 +614,7 @@
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/workers/gate.ts#L50",
       "https://desk.dustinedwards.info/"
      ],
-     "clean_days": 34
+     "clean_days": 35
     }
    }
   },
@@ -693,7 +647,7 @@
       "https://dustinedwards.info/about",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/main/package.json"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "germomics": {
      "status": "partial",
@@ -702,7 +656,7 @@
       "https://germomics.com/writing",
       "https://germomics.com/carrel-conformance-7e19650b-renamed"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "julieedwards-info": {
      "status": "partial",
@@ -710,7 +664,7 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "txasm": {
      "status": "complete",
@@ -721,7 +675,7 @@
       "https://txasm.dustin-edwards.workers.dev/awardees",
       "https://txasm.dustin-edwards.workers.dev/trail"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "bsw": {
      "status": "complete",
@@ -729,12 +683,12 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/cookie-policy"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-24, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "foxing": {
      "status": "complete",
@@ -743,7 +697,7 @@
       "https://foxing.app/books",
       "https://github.com/DrDustinEdwards/foxing/blob/main/apps/web/package.json"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "carrel": {
      "status": "complete",
@@ -752,7 +706,7 @@
       "https://carrel.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/carrel/blob/main/package.json"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "enarratio": {
      "status": "partial",
@@ -760,7 +714,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsomer": {
      "status": "partial",
@@ -769,7 +723,7 @@
       "https://github.com/DrDustinEdwards/capsomer/blob/main/site/markdown.ts",
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "prelum": {
      "status": "partial",
@@ -777,7 +731,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid": {
      "status": "complete",
@@ -786,7 +740,7 @@
       "https://capsid.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/capsid/blob/main/explorer/package.json"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -854,7 +808,7 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/editor/publish.server.ts",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "germomics": {
      "status": "complete",
@@ -867,7 +821,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/routes/admin.content.$key.tsx",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "julieedwards-info": {
      "status": "partial",
@@ -880,7 +834,7 @@
       "https://julieedwards.info/api/carrel/v1/meta",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 22
+     "clean_days": 23
     },
     "txasm": {
      "status": "partial",
@@ -892,7 +846,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/site-meta.ts",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 22
+     "clean_days": 23
     },
     "bsw": {
      "status": "n/a",
@@ -912,7 +866,7 @@
       "https://foxhoundapp.com/api/carrel/v1/meta",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxing": {
      "status": "complete",
@@ -925,7 +879,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/packages/core/src/repositories/admin-journal.ts#L357",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "carrel": {
      "status": "n/a",
@@ -1014,48 +968,17 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/media/images.mjs#L15-L19",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/content/pipeline.mjs#L244"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-02, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 4
+     "clean_days": 5
     },
     "julieedwards-info": {
-     "status": "missing",
-     "reason": "site-runtime-images: 6 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is loading=\"lazy\" above the fold (y≈270 at 390, y≈283 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://julieedwards.info/media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.avif?v=a78445bc0643&w=640 is 640 px wide for /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 shown about 420 px wide at 1440 (DPR 1) on https://julieedwards.info/: 1.5 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A5",
-       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is the largest image above the fold at 390 px, likely the largest paint, and it is loading=\"lazy\""
-      },
-      {
-       "severity": "error",
-       "check": "A5",
-       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is the largest image above the fold at 390 px, likely the largest paint, with no fetchpriority=\"high\""
-      },
-      {
-       "severity": "error",
-       "check": "A5",
-       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is the largest image above the fold at 1440 px, likely the largest paint, and it is loading=\"lazy\""
-      },
-      {
-       "severity": "error",
-       "check": "A5",
-       "detail": "https://julieedwards.info/ /media/uploads/2026/11/julie-edwards-bluff-dale-profile-a78445bc.jpg.webp?v=a78445bc0643&w=2048 is the largest image above the fold at 1440 px, likely the largest paint, with no fetchpriority=\"high\""
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-12-06, after Re-sign partial devkit areas signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "txasm": {
      "status": "partial",
@@ -1065,7 +988,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/routes/admin.documents.tsx#L226-L256",
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/carrel/render.server.ts#L64"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "bsw": {
      "status": "partial",
@@ -1074,7 +997,7 @@
       "https://bsw.dustin-edwards.workers.dev/",
       "https://bsw.dustin-edwards.workers.dev/sitemap.xml"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "foxhound": {
      "status": "partial",
@@ -1083,7 +1006,7 @@
       "https://foxhoundapp.com/og/default",
       "https://foxhoundapp.com/blog/stripe-billing-descriptor"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "foxing": {
      "status": "partial",
@@ -1094,7 +1017,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/app/lib/journal-images.server.ts#L76-L120",
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/package.json#L22"
      ],
-     "clean_days": 18
+     "clean_days": 19
     },
     "carrel": {
      "status": "complete",
@@ -1103,7 +1026,7 @@
       "https://carrel.dustinedwards.info/",
       "https://carrel.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "enarratio": {
      "status": "complete",
@@ -1112,7 +1035,7 @@
       "https://enarratio.dustinedwards.info/",
       "https://enarratio.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 31
+     "clean_days": 32
     },
     "capsomer": {
      "status": "complete",
@@ -1121,7 +1044,7 @@
       "https://capsomer.dustinedwards.info/",
       "https://capsomer.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "prelum": {
      "status": "complete",
@@ -1130,7 +1053,7 @@
       "https://prelum.dustinedwards.info/",
       "https://prelum.dustinedwards.info/share-card.png"
      ],
-     "clean_days": 34
+     "clean_days": 35
     },
     "capsid": {
      "status": "complete",
@@ -1139,7 +1062,7 @@
       "https://capsid.dustinedwards.info/",
       "https://capsid.dustinedwards.info/assets/og-card.png"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1195,480 +1118,64 @@
      ]
     },
     "dustinedwards-info": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "C5",
-       "detail": "http://www.dustinedwards.info/about/ http www page, other slash: 2 redirects (301 http://www.dustinedwards.info/about/ > 301 https://dustinedwards.info/about/ > 200 https://dustinedwards.info/about)"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://dustinedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://dustinedwards.info/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "germomics": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 11 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://germomics.com/theres-something-about-typhoid-mary not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo ORD then ORD"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://germomics.com/a-sky-full-of-sars not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo ORD then ORD"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/writing a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/archive a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/privacy a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/terms a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/theres-something-about-typhoid-mary a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/a-sky-full-of-sars a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/games/phage-defense a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://germomics.com/data/influenza-1918 a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "C5",
-       "detail": "http://www.germomics.com/episodes/ http www page, other slash: 2 redirects (301 http://www.germomics.com/episodes/ > 301 https://germomics.com/episodes/ > 200 https://germomics.com/episodes)"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://germomics.com/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://germomics.com/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "julieedwards-info": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "C5",
-       "detail": "http://www.julieedwards.info/accessibility/ http www page, other slash: 2 redirects (301 http://www.julieedwards.info/accessibility/ > 301 https://julieedwards.info/accessibility/ > 200 https://julieedwards.info/accessibility)"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://julieedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://julieedwards.info/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 1
+     "clean_days": 2
     },
     "bsw": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 2
+     "clean_days": 3
     },
     "foxhound": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 12 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxhoundapp.com/pricing not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxhoundapp.com/product/disputes not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxhoundapp.com/docs/intelligence not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxhoundapp.com/decline-codes/processing-error not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/pricing a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/about a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/product/recovery a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/product/disputes a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/product/intelligence a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/docs/intelligence a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxhoundapp.com/decline-codes/processing-error a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "C5",
-       "detail": "http://www.foxhoundapp.com/pricing/ http www page, other slash: 2 redirects (301 http://www.foxhoundapp.com/pricing/ > 301 https://foxhoundapp.com/pricing/ > 200 https://foxhoundapp.com/pricing)"
-      },
-      {
-       "severity": "warning",
-       "check": "F2",
-       "detail": "https://foxhoundapp.com/?speedcheck=tgliw34f an uncached render took 854 ms to the first byte (bar 600 ms)"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://foxhoundapp.com/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://foxhoundapp.com/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "foxing": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 42 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/awards not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/authors/a-a-milne not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/books/813-leblanc not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/awards/newbery-medal not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/authors/a-n-afanasyev not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/picks/bookofthemonthclub-orig not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/authors/a-w-tozer not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, no-transform, colo CMH then CMH"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/ a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/book-of-the-month a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/about a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/accessibility a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/features a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/guide a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/app-guide a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/privacy a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/terms a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/james-tait-black a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/anthony-jeselnik a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/archive a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-bid-for-fortune-boothby a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/audacious a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/frankenstein-monster-meaning a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-merritt a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-bride-of-a-summers-day-pirkis a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/nobel-literature a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/barnes-noble a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/great-gatsby-green-light-meaning a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-n-afanasyev a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-christmas-carol-dickens a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/pulitzer-fiction a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/belletrist a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/moby-dick-whale-symbolism a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-p-herbert a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/books/a-confession-tolstoy a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/awards/pulitzer-poetry a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/picks/bookofthemonthclub-orig a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/journal/how-to-read-moby-dick a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/authors/a-w-tozer a conditional request with the page's own validator answered 200, not 304"
-      },
-      {
-       "severity": "warning",
-       "check": "C2",
-       "detail": "https://foxing.app/site-k96C-47LsY.js an unhashed file is immutable: a change in place reaches no returning reader"
-      },
-      {
-       "severity": "error",
-       "check": "C5",
-       "detail": "http://www.foxing.app/books/ http www page, other slash: 2 redirects (301 http://www.foxing.app/books/ > 301 https://foxing.app/books/ > 200 https://foxing.app/books)"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://foxing.app/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://foxing.app/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "carrel": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 1
+     "clean_days": 2
     },
     "enarratio": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 1
+     "clean_days": 2
     },
     "capsomer": {
-     "status": "missing",
-     "reason": "site-runtime-speed-static: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "A3",
-       "detail": "https://capsomer.dustinedwards.info/ mobile Lighthouse performance 89 (bar 95)"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://capsomer.dustinedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://capsomer.dustinedwards.info/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "prelum": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 1
+     "clean_days": 2
     },
     "capsid": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 1
+     "clean_days": 2
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1729,12 +1236,12 @@
       "https://dustinedwards.info/health",
       "https://github.com/DrDustinEdwards/dustinedwards-info/actions/runs/45023620671"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "julieedwards-info": {
      "status": "complete",
@@ -1743,12 +1250,18 @@
       "https://julieedwards.info/health",
       "https://github.com/DrDustinEdwards/julieedwards-info/actions/runs/45023650785"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 3
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://txasm.dustin-edwards.workers.dev/health serves 02f09f99f61f40c91c75eaddde2826befaf0a9e1, not the branch head 5f761dd65bf673b1bc4bde4e654f84ee61a80e53 (https://github.com/DrDustinEdwards/txasm/commit/5f761dd65bf673b1bc4bde4e654f84ee61a80e53), committed 117 minutes ago"
+      }
+     ]
     },
     "bsw": {
      "status": "missing",
@@ -1757,14 +1270,14 @@
       {
        "severity": "error",
        "check": "R1",
-       "detail": "https://github.com/DrDustinEdwards/bsw/actions/workflows/restore-drill.yml the restore drill has no completed run on the branch"
+       "detail": "https://github.com/DrDustinEdwards/bsw/actions/runs/47715912513 the newest restore drill ended failure"
       }
      ]
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 10
+     "clean_days": 11
     },
     "foxing": {
      "status": "complete",
@@ -1773,7 +1286,7 @@
       "https://foxing.app/health",
       "https://github.com/DrDustinEdwards/foxing/actions/runs/45023710978"
      ],
-     "clean_days": 17
+     "clean_days": 18
     },
     "carrel": {
      "status": "n/a",
@@ -1801,7 +1314,7 @@
      "evidence": [
       "https://mcp.dustinedwards.info/health"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -1809,7 +1322,7 @@
      "evidence": [
       "https://admin-mcp.foxhoundapp.com/health"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -1817,7 +1330,7 @@
      "evidence": [
       "https://admin-mcp.dustinedwards.info/health"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "carrel-mcp": {
      "status": "complete",
@@ -1826,7 +1339,7 @@
       "https://carrel-mcp.dustinedwards.info/health",
       "https://github.com/DrDustinEdwards/carrel/actions/runs/45023690833"
      ],
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxing-mcp": {
      "status": "complete",
@@ -1834,7 +1347,7 @@
      "evidence": [
       "https://admin-mcp.foxing.app/health"
      ],
-     "clean_days": 28
+     "clean_days": 29
     },
     "capsid-portal": {
      "status": "n/a",
@@ -1876,7 +1389,7 @@
      "evidence": [
       "https://dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "germomics": {
      "status": "partial",
@@ -1885,7 +1398,7 @@
       "https://germomics.com/",
       "https://germomics.com/data/cholera-soho-1854"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "julieedwards-info": {
      "status": "complete",
@@ -1893,7 +1406,7 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "txasm": {
      "status": "complete",
@@ -1904,7 +1417,7 @@
       "https://txasm.dustin-edwards.workers.dev/awardees",
       "https://txasm.dustin-edwards.workers.dev/no-such-page-devkit-a11y"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "bsw": {
      "status": "partial",
@@ -1912,7 +1425,7 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "foxhound": {
      "status": "complete",
@@ -1920,7 +1433,7 @@
      "evidence": [
       "https://foxhoundapp.com/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "foxing": {
      "status": "partial",
@@ -1928,7 +1441,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "carrel": {
      "status": "complete",
@@ -1936,7 +1449,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "enarratio": {
      "status": "partial",
@@ -1945,7 +1458,7 @@
       "https://enarratio.dustinedwards.info/",
       "https://enarratio.dustinedwards.info/astro"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsomer": {
      "status": "partial",
@@ -1955,7 +1468,7 @@
       "https://capsomer.dustinedwards.info/components/contact-card/",
       "https://capsomer.dustinedwards.info/components/not-found-report/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "prelum": {
      "status": "complete",
@@ -1963,7 +1476,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid": {
      "status": "partial",
@@ -1972,7 +1485,7 @@
       "https://capsid.dustinedwards.info/",
       "https://capsid.dustinedwards.info/numbers/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -2037,7 +1550,7 @@
      "evidence": [
       "https://germomics.com/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "julieedwards-info": {
      "status": "n/a",
@@ -2057,7 +1570,7 @@
      "evidence": [
       "https://foxhoundapp.com/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "foxing": {
      "status": "complete",
@@ -2065,7 +1578,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "carrel": {
      "status": "complete",
@@ -2073,7 +1586,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "enarratio": {
      "status": "complete",
@@ -2081,7 +1594,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsomer": {
      "status": "complete",
@@ -2089,7 +1602,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "prelum": {
      "status": "complete",
@@ -2097,7 +1610,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid": {
      "status": "complete",
@@ -2105,7 +1618,7 @@
      "evidence": [
       "https://capsid.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -2130,7 +1643,7 @@
     "capsid-portal": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 1
+     "clean_days": 2
     },
     "carrel-desk": {
      "status": "complete",
@@ -2138,7 +1651,7 @@
      "evidence": [
       "https://desk.dustinedwards.info/"
      ],
-     "clean_days": 15
+     "clean_days": 16
     }
    }
   },
@@ -2174,7 +1687,7 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/search/ask.server.ts",
       "https://dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "germomics": {
      "status": "complete",
@@ -2183,7 +1696,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/lib/media/suggest.server.ts",
       "https://germomics.com/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "julieedwards-info": {
      "status": "complete",
@@ -2194,7 +1707,7 @@
       "https://github.com/DrDustinEdwards/site-api/blob/b850638bfe26136ba617a99fcc96a5bad8514ed0/src/media-kit.ts#L73-L215",
       "https://julieedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "txasm": {
      "status": "complete",
@@ -2203,7 +1716,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/media/suggest.server.ts",
       "https://txasm.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "bsw": {
      "status": "complete",
@@ -2214,12 +1727,12 @@
       "https://github.com/DrDustinEdwards/site-api/blob/b850638bfe26136ba617a99fcc96a5bad8514ed0/src/media-kit.ts#L73-L215",
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxhound": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 11
+     "clean_days": 12
     },
     "foxing": {
      "status": "complete",
@@ -2229,7 +1742,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/packages/core/src/domain/recommendations.ts",
       "https://foxing.app/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "carrel": {
      "status": "complete",
@@ -2239,7 +1752,7 @@
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/app/lib/social/routine.server.ts",
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "enarratio": {
      "status": "complete",
@@ -2247,7 +1760,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "capsomer": {
      "status": "complete",
@@ -2255,7 +1768,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "prelum": {
      "status": "complete",
@@ -2263,7 +1776,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "capsid": {
      "status": "partial",
@@ -2271,32 +1784,32 @@
      "evidence": [
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/doc-index.ts"
      ],
-     "clean_days": 35
+     "clean_days": 36
     },
     "capsid-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 4
+     "clean_days": 5
     },
     "foxhound-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 11
+     "clean_days": 12
     },
     "dustinedwards-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 4
+     "clean_days": 5
     },
     "carrel-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 11
+     "clean_days": 12
     },
     "foxing-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 11
+     "clean_days": 12
     },
     "capsid-portal": {
      "status": "n/a",
