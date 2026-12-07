@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-07 19:28 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-07 20:30 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -8,14 +8,14 @@ Newest run 2026-12-07 19:28 UTC. Filled only from the live checks and the verifi
 
 | Area | Package | dustinedwards.info | Germomics | julieedwards.info | Ind[ie] Gamers | TXASM | BSW | Foxhound | Foxing | Carrel | Enarratio | Capsomer | Prelum specimen | Capsid explorer | Capsid MCP | Foxhound admin MCP | Dustin Edwards admin MCP | Carrel MCP | Foxing admin MCP | Capsid Portal | Carrel Desk | Lines added | Lines removed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
-| 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
+| 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | ❌ | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
 | 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
-| 8. Running and recovery | 🟡 | ❌ | 🟡 | ✅ | ❌ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | +28958 | −2924 |
+| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
+| 8. Running and recovery | 🟡 | ❌ | 🟡 | ✅ | ❔ | ❌ | 🟡 | 🟡 | ❌ | · | · | · | · | · | ❌ | ✅ | ❌ | ❌ | ❌ | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
@@ -29,7 +29,9 @@ Builder: Share SEO and other key site code. Verifier: Fresh verifier: re-sign of
 
 - 🟡 dustinedwards.info: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (563 pages). Gap: 27 of 204 sitemap URLs have no lastmod (contact, colophon, features and every /systems page).
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
+- ❌ TXASM: prelum-audit: 2 errors
+  - link-broken: https://txasm.org/meetings/spring-2022/abstracts links to https://txasm.org/meetings/spring-2022/abstracts/c9a47ea4-ba50-40e4-b22c-8c2377f4f09b, which answers 503
+  - sitemap-broken: https://txasm.org/meetings/spring-2022/abstracts/c9a47ea4-ba50-40e4-b22c-8c2377f4f09b the sitemap lists a URL that answers 503
 - 🟡 Enarratio: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (140 pages) and all 8 sitemap URLs carry lastmod. Gap: 140 of 140 pages have no &lt;meta name="text-scale" content="scale"&gt; (a prelum-audit warning).
 - 🟡 Capsomer: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (210 pages) and all 209 sitemap URLs carry lastmod. Gap: the title "Icons · Capsomer" is on two pages (/components/icons/ and /icons/), a prelum-audit warning.
 - 🟡 Prelum specimen: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (7 pages). Gap, minor: /accessibility is in the sitemap with no lastmod (1 of 2 URLs).
@@ -101,9 +103,9 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Foxhound: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Foxing: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ Enarratio: site-runtime-speed-static: 1 errors
-  - A3: https://enarratio.dustinedwards.info/ mobile Lighthouse performance 80 (bar 95)
-- 🟡 Capsomer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- 🟡 Enarratio: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ Capsomer: site-runtime-speed-static: 1 errors
+  - A3: https://capsomer.dustinedwards.info/ desktop Lighthouse performance 91 (bar 100)
 - 🟡 Prelum specimen: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Capsid explorer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 
@@ -113,13 +115,23 @@ Builder: Complete shared running and recovery. Verifier: Verify backups, repo se
 
 - 🟡 Package: Built but off: gradual rollout and previews in worker-deploy (no caller turns them on; D4 never compares error rates); goneResponse/renameRedirect unused; no shared redirect table (N5); no drill restores files; R2/R5 still owed; ops-audit exits 0 when its GitHub reads fail and never tests bindings (H5) or the shared 404 page (N6); probe filter misses .zip, .tar.gz, /web.config, /server-status
 - ❌ dustinedwards.info: ops-audit: 1 errors
-  - H4: https://dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head bf78fbf9184cbf813cf657b85fb6397dc352444b (https://github.com/DrDustinEdwards/dustinedwards-info/commit/bf78fbf9184cbf813cf657b85fb6397dc352444b), committed 180 minutes ago
+  - H4: https://dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head 6fc70399cf6824811c90fb0d0a241266e6f8dcae (https://github.com/DrDustinEdwards/dustinedwards-info/commit/6fc70399cf6824811c90fb0d0a241266e6f8dcae), committed 50 minutes ago
 - 🟡 Germomics: failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
-- ❌ Ind[ie] Gamers: ops-audit: 1 errors
-  - H5: https://indgamers.com/health no check on /health probes SEND_EMAIL (send_email), declared in https://github.com/DrDustinEdwards/indgamers/blob/main/wrangler.jsonc.example; probe each, or name it in .ops-audit.json's unprobed with the reason
-- 🟡 TXASM: failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❔ Ind[ie] Gamers: ops-audit could not measure: R1: https://github.com/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml could not measure: GitHub answered 403 for /repos/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml/runs?branch=main&amp;status=completed&amp;per_page=1
+- ❌ TXASM: ops-audit: 1 errors
+  - H4: https://txasm.dustin-edwards.workers.dev/health serves b372c6340b81cabb238b5eb3a9ae37a156c97fc4, not the branch head a28cc6c0b89e276a87e6cd02591ccb03055de7e3 (https://github.com/DrDustinEdwards/txasm/commit/a28cc6c0b89e276a87e6cd02591ccb03055de7e3), committed 40 minutes ago
 - 🟡 BSW: failed on 2026-12-06, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❌ Foxing: ops-audit: 1 errors
+  - H4: https://foxing.app/health serves 750437e7c67d9ea6d5669ef9dbd6962d84685470, not the branch head 06174ca78d0affe2976838afed369b18415c0528 (https://github.com/DrDustinEdwards/foxing/commit/06174ca78d0affe2976838afed369b18415c0528), committed 42 minutes ago
+- ❌ Capsid MCP: ops-audit: 1 errors
+  - H4: https://mcp.dustinedwards.info/health serves 1d9802aebaa3393bf4d015c11de3db785f0c8b3e, not the branch head c772a02253f5b1b70adc04108b4a95a50befc1bb (https://github.com/DrDustinEdwards/capsid/commit/c772a02253f5b1b70adc04108b4a95a50befc1bb), committed 47 minutes ago
+- ❌ Dustin Edwards admin MCP: ops-audit: 1 errors
+  - H4: https://admin-mcp.dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head 6fc70399cf6824811c90fb0d0a241266e6f8dcae (https://github.com/DrDustinEdwards/dustinedwards-info/commit/6fc70399cf6824811c90fb0d0a241266e6f8dcae), committed 50 minutes ago
+- ❌ Carrel MCP: ops-audit: 1 errors
+  - H4: https://carrel-mcp.dustinedwards.info/health serves 418548ee3ed0a7612bcb00522cbabdb8658e3c94, not the branch head c00de5eb37f8b2a1e37b1610dc629429bec5a386 (https://github.com/DrDustinEdwards/carrel/commit/c00de5eb37f8b2a1e37b1610dc629429bec5a386), committed 47 minutes ago
+- ❌ Foxing admin MCP: ops-audit: 1 errors
+  - H4: https://admin-mcp.foxing.app/health serves 750437e7c67d9ea6d5669ef9dbd6962d84685470, not the branch head 06174ca78d0affe2976838afed369b18415c0528 (https://github.com/DrDustinEdwards/foxing/commit/06174ca78d0affe2976838afed369b18415c0528), committed 42 minutes ago
 
 ### 9. Accessibility and components
 

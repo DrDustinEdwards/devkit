@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T19:28:52.700Z",
+ "as_of": "2026-12-07T20:30:36.506Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -166,9 +166,510 @@
      "clean_days": 1
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 2
+     "status": "missing",
+     "reason": "prelum-audit: 2 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "link-broken",
+       "detail": "https://txasm.org/meetings/spring-2022/abstracts links to https://txasm.org/meetings/spring-2022/abstracts/c9a47ea4-ba50-40e4-b22c-8c2377f4f09b, which answers 503"
+      },
+      {
+       "severity": "error",
+       "check": "sitemap-broken",
+       "detail": "https://txasm.org/meetings/spring-2022/abstracts/c9a47ea4-ba50-40e4-b22c-8c2377f4f09b the sitemap lists a URL that answers 503"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2026/abstracts/bd0564cb-5037-4239-b6a9-50e30d7fc200 \"Elucidating the Genes Underlying Hydrocarbon Degradation in...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2025/abstracts/07dff74a-fcd6-4539-b3fd-64129da79ce2 \"Elucidating the Genes Underlying Hydrocarbon Degradation in...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2026/abstracts/5e8939fd-b919-4c0d-b82a-991edbc8c176 \"The Effects of Historical Adaptation of Microbes in New Stressful...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2025/abstracts/3446a843-2c4e-4511-8b34-3d8552434ab3 \"The Effects of Historical Adaptation of Microbes in New Stressful...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2025/abstracts/31d0a32f-20b6-45ba-a655-1e605b8ad51e \"Challenges in predicting zonal trends using a model...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2024/abstracts/4bb84790-d035-4e20-a548-33dffff22246 \"Challenges in predicting zonal trends using a model...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2025/abstracts/86d4f472-453a-426c-a200-3c3f4d6c945f \"Coevolution of Pseudomonas aeruginosa and Drosophila...\" is on 4 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2025/abstracts/466eca38-2235-43d4-9e0f-6ca93600afe9 \"Coevolution of Pseudomonas aeruginosa and Drosophila...\" is on 4 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2024/abstracts/13057a8b-806e-4737-a92a-d9302422ad27 \"Coevolution of Pseudomonas aeruginosa and Drosophila...\" is on 4 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2023/abstracts/b78ee251-95f8-4ad9-977d-f1f0c407f5bf \"Coevolution of Pseudomonas aeruginosa and Drosophila...\" is on 4 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2025/abstracts/10ecb5b4-24de-4639-b3ce-89376576744a \"The Isolation and Characterization of the Bacteriophage...\" is on 5 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2025/abstracts/93cc331a-6e6d-4724-8169-e1e9b5d82818 \"The Isolation and Characterization of the Bacteriophage...\" is on 5 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/c27006c2-f955-4210-84b7-082a39016e72 \"The Isolation and Characterization of the Bacteriophage...\" is on 5 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/2124242f-9628-47c3-881a-5d3f91557942 \"The Isolation and Characterization of the Bacteriophage...\" is on 5 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/cc8875c5-0278-4597-8e3a-74fdcfff4a1f \"The Isolation and Characterization of the Bacteriophage...\" is on 5 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/64881fbe-4ac4-4e43-b9e8-1603ddbb8fbd \"Surveillance for reticuloendotheliosis virus and...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/241517b9-d634-4bf7-889d-2369bb7767ad \"Surveillance for reticuloendotheliosis virus and...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/c411ca8a-393e-435e-8d81-b27f817cfc1c \"Envelope stress responses functionally coordinate to maintain...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2024/abstracts/b4444e89-5ad9-4aaf-964d-0b1f6cc9c03f \"Envelope stress responses functionally coordinate to maintain...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/c707e872-c365-4fdf-a567-dad8d9594fca \"Envelope stress responses functionally coordinate to maintain...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2024/abstracts/3d1197cc-8e30-4085-80e3-ee5247af0447 \"An invertebrate model using Galleria mellonella to study the...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2023/abstracts/4a3ba71d-7b54-4103-ade2-b8a1ac6b17bf \"An invertebrate model using Galleria mellonella to study the...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea \"Redefining antibiotic resistance in Acinetobacter baumannii\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 \"Redefining antibiotic resistance in Acinetobacter baumannii\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/8e32bc93-112c-4afa-9989-f3c1780b182f \"Uncovering the mechanism behind metronidazole inactivation in...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2022/abstracts/79851675-2043-4d66-ae47-11fa4418b9ab \"Uncovering the mechanism behind metronidazole inactivation in...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/e25eec84-b80a-43a3-98e7-ee5eb10377fa \"Borrelia burgdorferi BosR binds small non-coding RNAs...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2022/abstracts/ba72fa7d-326c-4fb7-9953-5c022efb69b2 \"Borrelia burgdorferi BosR binds small non-coding RNAs...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2022/abstracts/ed0f5e88-9bde-4466-a929-f3fd70714a9e \"Standardization of Saccharomyces cerevisiae microplate reader...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2022/abstracts/3ba89b19-ab66-4613-88b6-62ea25f90836 \"Standardization of Saccharomyces cerevisiae microplate reader...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2022/abstracts/df3ab27c-9bf0-4072-9a0b-28d3f1820edc \"Effects of a drought-tolerant Bradyrhizobium isolate on soybean...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2022/abstracts/75a0e821-d635-4768-9aae-543654a9130f \"Effects of a drought-tolerant Bradyrhizobium isolate on soybean...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2022/abstracts/4d7397ee-8505-4589-a7ae-c873ac8166f0 \"Gain of function cytolysin variant expressed by clinically isolated...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/a6b457f3-b4c3-4c11-b5f1-85848ec28cd3 \"Gain of function cytolysin variant expressed by clinically isolated...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2022/abstracts/b95c468c-186f-4f46-a051-3a0022f35b80 \"Modulation of Bacterial Host Phenotypes by Mycobacteriophage...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2021/abstracts/2bae841a-7659-4bed-bc4e-e9f209b7ac69 \"Modulation of Bacterial Host Phenotypes by Mycobacteriophage...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2022/abstracts/06bdb0a5-a407-4d3d-ac57-285ac5bfed8d \"Colorado Tick Fever Virus Mediated Apoptosis in Human...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/5fab4c8f-e034-4d2e-b359-d03165b4670d \"Colorado Tick Fever Virus Mediated Apoptosis in Human...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2022/abstracts/e2d96880-3308-426e-8fdc-95c747f8b7be \"Development of a SYBR Green-Based RT-qPCR for the...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/d09928de-5818-407b-ba4f-1c81e85133e2 \"Development of a SYBR Green-Based RT-qPCR for the...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2021/abstracts/1a28c767-64e6-495d-9e0e-85993d185a5e \"Development of a SYBR Green-Based RT-qPCR for the...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2022/abstracts/4734c36f-0859-4d8c-ae4d-8d63361a4bb4 \"Bacterial Community Profiling of Ixodes scapularis ticks from...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/fa7ca671-8a39-4291-a96a-09927e2c4609 \"Bacterial Community Profiling of Ixodes scapularis ticks from...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2022/abstracts/aef27ee9-3ae4-471f-86f4-2329e59594d4 \"Infection of Human Endothelial Cells with Colorado Tick Fever...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/b6c6ac6e-0d09-4a6c-be8a-6c94504a45d5 \"Infection of Human Endothelial Cells with Colorado Tick Fever...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2021/abstracts/8b7ed08d-ff09-4a59-b5cc-d50f35d7a32b \"Infection of Human Endothelial Cells with Colorado Tick Fever...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/74641650-0741-488f-b2eb-dd4d3efdae31 \"Expression of cold shock transcriptional regulator CaspA and the...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2021/abstracts/f5f074ed-ead0-4d0e-9981-3e2813f19972 \"Expression of cold shock transcriptional regulator CaspA and the...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2021/abstracts/f91f88f8-efc4-4fd8-9219-94ad32e72cd8 \"Characterization of the Microbiome of the Barton Springs...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2021/abstracts/8d147d5a-bdc0-4e1d-ac6d-acf02e6899c1 \"Characterization of the Microbiome of the Barton Springs...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2019/abstracts/8a2a7b25-5ac5-46d5-a58b-6fab0fb86989 \"Exopolysaccharides Drive Density-dependent Colony Expansion...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/cbcc1c0a-54b0-4c38-9723-a2f6578dd0da \"Exopolysaccharides Drive Density-dependent Colony Expansion...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2019/abstracts/12f906a4-8846-482e-a336-98b14184e38d \"Effect of Growth Conditions on the Cell Surface Hydrophobicity...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2018/abstracts/23506407-6c71-46e9-98fc-7f1e13abfd97 \"Effect of Growth Conditions on the Cell Surface Hydrophobicity...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2019/abstracts/9ecca6fa-9207-4e29-8fb5-4485ee1b7ca5 \"Analyzing Plant Extracts for Bacterial Inhibition of...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2018/abstracts/72340210-aa4e-41c3-9547-b4c3b8519d9e \"Analyzing Plant Extracts for Bacterial Inhibition of...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2019/abstracts/42376658-964b-4ab3-9374-c11b983fdbb8 \"Pioneer Species Affect Community Composition and Function...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/7050ca75-ee09-44de-9571-ec431f186ad5 \"Pioneer Species Affect Community Composition and Function...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/eaf6d23f-33ca-49f4-aac2-f7880e91c6f9 \"Microbial Hg Methylation Characterized by Illumina Sequencing...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2018/abstracts/f05afd94-63f3-4cb4-8439-a07f85e73642 \"Microbial Hg Methylation Characterized by Illumina Sequencing...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/2139933d-f1b0-4ce2-b836-fb25fc51eda3 \"Identifying the relationship between bacterial dysbiosis...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2018/abstracts/c86be14f-e783-4cf0-ad6a-5fc1868dc9ca \"Identifying the relationship between bacterial dysbiosis...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 \"Assessing the Emergence of Antibiotic Resistant Bacteria in...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 \"Assessing the Emergence of Antibiotic Resistant Bacteria in...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2016/abstracts/bf4a9404-975a-4d25-bd32-915dbd73c611 \"A Study of Shifting Bacterial Communities during Human...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/441b639b-bf38-4058-9510-2c561e05bd31 \"A Study of Shifting Bacterial Communities during Human...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2016/abstracts/40aafe06-c9ba-452e-b65f-f2e0c9e6e28d \"Isolation and Characterization of the Novel Actinobacteriophage...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2016/abstracts/89cbf528-464d-40b8-922f-a62b26cea673 \"Isolation and Characterization of the Novel Actinobacteriophage...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2016/abstracts/de07280d-def7-4c71-8ac6-2f20ce390223 \"The Role of the Leader Peptide in the Biosynthesis of the...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2014/abstracts/d0a5d8e1-1cfe-4a98-8195-6127d2c82238 \"The Role of the Leader Peptide in the Biosynthesis of the...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2016/abstracts/8b7b3b8e-0621-4411-b095-21e95b7dba7b \"Understanding Community Interactions in a Fish Model of...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2015/abstracts/6bb85658-c1ae-461c-8e62-bfe6f3c9f328 \"Understanding Community Interactions in a Fish Model of...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2015/abstracts/b8cb3e58-21df-472e-b784-7f18ca5db4aa \"Salmonellae in the Intestines of H. plecostomus in the San...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/de44e3ed-83ec-4fa7-aa22-049aeb685b63 \"Salmonellae in the Intestines of H. plecostomus in the San...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2014/abstracts/89819e64-da8c-4df7-8b57-6200f33c2b59 \"Salmonellae in the Intestines of H. plecostomus in the San...\" is on 3 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2015/abstracts/565b53bb-afe4-42bc-9947-e97190ce2ca5 \"Characterization of Antimicrobial Peptides for Treatment of...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2015/abstracts/171cc6f1-d1fd-4e67-a00c-2df95144d15c \"Characterization of Antimicrobial Peptides for Treatment of...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2015/abstracts/40ed563d-0f9a-4de5-9368-7714dc047456 \"Identifying the Cellular Target of the Novel Antifungal Compound...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2014/abstracts/294a1046-0bdc-4021-b97a-045db88fae24 \"Identifying the Cellular Target of the Novel Antifungal Compound...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/9f508db1-cf07-4dac-902d-ff2e48160ee7 \"A Preliminary Study of Shifting Bacterial Communities of the...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2014/abstracts/73ae6179-f012-41ed-bd31-fd4eeab1d2ef \"A Preliminary Study of Shifting Bacterial Communities of the...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/c683ef72-eb50-44eb-8e8d-0023331b451e \"A preliminary study of shifting skin bacterial communities during...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/e4fec6e6-f328-419e-94d1-b8d899776633 \"A preliminary study of shifting skin bacterial communities during...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/c462c658-221a-40e3-8bf8-53564c763c16 \"Characterizations of Antimicrobial Resistance Phenotype and...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2014/abstracts/3d902b75-1208-47ab-a44d-af8ed6a4d99e \"Characterizations of Antimicrobial Resistance Phenotype and...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf \"Deciphering Horizontal Gene Transfer Events in Galdieria...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb \"Deciphering Horizontal Gene Transfer Events in Galdieria...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/b0d6bbc5-542d-45c3-b4dc-1444b22cf0a4 \"Resistance Selection in the Microbiome by Various Antibiotic...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2014/abstracts/0b4bfc8c-be59-4704-9140-cacab62f7ea2 \"Resistance Selection in the Microbiome by Various Antibiotic...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2010/abstracts/e7607653-7bdd-43a8-ab50-7a604958564c \"Genetic and Biochemical Analysis of the Role of Polyamines in...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2010/abstracts/3ba5d234-dbc3-4336-b2c4-0e19c2a21d0c \"Genetic and Biochemical Analysis of the Role of Polyamines in...\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/7f06b027-3871-4ad3-a106-f4482b5741f5 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/078e2d71-96c6-48f0-b74a-c7e31937a83c the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2016/abstracts/69fd45d3-0e19-464b-abd2-3bcd282aa90a the same description is on 2 pages"
+      }
+     ]
     },
     "bsw": {
      "status": "n/a",
@@ -1197,40 +1698,30 @@
      "clean_days": 2
     },
     "enarratio": {
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 2
+    },
+    "capsomer": {
      "status": "missing",
      "reason": "site-runtime-speed-static: 1 errors",
      "findings": [
       {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://capsomer.dustinedwards.info/ mobile: no Chrome field data for this page yet"
+      },
+      {
        "severity": "error",
        "check": "A3",
-       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse performance 80 (bar 95)"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 26 KiB"
+       "detail": "https://capsomer.dustinedwards.info/ desktop Lighthouse performance 91 (bar 100)"
       },
       {
        "severity": "warning",
        "check": "A1",
-       "detail": "https://enarratio.dustinedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 25 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://enarratio.dustinedwards.info/ desktop: no Chrome field data for this page yet"
+       "detail": "https://capsomer.dustinedwards.info/ desktop: no Chrome field data for this page yet"
       }
      ]
-    },
-    "capsomer": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 1
     },
     "prelum": {
      "status": "partial",
@@ -1301,7 +1792,7 @@
       {
        "severity": "error",
        "check": "H4",
-       "detail": "https://dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head bf78fbf9184cbf813cf657b85fb6397dc352444b (https://github.com/DrDustinEdwards/dustinedwards-info/commit/bf78fbf9184cbf813cf657b85fb6397dc352444b), committed 180 minutes ago"
+       "detail": "https://dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head 6fc70399cf6824811c90fb0d0a241266e6f8dcae (https://github.com/DrDustinEdwards/dustinedwards-info/commit/6fc70399cf6824811c90fb0d0a241266e6f8dcae), committed 50 minutes ago"
       }
      ]
     },
@@ -1320,14 +1811,9 @@
      "clean_days": 16
     },
     "indgamers": {
-     "status": "missing",
-     "reason": "ops-audit: 1 errors",
+     "status": "unmeasured",
+     "reason": "ops-audit could not measure: R1: https://github.com/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml could not measure: GitHub answered 403 for /repos/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml/runs?branch=main&status=completed&per_page=1",
      "findings": [
-      {
-       "severity": "error",
-       "check": "H5",
-       "detail": "https://indgamers.com/health no check on /health probes SEND_EMAIL (send_email), declared in https://github.com/DrDustinEdwards/indgamers/blob/main/wrangler.jsonc.example; probe each, or name it in .ops-audit.json's unprobed with the reason"
-      },
       {
        "severity": "unmeasured",
        "check": "R1",
@@ -1336,9 +1822,15 @@
      ]
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 4
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://txasm.dustin-edwards.workers.dev/health serves b372c6340b81cabb238b5eb3a9ae37a156c97fc4, not the branch head a28cc6c0b89e276a87e6cd02591ccb03055de7e3 (https://github.com/DrDustinEdwards/txasm/commit/a28cc6c0b89e276a87e6cd02591ccb03055de7e3), committed 40 minutes ago"
+      }
+     ]
     },
     "bsw": {
      "status": "partial",
@@ -1351,13 +1843,15 @@
      "clean_days": 11
     },
     "foxing": {
-     "status": "complete",
-     "reason": "devkit-ops-audit (devkit live run --areas 8, by hand, 22 Nov 2026): pass, 0 errors, 0 warnings, 0 not measured, with GitHub read through the session's repository access. /health pass with backup pass; deployed sha read against the branch head. Newest restore-drill run succeeded 22 Nov 2026 12:4x UTC.",
-     "evidence": [
-      "https://foxing.app/health",
-      "https://github.com/DrDustinEdwards/foxing/actions/runs/45023710978"
-     ],
-     "clean_days": 18
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://foxing.app/health serves 750437e7c67d9ea6d5669ef9dbd6962d84685470, not the branch head 06174ca78d0affe2976838afed369b18415c0528 (https://github.com/DrDustinEdwards/foxing/commit/06174ca78d0affe2976838afed369b18415c0528), committed 42 minutes ago"
+      }
+     ]
     },
     "carrel": {
      "status": "n/a",
@@ -1380,12 +1874,20 @@
      "reason": "static: the explorer is prerendered pages on an assets Worker whose script only sends the 404 page, with no database, binding, cron or backup to report; Capsid's health is capsid-mcp's /health"
     },
     "capsid-mcp": {
-     "status": "complete",
-     "reason": "devkit-ops-audit (devkit live run --areas 8, by hand, 22 Nov 2026): pass, 0 errors, 0 warnings, 0 not measured, with GitHub read through the session's repository access. /health pass with backup pass; deployed sha read against the branch head.",
-     "evidence": [
-      "https://mcp.dustinedwards.info/health"
-     ],
-     "clean_days": 16
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://mcp.dustinedwards.info/health serves 1d9802aebaa3393bf4d015c11de3db785f0c8b3e, not the branch head c772a02253f5b1b70adc04108b4a95a50befc1bb (https://github.com/DrDustinEdwards/capsid/commit/c772a02253f5b1b70adc04108b4a95a50befc1bb), committed 47 minutes ago"
+      },
+      {
+       "severity": "warning",
+       "check": "H5",
+       "detail": "https://github.com/DrDustinEdwards/capsid/blob/master/wrangler.jsonc.example .ops-audit.json leaves AI unprobed, but the config declares no such binding"
+      }
+     ]
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -1396,29 +1898,37 @@
      "clean_days": 16
     },
     "dustinedwards-mcp": {
-     "status": "complete",
-     "reason": "devkit-ops-audit (devkit live run --areas 8, by hand, 22 Nov 2026): pass, 0 errors, 0 warnings, 0 not measured, with GitHub read through the session's repository access. /health pass with backup pass; deployed sha read against the branch head.",
-     "evidence": [
-      "https://admin-mcp.dustinedwards.info/health"
-     ],
-     "clean_days": 16
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://admin-mcp.dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head 6fc70399cf6824811c90fb0d0a241266e6f8dcae (https://github.com/DrDustinEdwards/dustinedwards-info/commit/6fc70399cf6824811c90fb0d0a241266e6f8dcae), committed 50 minutes ago"
+      }
+     ]
     },
     "carrel-mcp": {
-     "status": "complete",
-     "reason": "devkit-ops-audit (devkit live run --areas 8, by hand, 22 Nov 2026): pass, 0 errors, 0 warnings, 0 not measured, with GitHub read through the session's repository access. /health pass with backup pass; deployed sha read against the branch head. Newest restore-drill run succeeded 22 Nov 2026 12:4x UTC.",
-     "evidence": [
-      "https://carrel-mcp.dustinedwards.info/health",
-      "https://github.com/DrDustinEdwards/carrel/actions/runs/45023690833"
-     ],
-     "clean_days": 15
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://carrel-mcp.dustinedwards.info/health serves 418548ee3ed0a7612bcb00522cbabdb8658e3c94, not the branch head c00de5eb37f8b2a1e37b1610dc629429bec5a386 (https://github.com/DrDustinEdwards/carrel/commit/c00de5eb37f8b2a1e37b1610dc629429bec5a386), committed 47 minutes ago"
+      }
+     ]
     },
     "foxing-mcp": {
-     "status": "complete",
-     "reason": "devkit-ops-audit (devkit live run --areas 8, by hand, 22 Nov 2026): pass, 0 errors, 0 warnings, 0 not measured, with GitHub read through the session's repository access. /health pass with backup pass; deployed sha read against the branch head.",
-     "evidence": [
-      "https://admin-mcp.foxing.app/health"
-     ],
-     "clean_days": 29
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://admin-mcp.foxing.app/health serves 750437e7c67d9ea6d5669ef9dbd6962d84685470, not the branch head 06174ca78d0affe2976838afed369b18415c0528 (https://github.com/DrDustinEdwards/foxing/commit/06174ca78d0affe2976838afed369b18415c0528), committed 42 minutes ago"
+      }
+     ]
     },
     "capsid-portal": {
      "status": "n/a",
