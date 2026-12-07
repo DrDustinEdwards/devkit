@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T17:45:28.451Z",
+ "as_of": "2026-12-07T19:28:52.700Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -1197,9 +1197,35 @@
      "clean_days": 2
     },
     "enarratio": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 2
+     "status": "missing",
+     "reason": "site-runtime-speed-static: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse performance 80 (bar 95)"
+      },
+      {
+       "severity": "warning",
+       "check": "D4",
+       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 26 KiB"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://enarratio.dustinedwards.info/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "warning",
+       "check": "D4",
+       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 25 KiB"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://enarratio.dustinedwards.info/ desktop: no Chrome field data for this page yet"
+      }
+     ]
     },
     "capsomer": {
      "status": "partial",
@@ -1275,7 +1301,7 @@
       {
        "severity": "error",
        "check": "H4",
-       "detail": "https://dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head bf78fbf9184cbf813cf657b85fb6397dc352444b (https://github.com/DrDustinEdwards/dustinedwards-info/commit/bf78fbf9184cbf813cf657b85fb6397dc352444b), committed 76 minutes ago"
+       "detail": "https://dustinedwards.info/health serves 673de609780592a820bca366a0031657b20fba3e, not the branch head bf78fbf9184cbf813cf657b85fb6397dc352444b (https://github.com/DrDustinEdwards/dustinedwards-info/commit/bf78fbf9184cbf813cf657b85fb6397dc352444b), committed 180 minutes ago"
       }
      ]
     },
@@ -1294,23 +1320,18 @@
      "clean_days": 16
     },
     "indgamers": {
-     "status": "unmeasured",
-     "reason": "ops-audit could not measure: H4: https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN; H5: https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN; R1: https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN",
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
      "findings": [
       {
-       "severity": "unmeasured",
-       "check": "H4",
-       "detail": "https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN"
-      },
-      {
-       "severity": "unmeasured",
+       "severity": "error",
        "check": "H5",
-       "detail": "https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN"
+       "detail": "https://indgamers.com/health no check on /health probes SEND_EMAIL (send_email), declared in https://github.com/DrDustinEdwards/indgamers/blob/main/wrangler.jsonc.example; probe each, or name it in .ops-audit.json's unprobed with the reason"
       },
       {
        "severity": "unmeasured",
        "check": "R1",
-       "detail": "https://github.com/DrDustinEdwards/indgamers could not measure: GitHub answered 404 for /repos/DrDustinEdwards/indgamers; a private repository needs GITHUB_TOKEN"
+       "detail": "https://github.com/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml could not measure: GitHub answered 403 for /repos/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml/runs?branch=main&status=completed&per_page=1"
       }
      ]
     },
