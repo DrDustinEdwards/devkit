@@ -44,7 +44,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 | Claude Code hooks | devkit | devkit claude/hooks, run from .claude/settings.json: a repository's own copy fails (copies) |
 | the nightly dump | d1-dump | d1-dump runCheckedBackup and backupHealth in the app's cron: an app with D1 and no dump fails (features) |
 
-## Prelum 0.70.3 (DrDustinEdwards/prelum)
+## Prelum 0.70.4 (DrDustinEdwards/prelum)
 
 - `.`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`, `rssItem`, `rssDocument`, `atomEntry`, `atomDocument`, `feedItem`, `jsonFeedDocument`, `feedResponse`, `FEED_CONTENT_TYPES`, `pageDates`, `readPageRecord`, `trackPageDates`, `kvPageRecord`, `setPageRenderer`, `trackRenderedPageDates`, `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `readSitemapTree`, `SITEMAP_MAX_URLS`, `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `withMarkdownLink`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`, `pageOfMarkdown`, `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`, `ftsLiteral`, `toMatchExpression`, `fuse`, `staticSearchIndex`, `searchWords`, `staticSearch`, `likePattern`, `parseQuery`, `hasFilters`, `parseSort`, `applySort`, `isPubliclyVisible`, `normalizeZeroResultQuery`, `RRF_K`, `PUBLISHED_STATUS`, `slugify`, `isSlug`, `uniqueSlug`, `foldText`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`, `wordCount`, `readingMinutes`, `excerpt`, `htmlToText`, `isoDuration`, `hasWideDash`, `findWideDashes`, `plural`, `formatCount`, `capitalize`, `titleCase`, `humanize`, `normalizeHex`, `normalizeNewlines`, `mdCell`, `escapeMarkdown`
 - `./xml`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`
@@ -59,14 +59,14 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./markdown-files`: `writeMarkdownCopies`, `writeSitemapLastmod`
 - `./frontmatter`: `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`
 - `./matter`: `matter`, `stringifyMatter`
-- `./head`: `headTags`, `articleDates`, `shareCard`, `absoluteUrl`, `headHtml`, `defineHead`, `rootLoaderData`, `privateMeta`, `BREADCRUMB_MIN_ITEMS`, `SERP_DESCRIPTION`, `SERP_TITLE`, `metaText`, `searchTitle`, `serpWidth`, `truncateForSerp`
+- `./head`: `headTags`, `articleDates`, `shareCard`, `canonicalUrl`, `absoluteUrl`, `headHtml`, `defineHead`, `rootLoaderData`, `privateMeta`, `BREADCRUMB_MIN_ITEMS`, `SERP_DESCRIPTION`, `SERP_TITLE`, `metaText`, `searchTitle`, `serpWidth`, `truncateForSerp`
 - `./scholar`: `escapeBibtex`, `bibtexPages`, `toBibtex`, `toRis`, `coinsTitle`, `citationTags`, `doiSlug`, `REQUIRED_CITATION_TAGS`, `DOI_PATTERN`
 - `./vtt`: `parseVtt`, `transcriptText`, `transcriptDuration`, `isVtt`, `toParagraphs`, `srtToVtt`, `parseCueText`
 - `./schema`: `website`, `pageImage`, `imageObject`, `articleImageSet`, `videoObject`, `article`, `breadcrumbs`, `itemList`, `sameAs`, `person`, `organization`, `softwareApplication`, `podcastSeries`, `podcastEpisode`, `dataset`, `jsonLd`, `thing`, `graph`
 - `./robots`: `robotsDocument`, `privateRobotsResponse`, `aiTxt`, `plainTextResponse`, `robotsResponse`, `aiTxtResponse`, `verificationFileResponse`, `SEARCH_ENGINE_BOTS`, `AI_SEARCH_BOTS`, `AI_TRAINING_BOTS`, `DENIED_BOTS`, `TDM_RESERVATION_HEADERS`
 - `./files`: `standardFiles`
-- `./indexnow`: `submitIndexNow`, `submitIndexNowIfChanged`, `keyFileResponse`, `recentSitemapUrls`
-- `./source`: `csvColumns`, `chartBlock`, `chartBlocks`, `figureMarkup`, `imagesWithoutAlt`, `isAbsoluteHttps`, `CHART_KINDS`
+- `./indexnow`: `submitIndexNow`, `submitIndexNowIfChanged`, `keyFileResponse`, `recentSitemapUrls`, `recentEntryUrls`
+- `./source`: `csvColumns`, `chartBlock`, `closes`, `chartBlocks`, `figureMarkup`, `imagesWithoutAlt`, `isAbsoluteHttps`, `CHART_KINDS`
 - `./site-map`: `sectionOf`, `siteMapSections`, `lineText`
 - `./stored-render`: `wrapRendered`, `storedRender`, `rerenderEach`
 - `./icons`: `iconLinks`, `webManifest`, `icoFile`, `auditIcons`, `webManifestResponse`
@@ -219,7 +219,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `.`: `COMPLETE_MARKER`, `DEFAULT_PREFIX`, `LATEST_POINTER`, `latestPointerKey`, `SCHEMA_SIDECAR`, `dumpDatabase`, `runIdFor`, `writeCompleteMarker`, `BackupIncomplete`, `CREDENTIAL_COLUMN`, `columnNames`, `credentialProblems`, `runCheckedBackup`, `standardProblems`, `restoreDump`, `DEFAULT_MIN_KEPT`, `DEFAULT_RETENTION`, `DEFAULT_RETENTION_DAYS`, `DEFAULT_STALE_HOURS`, `backupHealth`, `latestDump`, `pruneDumps`, `rotatedDump`, `rotationIds`, `selectStaleRuns`, `readDumpJson`, `listAllKeys`, `readPlan`, `DEFAULT_KEEP_DELETED_DAYS`, `DEFAULT_MAX_OBJECTS`, `DEFAULT_TIME_BUDGET_MS`, `FILES_COMPLETE`, `FILES_PREFIX`, `SOURCE_ETAG`, `backupFiles`, `filesHealth`, `restoreFiles`, `D1_MAX_STATEMENT_BYTES`, `SCRATCH_PREFIX`, `guardStatements`, `runRestoreDrill`, `scratchName`, `createSiteBackup`
 - bins: `d1-dump`
 
-## devkit 0.74.2 (DrDustinEdwards/devkit)
+## devkit 0.74.3 (DrDustinEdwards/devkit)
 
 - `./node`: `assertFloor`, `createTally`, `walkFiles`, `readDevVar`, `isMain`, `parseJsonc`
 - `./node/syntax`: `parseSource`, `propertyReads`, `interfaceMembers`, `findAction`, `intentBranches`, `objectConst`, `stringArrayConst`, `propertyValue`, `isLiteralString`, `bindingUses`, `ts`
