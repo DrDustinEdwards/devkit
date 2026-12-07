@@ -19,6 +19,11 @@
    "origin": "https://julieedwards.info"
   },
   {
+   "id": "indgamers",
+   "name": "Ind[ie] Gamers",
+   "origin": "https://indgamers.com"
+  },
+  {
    "id": "txasm",
    "name": "TXASM",
    "origin": "https://txasm.org"
@@ -154,6 +159,10 @@
       "https://julieedwards.info/index.md"
      ],
      "clean_days": 16
+    },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
     },
     "txasm": {
      "status": "partial",
@@ -314,6 +323,10 @@
       "https://julieedwards.info/"
      ],
      "clean_days": 36
+    },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
     },
     "txasm": {
      "status": "complete",
@@ -489,6 +502,10 @@
     "julieedwards-info": {
      "status": "n/a",
      "reason": "no sign-in, admin pages or MCP server"
+    },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
     },
     "txasm": {
      "status": "partial",
@@ -666,6 +683,10 @@
      ],
      "clean_days": 16
     },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
+    },
     "txasm": {
      "status": "complete",
      "reason": "prelum-content v0.63.7 run by hand 22 Nov 2026 on the workers.dev address after txasm #445, #447 and #450: 200 pages, 0 errors, 0 warnings. /meetings, /awardees and /trail go h1 then h2; /award-nominations and the home page carry data-render-version 26 (the stored renders were at 3 until the new cron re-rendered them).",
@@ -836,6 +857,10 @@
      ],
      "clean_days": 23
     },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
+    },
     "txasm": {
      "status": "partial",
      "reason": "Closed: site-api-live honors --from and passes against the workers.dev copy, IndexNow uses publicOrigin so Carrel publishes are sent, preview renders through the site's own route, revisions are not pruned and old ones open, media shrink exists. Open: no delete or unpublish (every page is a live route; needs Dustin's ruling, none found in Capsid). Open: revision author is hard-coded 'Dustin Edwards' instead of the actor. Pre-cutover limit: txasm.org is still WordPress, so the site is served from workers.dev and passkey rpId follows the host; that cannot change now.",
@@ -979,6 +1004,10 @@
      "status": "partial",
      "reason": "failed on 2026-12-06, after Re-sign partial devkit areas signed; needs a fresh verifier",
      "clean_days": 1
+    },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
     },
     "txasm": {
      "status": "partial",
@@ -1132,6 +1161,10 @@
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
      "clean_days": 1
     },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
+    },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
@@ -1251,6 +1284,10 @@
       "https://github.com/DrDustinEdwards/julieedwards-info/actions/runs/45023650785"
      ],
      "clean_days": 16
+    },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
     },
     "txasm": {
      "status": "missing",
@@ -1408,6 +1445,10 @@
      ],
      "clean_days": 16
     },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
+    },
     "txasm": {
      "status": "complete",
      "reason": "devkit-a11y v0.55.10 run by hand 22 Nov 2026 on the workers.dev address after txasm #441: 10 pages, 0 errors, 0 warnings. Headings go h1 then h2 on /meetings and /awardees, and the 404 page keeps the site header, navigation and footer.",
@@ -1555,6 +1596,10 @@
     "julieedwards-info": {
      "status": "n/a",
      "reason": "nothing to chart: a one-page campaign site with no charts or data SVGs (charts audit, 30 Oct 2026)"
+    },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
     },
     "txasm": {
      "status": "n/a",
@@ -1708,6 +1753,10 @@
       "https://julieedwards.info/"
      ],
      "clean_days": 36
+    },
+    "indgamers": {
+     "status": "missing",
+     "reason": "not run yet"
     },
     "txasm": {
      "status": "complete",
@@ -1876,6 +1925,10 @@
      "status": "partial",
      "reason": "Not verified: the julieedwards repo is not reachable from this session (GitHub access limited to 14 repos), so workflows, pins, skill, CLAUDE.md and the newest main run were not read. Needs a verifier with access.",
      "evidence": []
+    },
+    "indgamers": {
+     "status": "missing",
+     "reason": "no live check; no verifier has checked it"
     },
     "txasm": {
      "status": "partial",
