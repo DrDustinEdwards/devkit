@@ -88,7 +88,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `mermaidConfig`, `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.194.0 (DrDustinEdwards/site-runtime)
+## site-runtime 0.195.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `PERMISSIONS_POLICY_UNRECOGNIZED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -101,7 +101,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./body`: `readCappedBytes`, `readCapped`, `requireJson`, `payloadTooLarge`, `readText`, `readForm`, `readJson`, `readJsonWith`, `multipartBoundary`, `readMultipart`, `partText`
 - `./confirm`: `confirmationSatisfied`, `confirmationRequired`
 - `./html`: `escapeHtml`, `unescapeHtml`, `htmlAttributes`, `sitemapLocs`, `scriptJson`
-- `./health`: `healthResponse`, `siteHealthResponse`, `r2Check`, `kvCheck`, `purgeCheck`, `recordAiOutcome`, `aiOutcomeCheck`, `authSpikeCheck`, `imagesCheck`, `durableObjectCheck`, `queueCheck`, `aiCheck`, `emailCheck`, `browserCheck`, `databaseDown`, `CHECK_DETAIL_MAX`, `DATABASE_DOWN_STATUS_TEXT`, `isDatabaseDown`
+- `./health`: `healthResponse`, `siteHealthResponse`, `standardHealth`, `r2Check`, `kvCheck`, `purgeCheck`, `recordAiOutcome`, `aiOutcomeCheck`, `authSpikeCheck`, `imagesCheck`, `durableObjectCheck`, `queueCheck`, `aiCheck`, `emailCheck`, `browserCheck`, `databaseDown`, `CHECK_DETAIL_MAX`, `DATABASE_DOWN_STATUS_TEXT`, `isDatabaseDown`
 - `./deploy`: `deployedSha`, `deployedAt`
 - `./health-read`: `healthOf`, `parseHealth`, `failingCheckNames`, `healthChecks`
 - `./image`: `imageWidths`, `imageSizes`, `defineImages`, `SCREEN_WIDTHS`, `AVIF_MAX_EDGE`, `ARTICLE_IMAGE_RATIOS`, `editImage`, `FOCUS_METADATA`, `IMAGE_FORMATS`, `IMAGE_QUALITY`, `IMMUTABLE_CACHE`, `RASTER_PATH`, `RASTER_TYPES`, `assetsObject`, `focalPosition`, `focusOf`, `imageVersion`, `keyOfAddress`, `keysAtAddresses`, `mediaKey`, `originalKey`, `versionedCache`, `imagePreload`, `pictureHtml`, `pictureProps`
@@ -137,6 +137,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./email`: `isEmail`, `isRecipientSuppressed`, `redact`, `sendEmail`, `RECIPIENT_SUPPRESSED`, `EmailNotSent`
 - `./compare`: `safeEqual`
 - `./business`: `BUSINESS_NAME`, `BUSINESS_ADDRESS`
+- `./site-kit`: `standardCron`, `themedPageSecurity`, `mediaStep`
 - `./money`: `currencyExponent`, `currencyDigits`, `toMajorUnits`, `fromMajorUnits`, `formatMoney`, `formatMoneyShort`, `moneyInputValue`, `parseMoneyInput`
 - `./check`: `checkSecurityHeaders`, `failures`, `checkSecurityTxt`, `declined`, `parsePolicy`
 - `./sites`: `siteEntry`, `siteForOrigin`, `siteOverrides`, `bsw`, `capsid`, `capsidMcp`, `capsidPortal`, `capsomer`, `carrel`, `carrelDesk`, `carrelMcp`, `dustinedwardsInfo`, `dustinedwardsMcp`, `enarratio`, `foxhound`, `foxhoundMcp`, `foxing`, `foxingMcp`, `germomics`, `indgamers`, `julieedwardsInfo`, `prelum`, `txasm`, `SITES`, `PASSKEY_OVERRIDES`, `permissionsAllowingSelf`
@@ -199,6 +200,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./ai-caps/durable-object`: `DailyBudget`
 - `./ai-ask`: `frameFields`, `takeSseFrames`, `answerDelta`, `finishReason`, `normalizeQuestion`, `answerKey`, `replayFrames`, `guardAnswerStream`, `CUT_EVENT`
 - `./newsletter`: `newsletter`, `SUBSCRIBERS_SQL`
+- `./newsletter-drizzle`: `drizzleSubscriberStore`, `unsubscribeFlow`
 - bins: `site-runtime-access-drift`, `site-runtime-ai-audit`, `site-runtime-headers`, `site-runtime-images`, `site-runtime-security`, `site-runtime-session-check`, `site-runtime-sign-in`, `site-runtime-speed`
 
 ## site-api 0.54.0 (DrDustinEdwards/site-api)
