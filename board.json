@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T07:00:14.613Z",
+ "as_of": "2026-12-08T07:56:29.296Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -1288,15 +1288,9 @@
      "clean_days": 17
     },
     "indgamers": {
-     "status": "missing",
-     "reason": "ops-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "R1",
-       "detail": "https://github.com/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml the restore drill has no completed run on the branch"
-      }
-     ]
+     "status": "partial",
+     "reason": "checks pass; no verifier yet",
+     "clean_days": 1
     },
     "txasm": {
      "status": "partial",
@@ -1362,15 +1356,9 @@
      "clean_days": 1
     },
     "foxing-mcp": {
-     "status": "missing",
-     "reason": "ops-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "H4",
-       "detail": "https://admin-mcp.foxing.app/health serves 750437e7c67d9ea6d5669ef9dbd6962d84685470, not the branch head 06174ca78d0affe2976838afed369b18415c0528 (https://github.com/DrDustinEdwards/foxing/commit/06174ca78d0affe2976838afed369b18415c0528), committed 671 minutes ago"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "capsid-portal": {
      "status": "n/a",
