@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T07:56:29.296Z",
+ "as_of": "2026-12-08T16:32:37.431Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -331,12 +331,55 @@
      "clean_days": 2
     },
     "txasm": {
-     "status": "complete",
-     "reason": "Complete apart from Dustin's steps (CAA, DNSSEC, HSTS preload, TLS 1.2 minimum: /mnt/project-files/area2-round3/dustin-steps.md). 0 errors at v0.66.0; pin v0.65.0; stays indexed on workers.dev because txasm.org is a suspended host (sites.mjs:339). Dustin's flag 21: txasm.org answers 302 to /cgi-sys/suspendedpage.cgi.",
-     "evidence": [
-      "https://txasm.dustin-edwards.workers.dev/"
-     ],
-     "clean_days": 37
+     "status": "missing",
+     "reason": "site-runtime-security: 4 errors",
+     "findings": [
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-AhXJgV0g3E6pZhd3ACZE/Q==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ (200) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://txasm.dustin-edwards.workers.dev/meetings (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-bAkDidqoKAZHNS8Xj2QPbQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://txasm.dustin-edwards.workers.dev/meetings (200) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://txasm.dustin-edwards.workers.dev/site-runtime-security-4353dbb2-e89a-4cf6-bd08-127a2aacf6f8 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-WJZsQjKjb8WhQS/CnWTxhw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://txasm.dustin-edwards.workers.dev/site-runtime-security-4353dbb2-e89a-4cf6-bd08-127a2aacf6f8 (404) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-GGXFfek37M1nIobEyfz79Q==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-jedY1Lgxc+Qc++++KoFCoQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ (405) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com"
+      }
+     ]
     },
     "bsw": {
      "status": "complete",
@@ -510,14 +553,25 @@
      "reason": "no sign-in, admin pages or MCP server"
     },
     "txasm": {
-     "status": "partial",
-     "reason": "Code gaps are closed: change email, delete account, second-passkey nudge, security notices, history and spike check exist. Still open, both pre-cutover and not changeable now: the passkey rpId is the workers.dev host until txasm.org moves, and mail (sign-in link and security notices) is dormant until cutover. Live check: 0 errors, 2 warnings (A1 rpId, G1 admin uses sign-in not Access).",
-     "evidence": [
-      "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/routes/account.tsx",
-      "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/auth.server.ts#L50",
-      "https://txasm.dustin-edwards.workers.dev/api/auth/passkey/generate-authenticate-options"
-     ],
-     "clean_days": 17
+     "status": "missing",
+     "reason": "site-runtime-sign-in: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "A2",
+       "detail": "https://txasm.dustin-edwards.workers.dev/login the sign-in page has no email field in its HTML"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/api/auth/passkey/generate-authenticate-options the passkey's rpId is txasm.dustin-edwards.workers.dev, not txasm.org: a passkey made here will not work on the site"
+      },
+      {
+       "severity": "warning",
+       "check": "G1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/admin redirects to https://txasm.dustin-edwards.workers.dev/login, not Cloudflare Access"
+      }
+     ]
     },
     "bsw": {
      "status": "n/a",
@@ -643,9 +697,7 @@
    "builder": "Complete shared writing and rendering",
    "verifier": "Fresh verifier: re-sign of areas 1, 4 and 9",
    "lines": {
-    "prs": 35,
-    "added": 6996,
-    "removed": 3129
+    "error": "GitHub search answered 403"
    },
    "unchecked": {},
    "cells": {
@@ -802,9 +854,7 @@
    "builder": "Complete Carrel editing contract",
    "verifier": "Re-sign partial devkit areas",
    "lines": {
-    "prs": 14,
-    "added": 38995,
-    "removed": 8146
+    "error": "GitHub search answered 403"
    },
    "unchecked": {},
    "cells": {
@@ -966,9 +1016,7 @@
    "builder": "Complete shared images and media",
    "verifier": "Re-sign partial devkit areas",
    "lines": {
-    "prs": 32,
-    "added": 30007,
-    "removed": 3470
+    "error": "GitHub search answered 403"
    },
    "unchecked": {
     "Capsid Portal and Carrel Desk pages behind sign-in": "a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views) are not checked live"
@@ -1134,9 +1182,7 @@
    "builder": "Complete shared speed and caching",
    "verifier": "Verify speed and caching",
    "lines": {
-    "prs": 49,
-    "added": 6536,
-    "removed": 3234
+    "error": "GitHub search answered 403"
    },
    "unchecked": {},
    "cells": {
@@ -1172,9 +1218,45 @@
      "clean_days": 2
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 3
+     "status": "missing",
+     "reason": "site-runtime-speed: 3 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "C2",
+       "detail": "https://txasm.dustin-edwards.workers.dev/favicon.ico an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
+      },
+      {
+       "severity": "error",
+       "check": "C2",
+       "detail": "https://txasm.dustin-edwards.workers.dev/icon.svg an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
+      },
+      {
+       "severity": "error",
+       "check": "C2",
+       "detail": "https://txasm.dustin-edwards.workers.dev/apple-touch-icon.png an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
+      },
+      {
+       "severity": "warning",
+       "check": "D1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ no 103 Early Hints before the page: workers.dev never sends Early Hints; the site needs its own domain"
+      },
+      {
+       "severity": "warning",
+       "check": "F2",
+       "detail": "https://txasm.dustin-edwards.workers.dev/?speedcheck=od72ply9 an uncached render took 609 ms to the first byte (bar 600 ms)"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/ desktop: no Chrome field data for this page yet"
+      }
+     ]
     },
     "bsw": {
      "status": "partial",
@@ -1187,9 +1269,30 @@
      "clean_days": 2
     },
     "foxing": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 2
+     "status": "missing",
+     "reason": "site-runtime-speed: 1 errors",
+     "findings": [
+      {
+       "severity": "warning",
+       "check": "C2",
+       "detail": "https://foxing.app/site-6Klqcm6E6-.js an unhashed file is immutable: a change in place reaches no returning reader"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://foxing.app/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://foxing.app/ desktop Lighthouse performance 93 (bar 100)"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://foxing.app/ desktop: no Chrome field data for this page yet"
+      }
+     ]
     },
     "carrel": {
      "status": "partial",
@@ -1207,9 +1310,45 @@
      "clean_days": 1
     },
     "prelum": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 3
+     "status": "missing",
+     "reason": "site-runtime-speed-static: 1 errors",
+     "findings": [
+      {
+       "severity": "warning",
+       "check": "D4",
+       "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 24 KiB"
+      },
+      {
+       "severity": "warning",
+       "check": "D4",
+       "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://prelum.dustinedwards.info/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse performance 89 (bar 100)"
+      },
+      {
+       "severity": "warning",
+       "check": "D4",
+       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 23 KiB"
+      },
+      {
+       "severity": "warning",
+       "check": "D4",
+       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse unused-javascript: Est savings of 41 KiB"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://prelum.dustinedwards.info/ desktop: no Chrome field data for this page yet"
+      }
+     ]
     },
     "capsid": {
      "status": "partial",
@@ -1252,9 +1391,7 @@
    "builder": "Complete shared running and recovery",
    "verifier": "Verify backups, repo settings and remaining charts",
    "lines": {
-    "prs": 55,
-    "added": 28958,
-    "removed": 2924
+    "error": "GitHub search answered 403"
    },
    "unchecked": {},
    "cells": {
@@ -1376,9 +1513,7 @@
    "builder": "Complete accessibility and Capsomer components",
    "verifier": "Fresh verifier: re-sign of areas 1, 4 and 9",
    "lines": {
-    "prs": 3,
-    "added": 7063,
-    "removed": 801
+    "error": "GitHub search answered 403"
    },
    "unchecked": {
     "the MCP servers' consent pages": "each renders only for a registered OAuth client mid-sign-in, so a stranger's scan cannot reach it"
@@ -1425,15 +1560,15 @@
      "clean_days": 2
     },
     "txasm": {
-     "status": "complete",
-     "reason": "devkit-a11y v0.55.10 run by hand 22 Nov 2026 on the workers.dev address after txasm #441: 10 pages, 0 errors, 0 warnings. Headings go h1 then h2 on /meetings and /awardees, and the 404 page keeps the site header, navigation and footer.",
-     "evidence": [
-      "https://txasm.dustin-edwards.workers.dev/",
-      "https://txasm.dustin-edwards.workers.dev/meetings",
-      "https://txasm.dustin-edwards.workers.dev/awardees",
-      "https://txasm.dustin-edwards.workers.dev/no-such-page-devkit-a11y"
-     ],
-     "clean_days": 17
+     "status": "missing",
+     "reason": "devkit-a11y: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "L1",
+       "detail": "https://txasm.dustin-edwards.workers.dev/meetings/fall-2026/abstracts axe color-contrast (serious, WCAG) at 1440-dark, 390-light, 390-dark: 242 elements, first `.abstract-rows[aria-labelledby=\"topic-3\"] > .abstract-row:nth-child(2) > .abstract-row-main > a[data-discover=\"true\"] > .cap-rich-text`"
+      }
+     ]
     },
     "bsw": {
      "status": "partial",
@@ -1539,9 +1674,7 @@
    "builder": "Complete shared charts",
    "verifier": "Verify backups, repo settings and remaining charts",
    "lines": {
-    "prs": 92,
-    "added": 33215,
-    "removed": 9539
+    "error": "GitHub search answered 403"
    },
    "unchecked": {},
    "cells": {
@@ -1587,12 +1720,15 @@
      "clean_days": 17
     },
     "foxing": {
-     "status": "complete",
-     "reason": "prelum-chart-audit (devkit live run --areas 10, by hand, 22 Nov 2026): full crawl, light and dark, 0 errors, 0 warnings.",
-     "evidence": [
-      "https://foxing.app/"
-     ],
-     "clean_days": 17
+     "status": "unmeasured",
+     "reason": "chart-audit could not measure: G: https://foxing.app/books/arrowsmith-lewis could not measure: the browser could not open it: page.goto: net::ERR_CONNECTION_CLOSED at https://foxing.app/books/arrowsmith-lewis",
+     "findings": [
+      {
+       "severity": "unmeasured",
+       "check": "G",
+       "detail": "https://foxing.app/books/arrowsmith-lewis could not measure: the browser could not open it: page.goto: net::ERR_CONNECTION_CLOSED at https://foxing.app/books/arrowsmith-lewis"
+      }
+     ]
     },
     "carrel": {
      "status": "complete",
@@ -1675,9 +1811,7 @@
    "builder": "Complete shared AI and MCP code",
    "verifier": "Re-sign partial devkit areas",
    "lines": {
-    "prs": 75,
-    "added": 52017,
-    "removed": 7048
+    "error": "GitHub search answered 403"
    },
    "unchecked": {},
    "cells": {
@@ -1846,9 +1980,7 @@
    "builder": "Complete shared checks and tooling",
    "verifier": "Re-sign partial devkit areas",
    "lines": {
-    "prs": 4,
-    "added": 3950,
-    "removed": 382
+    "error": "GitHub search answered 403"
    },
    "unchecked": {},
    "cells": {
