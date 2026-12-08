@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.75.0
+
+### Minor Changes
+
+- New `./vite/site-config`: `siteViteConfig({ reactRouter, cloudflare, vars })`, the whole Vite config the Worker sites repeated (`nativeBuiltins()`, `siteScript()`, the Cloudflare plugin, React Router, a minified Worker bundle, tsconfig paths).
+
+### Patch Changes
+
+- The live copies baseline is lowered to what the network measures now: 7 copied blocks (was 8), 59 shared names (was 94) and the same 3 accepted package overlaps. indgamers.com's cron, health, security headers, media step and mailing list now come from site-runtime.
+- Renovate holds puppeteer below 26. @mermaid-js/mermaid-cli, which Prelum and dustinedwards.info draw diagrams with, peers puppeteer ^25, so a puppeteer 26 PR could never install.
+- The live scoreboard's areas know indgamers.com: no sign-in, nothing to chart, and its restore drill is `restore-drill.yml`. The runbook's backup table lists it.
+- `live/sites.json` lists Ind[ie] Gamers (https://indgamers.com), live since 7 Dec 2026, so the scoreboard has its row and the scheduled checks run against it. Its cells read missing until each area's verifier records a verdict.
+- The live scoreboard's ops-audit now reads with LIVE_GITHUB_TOKEN. It was handed the workflow's own token, which sees public repositories only, so the private indgamers repository answered 404 and its H4, H5 and R1 marks stayed unmeasured.
+
 ## 0.74.3
 
 ### Patch Changes
