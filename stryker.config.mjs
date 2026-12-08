@@ -3,7 +3,7 @@
 // own tests take under 2 s. Each module fails its run below its bar (thresholds.break).
 //
 //   node stryker.config.mjs                                                every module, as code-map-self.yml runs it
-//   MODULE=shared npx --package @stryker-mutator/core@10.1.1 stryker run   one
+//   MODULE=shared npx --package @stryker-mutator/core@10.1.1 --package typescript@5.9.3 stryker run   one
 //
 // Not here: scripts/strip-pr-footer.mjs and scripts/inline-rollback-guard.mjs, whose tests hold the workflows' inlined
 // copies to the files byte for byte, which an instrumented copy never is, and scripts/code-map.mjs, two of whose coverage
@@ -50,7 +50,16 @@ if (isMain(import.meta.url)) {
   for (const each of Object.keys(BARS)) {
     const run = spawnSync(
       "npx",
-      ["--yes", "--package", "@stryker-mutator/core@10.1.1", "stryker", "run"],
+      [
+        "--yes",
+        "--package",
+        "@stryker-mutator/core@10.1.1",
+        // Stryker reads TypeScript's compiler API from the package set it runs in, and finds none without this.
+        "--package",
+        "typescript@5.9.3",
+        "stryker",
+        "run",
+      ],
       { stdio: "inherit", env: { ...process.env, MODULE: each } },
     );
     if (run.status !== 0) process.exitCode = 1;
