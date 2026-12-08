@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T04:52:49.375Z",
+ "as_of": "2026-12-08T07:00:14.613Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -1288,13 +1288,13 @@
      "clean_days": 17
     },
     "indgamers": {
-     "status": "unmeasured",
-     "reason": "ops-audit could not measure: R1: https://github.com/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml could not measure: GitHub answered 403 for /repos/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml/runs?branch=main&status=completed&per_page=1",
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
      "findings": [
       {
-       "severity": "unmeasured",
+       "severity": "error",
        "check": "R1",
-       "detail": "https://github.com/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml could not measure: GitHub answered 403 for /repos/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml/runs?branch=main&status=completed&per_page=1"
+       "detail": "https://github.com/DrDustinEdwards/indgamers/actions/workflows/restore-drill.yml the restore drill has no completed run on the branch"
       }
      ]
     },
@@ -1368,7 +1368,7 @@
       {
        "severity": "error",
        "check": "H4",
-       "detail": "https://admin-mcp.foxing.app/health serves 750437e7c67d9ea6d5669ef9dbd6962d84685470, not the branch head 06174ca78d0affe2976838afed369b18415c0528 (https://github.com/DrDustinEdwards/foxing/commit/06174ca78d0affe2976838afed369b18415c0528), committed 544 minutes ago"
+       "detail": "https://admin-mcp.foxing.app/health serves 750437e7c67d9ea6d5669ef9dbd6962d84685470, not the branch head 06174ca78d0affe2976838afed369b18415c0528 (https://github.com/DrDustinEdwards/foxing/commit/06174ca78d0affe2976838afed369b18415c0528), committed 671 minutes ago"
       }
      ]
     },
