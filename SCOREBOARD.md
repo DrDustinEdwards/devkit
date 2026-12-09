@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-09 17:23 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-09 18:03 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -14,11 +14,11 @@ Newest run 2026-12-09 17:23 UTC. Filled only from the live checks and the verifi
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
+| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❌ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
-| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
+| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
 ## Why a cell is not complete
@@ -44,7 +44,7 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 - ❌ TXASM: site-runtime-security: 4 errors
   - C8: https://txasm.dustin-edwards.workers.dev/ (200) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
   - C8: https://txasm.dustin-edwards.workers.dev/meetings (200) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
-  - C8: https://txasm.dustin-edwards.workers.dev/site-runtime-security-d0426503-c866-4f31-b380-f76e79e4f593 (404) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
+  - C8: https://txasm.dustin-edwards.workers.dev/site-runtime-security-0b98cf28-747c-4fd3-84e4-6d65b35d3e92 (404) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
   - C8: https://txasm.dustin-edwards.workers.dev/ (405) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
@@ -102,9 +102,19 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Germomics: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 julieedwards.info: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ TXASM: site-runtime-speed: 33 errors
+  - B1: https://txasm.dustin-edwards.workers.dev/ not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
+  - B1: https://txasm.dustin-edwards.workers.dev/meetings not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
+  - B1: https://txasm.dustin-edwards.workers.dev/registration not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
+  - B1: https://txasm.dustin-edwards.workers.dev/awards not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
+  - B1: https://txasm.dustin-edwards.workers.dev/awardees not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
 - 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- 🟡 Foxhound: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ Foxhound: site-runtime-speed: 38 errors
+  - B1: https://foxhoundapp.com/ not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
+  - B1: https://foxhoundapp.com/pricing not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
+  - B1: https://foxhoundapp.com/products not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
+  - B1: https://foxhoundapp.com/product/audit not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
+  - B1: https://foxhoundapp.com/features not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
 - 🟡 Foxing: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Enarratio: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
@@ -162,8 +172,7 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 Foxhound: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Capsid explorer: Closed: the AI Search call is raced against an 8 s timeout and an upstream error goes to the log only, so the caller gets a fixed sentence. Still open: the gateway is attached only when the AI_GATEWAY_ID dashboard var is set, and whether it is set live cannot be checked from here.
-- ❌ Capsid MCP: site-runtime-ai-audit: 1 errors
-  - P3: https://mcp.dustinedwards.info/ops/mcp conformance server-stateless passed 24/25 (failing: sep-2575-http-server-no-independent-requests-on-stream)
+- 🟡 Capsid MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Dustin Edwards admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Carrel MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
