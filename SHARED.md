@@ -44,7 +44,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 | Claude Code hooks | devkit | devkit claude/hooks, run from .claude/settings.json: a repository's own copy fails (copies) |
 | the nightly dump | d1-dump | d1-dump runCheckedBackup and backupHealth in the app's cron: an app with D1 and no dump fails (features) |
 
-## Prelum 0.71.0 (DrDustinEdwards/prelum)
+## Prelum 0.71.1 (DrDustinEdwards/prelum)
 
 - `.`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`, `rssItem`, `rssDocument`, `atomEntry`, `atomDocument`, `feedItem`, `jsonFeedDocument`, `feedResponse`, `FEED_CONTENT_TYPES`, `pageDates`, `readPageRecord`, `trackPageDates`, `kvPageRecord`, `setPageRenderer`, `trackRenderedPageDates`, `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `readSitemapTree`, `SITEMAP_MAX_URLS`, `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `withMarkdownLink`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`, `pageOfMarkdown`, `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`, `ftsLiteral`, `toMatchExpression`, `fuse`, `staticSearchIndex`, `searchWords`, `staticSearch`, `likePattern`, `parseQuery`, `hasFilters`, `parseSort`, `applySort`, `isPubliclyVisible`, `normalizeZeroResultQuery`, `RRF_K`, `PUBLISHED_STATUS`, `slugify`, `isSlug`, `uniqueSlug`, `foldText`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`, `wordCount`, `readingMinutes`, `excerpt`, `htmlToText`, `isoDuration`, `hasWideDash`, `findWideDashes`, `plural`, `formatCount`, `capitalize`, `titleCase`, `humanize`, `normalizeHex`, `normalizeNewlines`, `mdCell`, `escapeMarkdown`
 - `./xml`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`
@@ -88,7 +88,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `mermaidConfig`, `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.195.1 (DrDustinEdwards/site-runtime)
+## site-runtime 0.196.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `PERMISSIONS_POLICY_UNRECOGNIZED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -124,7 +124,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./google-service-account`: `parseServiceAccountKey`, `clearServiceAccountTokens`, `serviceAccountToken`, `GOOGLE_TOKEN_URL`
 - `./signed-token`: `signToken`, `readSignedToken`
 - `./turnstile`: `mountTurnstile`, `verifyTurnstile`, `TURNSTILE_ORIGIN`, `SITEVERIFY_URL`
-- `./sign-in-path`: `SIGN_IN_PATH`, `CONFIRM_PATH`
+- `./sign-in-path`: `signInHref`, `SIGN_IN_PATH`, `CONFIRM_PATH`
 - `./sign-in`: `turnstileSiteKey`, `signInOptions`, `signInMethods`, `CONFIRM_PATH`, `EMAIL_CONFIRM_PATH`, `SIGN_IN_EXPIRES_IN_SECONDS`, `SIGN_IN_EXPIRES_IN_WORDS`, `SIGN_IN_PATH`, `SIGN_IN_LINK_WORDS`, `confirmEmailLink`, `confirmSignInLink`, `emailConfirmURL`, `emailLinkResult`, `signInLinkProblem`, `AUTH_EVENTS_DEVICE_SQL`, `AUTH_EVENTS_SQL`, `DEVICE_COOKIE`, `SESSION_DETAILS_SQL`, `SESSION_TOUCH_SECONDS`, `FRESH_SECONDS`, `PASSKEY_OFFER_DAYS`, `SECURITY_NOTICE_KINDS`, `SessionNotFresh`, `accountPasskeys`, `accountSessions`, `coarseLocation`, `deviceName`, `dismissPasskeyOffer`, `needsSecondPasskey`, `passkeyLabel`, `passkeyLastUsed`, `passkeyProvider`, `passkeyRows`, `requireFreshSession`, `revokeSessionById`, `securityHistory`, `sessionIsFresh`, `sessionLookup`, `sessionRows`, `sessionTouch`, `shouldOfferPasskey`, `APP_CODE_PATH`, `APP_CODE_RATE_LIMIT`, `CODE_EMAIL_RULES`, `LINK_EMAIL_RULES`, `PASSKEY_FAILURE_RULES`, `SESSION_IDLE_SECONDS`, `SESSION_SECONDS`, `SIGN_IN_CODE_PATH`, `SIGN_IN_FAILURE_RULES`, `TURNSTILE_OFF_UNTIL_KEYS`, `pruneAuthEvents`, `pruneAuthEventsJob`, `pruneExpiredAuth`
 - `./sign-in-link`: `confirmLinkURL`, `confirmSignInLink`, `signInLinkProblem`, `emailConfirmURL`, `confirmEmailLink`, `emailLinkResult`, `DISPOSABLE_EMAIL`, `UNDELIVERABLE_EMAIL`, `EMAIL_CONFIRM_PATH`, `SIGN_IN_EXPIRES_IN_SECONDS`, `CODE_COOKIE`, `SIGN_IN_EXPIRES_IN_WORDS`, `SIGN_IN_LINK_WORDS`, `CONFIRM_PATH`, `SIGN_IN_PATH`
 - `./sign-in-account`: `coarseLocation`, `deviceName`, `SECURITY_NOTICE_KINDS`, `noticeDetail`, `sendNoticeSafely`, `AUTH_EVENTS_SQL`, `authEvent`, `authEventCounts`, `hadPasskey`, `isNewDevice`, `isNewSignInDevice`, `logAuthEvent`, `outcome`, `securityHistory`, `signedInDeviceIds`, `signedInDevices`, `AUTH_EVENTS_DEVICE_SQL`, `DEVICE_COOKIE`, `DEVICE_COOKIE_SECONDS`, `FRESH_SECONDS`, `SESSION_DETAILS_SQL`, `SESSION_TOUCH_SECONDS`, `SessionNotFresh`, `accountSessions`, `requireFreshSession`, `revokeSessionById`, `sessionIsFresh`, `sessionLookup`, `sessionRows`, `sessionTouch`, `PASSKEY_OFFER_DAYS`, `accountPasskeys`, `dismissPasskeyOffer`, `knownProvider`, `needsSecondPasskey`, `passkeyLabel`, `passkeyLastUsed`, `passkeyProvider`, `passkeyRows`, `shouldOfferPasskey`
@@ -177,7 +177,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./sign-in-passkey`: `passkeyUserHandle`, `signalAllAcceptedCredentials`, `signalCurrentUserDetails`, `signalPasskeys`, `signalUnknownCredential`, `signInWithPasskey`, `canOfferPasskey`, `passkeySignIn`
 - `./sign-in-form`: `safeNextPath`, `requestSignInLink`, `signInWithCode`, `signInFormAction`, `startSocialSignIn`, `authHandler`, `SIGN_IN_INTENT`, `ACCOUNT_WORDS`, `DISPOSABLE_EMAIL`, `EMAIL_CHANGE_EXPIRES_IN_SECONDS`, `EMAIL_CHANGE_EXPIRES_IN_WORDS`, `SIGN_IN_WORDS`, `emailLinkWords`, `passkeyErrorWords`, `securityHistoryWords`, `signInErrorWords`, `isDisposableEmail`, `refuseDisposable`, `accountFormAction`, `accountOptions`, `ACCOUNT_INTENTS`
 - `./sign-in-words`: `signInErrorWords`, `passkeyErrorWords`, `emailLinkWords`, `securityHistoryWords`, `EMAIL_CHANGE_EXPIRES_IN_SECONDS`, `EMAIL_CHANGE_EXPIRES_IN_WORDS`, `SIGN_IN_WORDS`, `ACCOUNT_WORDS`, `DISPOSABLE_EMAIL`, `SIGN_IN_EXPIRES_IN_WORDS`, `SIGN_IN_LINK_WORDS`, `UNDELIVERABLE_EMAIL`
-- `./d1`: `inList`, `notInList`, `chunked`, `rowsPerInsert`, `escapeLike`, `likeContains`, `likeStartsWith`, `encodeCursor`, `decodeCursor`, `olderThan`, `D1_MAX_BOUND_PARAMS`, `IN_LIST_CHUNK`
+- `./d1`: `inList`, `notInList`, `chunked`, `rowsPerInsert`, `escapeLike`, `likeContains`, `likeStartsWith`, `encodeCursor`, `decodeCursor`, `olderThan`, `isUniqueViolation`, `D1_MAX_BOUND_PARAMS`, `IN_LIST_CHUNK`
 - `./drizzle`: `cronRuns`, `cronRunLog`, `page404Daily`, `alertsSent`, `authEvents`
 - `./drizzle-check`: `assertMirror`
 - `./csv`: `guardFormula`, `csvCell`, `csvRow`, `toCsv`, `recordsCsv`, `parseCsv`, `csvResponse`, `CSV_CONTENT_TYPE`
@@ -216,9 +216,9 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./testing`: `memoryAdapter`, `memoryLimiter`, `MEMORY_MEDIA_LIMITS`
 - bins: `site-api-live`
 
-## d1-dump 0.19.1 (DrDustinEdwards/d1-dump)
+## d1-dump 0.20.0 (DrDustinEdwards/d1-dump)
 
-- `.`: `COMPLETE_MARKER`, `DEFAULT_PREFIX`, `LATEST_POINTER`, `latestPointerKey`, `SCHEMA_SIDECAR`, `dumpDatabase`, `runIdFor`, `writeCompleteMarker`, `BackupIncomplete`, `CREDENTIAL_COLUMN`, `columnNames`, `credentialProblems`, `runCheckedBackup`, `standardProblems`, `restoreDump`, `DEFAULT_MIN_KEPT`, `DEFAULT_RETENTION`, `DEFAULT_RETENTION_DAYS`, `DEFAULT_STALE_HOURS`, `backupHealth`, `latestDump`, `pruneDumps`, `rotatedDump`, `rotationIds`, `selectStaleRuns`, `readDumpJson`, `listAllKeys`, `readPlan`, `DEFAULT_KEEP_DELETED_DAYS`, `DEFAULT_MAX_OBJECTS`, `DEFAULT_TIME_BUDGET_MS`, `FILES_COMPLETE`, `FILES_PREFIX`, `SOURCE_ETAG`, `backupFiles`, `filesHealth`, `restoreFiles`, `D1_MAX_STATEMENT_BYTES`, `SCRATCH_PREFIX`, `guardStatements`, `runRestoreDrill`, `scratchName`, `createSiteBackup`
+- `.`: `COMPLETE_MARKER`, `DEFAULT_PREFIX`, `LATEST_POINTER`, `latestPointerKey`, `SCHEMA_SIDECAR`, `dumpDatabase`, `runIdFor`, `writeCompleteMarker`, `BackupIncomplete`, `CREDENTIAL_COLUMN`, `columnNames`, `credentialProblems`, `runCheckedBackup`, `standardProblems`, `restoreDump`, `DEFAULT_STALE_HOURS`, `backupHealth`, `latestDump`, `rotatedDump`, `rotationIds`, `DEFAULT_MIN_KEPT`, `DEFAULT_RETENTION`, `DEFAULT_RETENTION_DAYS`, `pruneDumps`, `selectStaleRuns`, `readDumpJson`, `listAllKeys`, `readPlan`, `DEFAULT_KEEP_DELETED_DAYS`, `DEFAULT_MAX_OBJECTS`, `DEFAULT_TIME_BUDGET_MS`, `FILES_COMPLETE`, `FILES_PREFIX`, `SOURCE_ETAG`, `backupFiles`, `filesHealth`, `restoreFiles`, `D1_MAX_STATEMENT_BYTES`, `SCRATCH_PREFIX`, `guardStatements`, `runRestoreDrill`, `scratchName`, `createSiteBackup`
 - bins: `d1-dump`
 
 ## devkit 0.75.0 (DrDustinEdwards/devkit)
@@ -241,7 +241,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - bins: `devkit-a11y`, `devkit-bootstrap`, `devkit-check-trailers`, `devkit-conformance`, `devkit-console`, `devkit-css-vars`, `devkit-db-migrate`, `devkit-declarations`, `devkit-deploy-install`, `devkit-destructive`, `devkit-gates`, `devkit-keep-assets`, `devkit-live`, `devkit-migrations`, `devkit-mutation-report`, `devkit-no-bloat`, `devkit-ops-audit`, `devkit-pre-push`, `devkit-rollout-percent`, `devkit-route-weight`, `devkit-secrets`, `devkit-shared`, `devkit-test-assertions`, `devkit-tokens`, `devkit-verify-deploy`, `devkit-warm`
 - Claude Code hooks (`claude/hooks`, run from `.claude/settings.json`, README "The shared Claude Code hooks"): `no-em-dash.sh`, `scoped-git-add.sh`, `pre-push.sh`
 
-## Capsomer 0.167.0 (DrDustinEdwards/capsomer)
+## Capsomer 0.168.0 (DrDustinEdwards/capsomer)
 
 - `./token-check`: `stripCss`, `readDeclarations`, `resolveToken`, `tokenScale`, `rawValues`, `invalidValues`, `fixCss`
 - `./build`: `CAPSOMER_ROOT`, `inlineCss`, `capsomerStylesheet`, `copyFonts`, `minifyCss`, `bundleScript`
@@ -252,7 +252,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./publish-transition`: `transitionsFor`, `PUBLISH_CONFIRMED_INTENT`, `FIRST_PUBLICATION_NOTE`, `DRAFT_BY_INTENT`, `draftForIntent`, `saveInPlaceIntent`, `stateOf`
 - `./confirm-server`: `wordMatches`, `CONFIRM_FIELD`, `REASON_FIELD`, `confirmTyped`
 - `./theme-server`: (no named exports)
-- `./testing`: `THEMES`, `eachTheme`, `visitStates`, `enforceCsp`, `TRUSTED_TYPES`, `expectNoAxeViolations`, `expectContrast`, `expectNoOverflow`, `expectShellRenders`
+- `./testing`: `THEMES`, `eachTheme`, `visitStates`, `enforceCsp`, `TRUSTED_TYPES`, `expectNoAxeViolations`, `expectContrast`, `expectNoOverflow`, `expectShellRenders`, `watchFocusgroup`, `focusgroupLog`, `watchErrors`
 - `./testing/page`: `settled`, `paintedContrast`, `focused`, `nextPost`, `ringContrast`, `countCssRules`, `rowOverflow`, `CHECK_WIDTHS`, `overflowScan`, `shellState`, `headContractProblems`, `runningMotion`, `loadedScripts`
 - `./fonts`: `LOCAL`, `MEASURED`, `fallbackName`, `fallbackFontFace`
 - `./enarratio-theme`: `capsomerTheme`, `capsomerMoreTheme`
@@ -387,7 +387,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./behavior/time`: `REFRESH_MS`, `parse`, `toMs`, `toMsOrNull`, `calendarDays`, `day`, `relative`, `utc`, `formatDate`, `dateRange`, `zoneName`, `UNREADABLE`, `exactParts`, `exact`, `text`, `serverNow`, `setClock`, `nowFor`, `draw`, `enhance`, `knownZone`, `LATER_HOUR`, `laterUntil`, `SEC`, `MIN`, `HOUR`, `DAY`, `two`, `timecode`, `duration`, `span`, `until`
 - `./behavior/timeline`: `attach`, `enhance`
 - `./behavior/toc`: `MIN_ITEMS`, `linkedHeadings`, `markCurrent`, `attach`, `enhance`
-- `./behavior/toolbar`: `NATIVE_FOCUSGROUP`, `attachToolbar`, `enhance`
+- `./behavior/toolbar`: `attachToolbar`, `enhance`
 - `./behavior/tooltip`: `attach`, `showTip`, `hideTip`, `enhance`, `HIDE_GRACE_MS`, `SHOW_DELAY_MS`, `place`, `supportsAnchor`
 - `./behavior/tree`: `createTree`, `treeFor`, `enhance`, `visibleRows`, `branchIds`, `treeKey`, `findNode`, `findPlace`, `isWithin`, `planMove`, `dropMove`, `zoneAt`, `applyMove`, `reverseMove`, `movedText`, `cannotMoveText`
 - `./behavior/trusted-html`: `trustedHtml`, `setStaticHtml`, `copyChildren`, `markup`, `inertDocument`
