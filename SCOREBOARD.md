@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-09 18:03 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-09 21:59 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -14,9 +14,9 @@ Newest run 2026-12-09 18:03 UTC. Filled only from the live checks and the verifi
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
+| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
-| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❌ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
+| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❔ | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
@@ -44,7 +44,7 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 - ❌ TXASM: site-runtime-security: 4 errors
   - C8: https://txasm.dustin-edwards.workers.dev/ (200) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
   - C8: https://txasm.dustin-edwards.workers.dev/meetings (200) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
-  - C8: https://txasm.dustin-edwards.workers.dev/site-runtime-security-0b98cf28-747c-4fd3-84e4-6d65b35d3e92 (404) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
+  - C8: https://txasm.dustin-edwards.workers.dev/site-runtime-security-59f8b548-f531-4b13-85ef-8ad8e3f1f620 (404) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
   - C8: https://txasm.dustin-edwards.workers.dev/ (405) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
@@ -102,19 +102,9 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Germomics: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 julieedwards.info: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- ❌ TXASM: site-runtime-speed: 33 errors
-  - B1: https://txasm.dustin-edwards.workers.dev/ not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
-  - B1: https://txasm.dustin-edwards.workers.dev/meetings not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
-  - B1: https://txasm.dustin-edwards.workers.dev/registration not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
-  - B1: https://txasm.dustin-edwards.workers.dev/awards not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
-  - B1: https://txasm.dustin-edwards.workers.dev/awardees not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo MAN then MAN
+- 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ Foxhound: site-runtime-speed: 38 errors
-  - B1: https://foxhoundapp.com/ not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
-  - B1: https://foxhoundapp.com/pricing not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
-  - B1: https://foxhoundapp.com/products not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
-  - B1: https://foxhoundapp.com/product/audit not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
-  - B1: https://foxhoundapp.com/features not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, no-transform, colo CLT then CLT
+- 🟡 Foxhound: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Foxing: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Enarratio: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
@@ -146,12 +136,10 @@ Builder: Complete accessibility and Capsomer components. Verifier: Fresh verifie
 - 🟡 Package: devkit-a11y finds real issues (it flagged the warnings below), and Capsomer's CI is green on main. Not complete: the shared 404 page has a main but no header, nav or footer (S2 on germomics, txasm, bsw, foxing and capsomer); Enarratio's chart points are covered by another element when focused (L2 on germomics, enarratio and capsid); and two Capsomer showcase pages warn: contact-card (h3 after h1 inside its demo frame, duplicate #main landmark) and not-found-report (duplicate #main).
 - 🟡 Germomics: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 2 warnings: the 404 page has no header, nav or footer; on /data/cholera-soho-1854 the focused map point is covered by another element on 2 Tab stops.
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- ❌ TXASM: devkit-a11y: 1 errors
-  - L1: https://txasm.dustin-edwards.workers.dev/meetings axe color-contrast (serious, WCAG) at 1440-dark, 390-dark: 1 element, first &#96;a[aria-current="true"]&#96;
 - 🟡 BSW: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer. A mockup.
 - 🟡 Foxing: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer.
 - 🟡 Enarratio: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 9 pages, 0 errors, 1 warning: on /astro a focused chart point is covered by another element.
-- 🟡 Capsomer: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 4 warnings: the 404 page has no header, nav or footer; contact-card has an h3 after h1 and a duplicate #main landmark; not-found-report has a duplicate #main landmark.
+- ❔ Capsomer: devkit-a11y could not measure: L1: https://capsomer.dustinedwards.info/components/not-found-report/ could not measure: the page could not be scanned: page.goto: Timeout 45000ms exceeded.
 - 🟡 Capsid explorer: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: on /numbers/ a focused chart point is covered by another element on 3 Tab stops.
 - Not checked, the MCP servers' consent pages: each renders only for a registered OAuth client mid-sign-in, so a stranger's scan cannot reach it
 
