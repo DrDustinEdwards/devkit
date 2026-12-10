@@ -44,7 +44,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 | Claude Code hooks | devkit | devkit claude/hooks, run from .claude/settings.json: a repository's own copy fails (copies) |
 | the nightly dump | d1-dump | d1-dump runCheckedBackup and backupHealth in the app's cron: an app with D1 and no dump fails (features) |
 
-## Prelum 0.71.1 (DrDustinEdwards/prelum)
+## Prelum 0.71.2 (DrDustinEdwards/prelum)
 
 - `.`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`, `rssItem`, `rssDocument`, `atomEntry`, `atomDocument`, `feedItem`, `jsonFeedDocument`, `feedResponse`, `FEED_CONTENT_TYPES`, `pageDates`, `readPageRecord`, `trackPageDates`, `kvPageRecord`, `setPageRenderer`, `trackRenderedPageDates`, `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `readSitemapTree`, `SITEMAP_MAX_URLS`, `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `withMarkdownLink`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`, `pageOfMarkdown`, `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`, `ftsLiteral`, `toMatchExpression`, `fuse`, `staticSearchIndex`, `searchWords`, `staticSearch`, `likePattern`, `parseQuery`, `hasFilters`, `parseSort`, `applySort`, `isPubliclyVisible`, `normalizeZeroResultQuery`, `RRF_K`, `PUBLISHED_STATUS`, `slugify`, `isSlug`, `uniqueSlug`, `foldText`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`, `wordCount`, `readingMinutes`, `excerpt`, `htmlToText`, `isoDuration`, `hasWideDash`, `findWideDashes`, `plural`, `formatCount`, `capitalize`, `titleCase`, `humanize`, `normalizeHex`, `normalizeNewlines`, `mdCell`, `escapeMarkdown`
 - `./xml`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`
@@ -88,7 +88,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `mermaidConfig`, `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 0.196.1 (DrDustinEdwards/site-runtime)
+## site-runtime 0.196.2 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `PERMISSIONS_POLICY_UNRECOGNIZED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -221,7 +221,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `.`: `COMPLETE_MARKER`, `DEFAULT_PREFIX`, `LATEST_POINTER`, `latestPointerKey`, `SCHEMA_SIDECAR`, `dumpDatabase`, `runIdFor`, `writeCompleteMarker`, `BackupIncomplete`, `CREDENTIAL_COLUMN`, `columnNames`, `credentialProblems`, `runCheckedBackup`, `standardProblems`, `restoreDump`, `DEFAULT_STALE_HOURS`, `backupHealth`, `latestDump`, `rotatedDump`, `rotationIds`, `DEFAULT_MIN_KEPT`, `DEFAULT_RETENTION`, `DEFAULT_RETENTION_DAYS`, `pruneDumps`, `selectStaleRuns`, `readDumpJson`, `listAllKeys`, `readPlan`, `DEFAULT_KEEP_DELETED_DAYS`, `DEFAULT_MAX_OBJECTS`, `DEFAULT_TIME_BUDGET_MS`, `FILES_COMPLETE`, `FILES_PREFIX`, `SOURCE_ETAG`, `backupFiles`, `filesHealth`, `restoreFiles`, `D1_MAX_STATEMENT_BYTES`, `SCRATCH_PREFIX`, `guardStatements`, `runRestoreDrill`, `scratchName`, `createSiteBackup`
 - bins: `d1-dump`
 
-## devkit 0.75.0 (DrDustinEdwards/devkit)
+## devkit 0.75.1 (DrDustinEdwards/devkit)
 
 - `./node`: `assertFloor`, `createTally`, `walkFiles`, `readDevVar`, `isMain`, `parseJsonc`
 - `./node/syntax`: `parseSource`, `propertyReads`, `interfaceMembers`, `findAction`, `intentBranches`, `objectConst`, `stringArrayConst`, `propertyValue`, `isLiteralString`, `bindingUses`, `ts`
@@ -241,7 +241,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - bins: `devkit-a11y`, `devkit-bootstrap`, `devkit-check-trailers`, `devkit-conformance`, `devkit-console`, `devkit-css-vars`, `devkit-db-migrate`, `devkit-declarations`, `devkit-deploy-install`, `devkit-destructive`, `devkit-gates`, `devkit-keep-assets`, `devkit-live`, `devkit-migrations`, `devkit-mutation-report`, `devkit-no-bloat`, `devkit-ops-audit`, `devkit-pre-push`, `devkit-rollout-percent`, `devkit-route-weight`, `devkit-secrets`, `devkit-shared`, `devkit-test-assertions`, `devkit-tokens`, `devkit-verify-deploy`, `devkit-warm`
 - Claude Code hooks (`claude/hooks`, run from `.claude/settings.json`, README "The shared Claude Code hooks"): `no-em-dash.sh`, `scoped-git-add.sh`, `pre-push.sh`
 
-## Capsomer 0.171.1 (DrDustinEdwards/capsomer)
+## Capsomer 0.172.0 (DrDustinEdwards/capsomer)
 
 - `./token-check`: `stripCss`, `readDeclarations`, `resolveToken`, `tokenScale`, `rawValues`, `invalidValues`, `fixCss`
 - `./build`: `CAPSOMER_ROOT`, `inlineCss`, `capsomerStylesheet`, `copyFonts`, `minifyCss`, `bundleScript`
@@ -370,7 +370,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./behavior/share-preview`: `SERP_LIMITS`, `serpTextWidth`, `serpReading`
 - `./behavior/share-row`: `SHARE_NAMES`, `shareHref`
 - `./behavior/shell`: `DEFAULT_PREF`, `setRail`, `toggleRail`, `openMore`, `closeMore`, `DENSITY_PREF`, `readDensity`, `applyDensity`, `applyStoredDensity`, `enhance`
-- `./behavior/shortcuts`: `SINGLE_KEYS_PREF`, `SINGLE_KEYS_NOTE`, `SEQUENCE_MS`, `isMac`, `isSingleKey`, `singleKeysOn`, `singleKeysOff`, `setSingleKeys`, `isImeEnter`, `isTyping`, `fire`, `start`, `modifiedShortcutFor`, `stop`, `register`, `registerKey`, `list`, `grouped`, `capName`, `keyCaps`, `keysFragment`, `setSheetOpener`, `enhance`
+- `./behavior/shortcuts`: `SINGLE_KEYS_NOTE`, `setSingleKeys`, `start`, `register`, `list`, `modifiedShortcutFor`, `setSheetOpener`, `enhance`, `SINGLE_KEYS_PREF`, `SEQUENCE_MS`, `isMac`, `parseStep`, `stepsOf`, `isSingleKey`, `singleKeysOn`, `singleKeysOff`, `isImeEnter`, `isTyping`, `fire`, `stop`, `registerKey`
 - `./behavior/site-header`: `badgeText`, `HOVER_GRACE_MS`, `PHONE_QUERY`, `panelItems`, `isOpen`, `closePanels`, `placePanel`, `dismissOutside`, `wirePanel`, `guardForms`, `wireThemeKey`, `SCROLLED_AFTER_PX`, `wireScrolled`, `openSheet`, `closeSheet`, `enhance`, `wireSearchOnDemand`, `searchHtml`, `letterheadHtml`
 - `./behavior/sortable-list`: `announcer`, `groupOf`, `placeItem`, `placeIn`, `createSortableList`, `enhance`, `DRAG_THRESHOLD`, `moveNode`, `startPointerDrag`, `moveId`, `indexAtPoint`, `locate`, `moveBetween`, `keyMove`, `sortText`, `keyTarget`
 - `./behavior/sse`: `parseEvent`, `takeEvents`, `readSse`, `jsonData`
