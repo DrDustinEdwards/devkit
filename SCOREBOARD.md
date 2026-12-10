@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-09 21:59 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-10 23:40 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -10,13 +10,13 @@ Newest run 2026-12-09 21:59 UTC. Filled only from the live checks and the verifi
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
 | 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | ❔ | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
 | 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
-| 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | ❌ | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
+| 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
-| 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
-| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❔ | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
+| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
+| 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
+| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
@@ -29,7 +29,7 @@ Builder: Share SEO and other key site code. Verifier: Fresh verifier: re-sign of
 
 - 🟡 dustinedwards.info: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (563 pages). Gap: 27 of 204 sitemap URLs have no lastmod (contact, colophon, features and every /systems page).
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- ❔ TXASM: prelum-audit could not measure: could not run: timed out after 20 minutes
+- ❔ TXASM: prelum-audit could not measure: could not run: exit 1 with no ::error line: ::warning title=title-long::https://txasm.org/meetings/spring-2025/abstracts/b173e618-07aa-4d70-aee4-1d9505277edb 806 px wide in Google's 20 px Arial (88 characters); a desktop result clips the title past 600 px ::warning title=title-long::https://txasm.org/meetings/spring-2025/abstracts/f1cec094-fe
 - 🟡 Enarratio: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (140 pages) and all 8 sitemap URLs carry lastmod. Gap: 140 of 140 pages have no &lt;meta name="text-scale" content="scale"&gt; (a prelum-audit warning).
 - 🟡 Capsomer: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (210 pages) and all 209 sitemap URLs carry lastmod. Gap: the title "Icons · Capsomer" is on two pages (/components/icons/ and /icons/), a prelum-audit warning.
 - 🟡 Prelum specimen: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (7 pages). Gap, minor: /accessibility is in the sitemap with no lastmod (1 of 2 URLs).
@@ -41,19 +41,15 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 
 - 🟡 Germomics: failed on 2026-12-06, after Verify security headers signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- ❌ TXASM: site-runtime-security: 4 errors
-  - C8: https://txasm.dustin-edwards.workers.dev/ (200) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
-  - C8: https://txasm.dustin-edwards.workers.dev/meetings (200) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
-  - C8: https://txasm.dustin-edwards.workers.dev/site-runtime-security-59f8b548-f531-4b13-85ef-8ad8e3f1f620 (404) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
-  - C8: https://txasm.dustin-edwards.workers.dev/ (405) form-action, when set, is 'self' or 'none': got 'self' https://www.paypal.com https://www.sandbox.paypal.com
+- ❌ TXASM: site-runtime-security: 1 errors
+  - T2: https://www.txasm.org/ (301) Strict-Transport-Security is present: ABSENT
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
 ### 3. Sign-in and access
 
 Builder: Complete shared sign-in and access. Verifier: Re-sign partial devkit areas.
 
-- ❌ TXASM: site-runtime-sign-in: 1 errors
-  - A2: https://txasm.dustin-edwards.workers.dev/login the sign-in page has no email field in its HTML
+- 🟡 TXASM: failed on 2026-12-08, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxhound: Merchant MCP now advertises CIMD live and passes H4; consent page uses the shared ConsentScreen with client name, publisher host and an Allow changes box; health has authSpikeCheck. Still open and unverified: whether the merchant MCP call log is shared or local (the repo tree could not be listed from here), and Foxhound's own sign-in wiring for the package features could not be read.
 
 ### 4. Writing and rendering
@@ -102,7 +98,9 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Germomics: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 julieedwards.info: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ TXASM: site-runtime-speed: 2 errors
+  - C5: http://www.txasm.org/meetings/ http www page, other slash: 2 redirects (301 http://www.txasm.org/meetings/ &gt; 301 https://txasm.org/meetings/ &gt; 200 https://txasm.org/meetings)
+  - D1: https://txasm.org/ no 103 Early Hints before the page
 - 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Foxing: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
@@ -120,7 +118,8 @@ Builder: Complete shared running and recovery. Verifier: Verify backups, repo se
 - 🟡 dustinedwards.info: failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Germomics: failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❌ TXASM: ops-audit: 1 errors
+  - H5: https://txasm.org/health no check on /health probes SEND_EMAIL (send_email), declared in https://github.com/DrDustinEdwards/txasm/blob/main/wrangler.jsonc; probe each, or name it in .ops-audit.json's unprobed with the reason
 - 🟡 BSW: failed on 2026-12-06, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxing: failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
@@ -139,7 +138,7 @@ Builder: Complete accessibility and Capsomer components. Verifier: Fresh verifie
 - 🟡 BSW: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer. A mockup.
 - 🟡 Foxing: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer.
 - 🟡 Enarratio: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 9 pages, 0 errors, 1 warning: on /astro a focused chart point is covered by another element.
-- ❔ Capsomer: devkit-a11y could not measure: L1: https://capsomer.dustinedwards.info/components/not-found-report/ could not measure: the page could not be scanned: page.goto: Timeout 45000ms exceeded.
+- 🟡 Capsomer: could not be measured on 2026-12-09, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
 - 🟡 Capsid explorer: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: on /numbers/ a focused chart point is covered by another element on 3 Tab stops.
 - Not checked, the MCP servers' consent pages: each renders only for a registered OAuth client mid-sign-in, so a stranger's scan cannot reach it
 
