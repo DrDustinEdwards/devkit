@@ -70,7 +70,8 @@ test("a cf project runs `cf workers types`, copies no example and never waits on
     );
     writeFileSync(join(dir, "cloudflare.config.ts"), "export default {};");
     writeFileSync(join(dir, "wrangler.jsonc.example"), "example");
-    const child = spawn(process.execPath, [BIN, "--types-only"], {
+    // A script written for wrangler types (`-- --strict-vars=false`) still installs: cf has no such flag.
+    const child = spawn(process.execPath, [BIN, "--types-only", "--", "--strict-vars=false"], {
       cwd: dir,
       env: { ...process.env, CF_ENTRY: stub },
       stdio: ["pipe", "ignore", "inherit"],
