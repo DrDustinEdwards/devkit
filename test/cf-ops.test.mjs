@@ -4,7 +4,15 @@
 
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { chmodSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import {
+  chmodSync,
+  mkdtempSync,
+  mkdirSync,
+  readFileSync,
+  realpathSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -12,6 +20,7 @@ import test from "node:test";
 import {
   activeVersions,
   bookmarkOf,
+  cf,
   databaseId,
   jsonOf,
   lastSingleVersion,
@@ -104,6 +113,28 @@ test("only the commands that build or upload from the project read its config", 
     ["d1", "list"],
   ]) {
     assert.equal(readsProject(args), false, args.join(" "));
+  }
+});
+
+test("cf is run in the project for a build and from the temp folder for an API call", () => {
+  const dir = mkdtempSync(join(tmpdir(), "cf-cwd-"));
+  const bin = join(dir, "cf");
+  writeFileSync(
+    bin,
+    `#!/usr/bin/env node\nrequire("fs").appendFileSync(${JSON.stringify(join(dir, "cwds.log"))}, process.argv[2] + " " + process.cwd() + "\\n");\n`,
+  );
+  chmodSync(bin, 0o755);
+  const temp = mkdtempSync(join(tmpdir(), "cf-temp-"));
+  try {
+    const env = { PATH: process.env.PATH, CF_CMD: bin, RUNNER_TEMP: temp };
+    cf(["build"], env);
+    cf(["workers", "secrets", "list"], env);
+    const [built, listed] = readFileSync(join(dir, "cwds.log"), "utf8").trim().split("\n");
+    assert.equal(realpathSync(built.split(" ")[1]), realpathSync(process.cwd()));
+    assert.equal(realpathSync(listed.split(" ")[1]), realpathSync(temp));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+    rmSync(temp, { recursive: true, force: true });
   }
 });
 

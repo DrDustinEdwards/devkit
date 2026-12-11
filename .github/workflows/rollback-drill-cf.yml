@@ -123,7 +123,8 @@ jobs:
         run: |
           set -euo pipefail
           live=$(curl -sS --max-time 10 "$ORIGIN/health" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{process.stdout.write(String(JSON.parse(s).sha))}catch{process.stdout.write("unreadable")}})')
-          npx --yes "cf@${CF_VERSION}" workers deployments list --worker "$WORKER" > "$RUNNER_TEMP/deployments.json"
+          # From the runner temp folder: run in drill/cf, cf would load its cloudflare.config.ts, which this job has not installed.
+          (cd "$RUNNER_TEMP" && npx --yes "cf@${CF_VERSION}" workers deployments list --worker "$WORKER") > "$RUNNER_TEMP/deployments.json"
           # The newest deployment and the one before it, by creation time, with the message each was made with.
           read -r newest_id newest_msg previous_id < <(node -e '
             const raw = require("fs").readFileSync(process.argv[1], "utf8");
