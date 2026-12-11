@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.76.0
+
+### Minor Changes
+
+- The shared deploy (`worker-deploy.yml`) takes `cf: true` for a Worker built by cf and @cloudflare/vite-plugin 2: deploy, gradual rollout, promotion, rollback and the D1 bookmark run through `bin/cf-ops.mjs`. `rollback-drill-cf.yml` proves it weekly. Off by default.
+- `devkit-bootstrap`, `devkit-migrations --apply --cf`, `devkit-db-migrate --cf` and `devkit-ops-audit` work in a cf project: types from `cf workers types`, migrations through `cf d1`, and bindings read from `cloudflare.config.ts`.
+
+### Patch Changes
+
+- The cf deploy runs the gate's promotion and rollback from outside the project, so cf does not load `cloudflare.config.ts` where nothing is installed (found by the first cf rollback drill).
+
 ## 0.75.1
 
 ### Patch Changes
