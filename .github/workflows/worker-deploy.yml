@@ -95,7 +95,7 @@ on:
         type: number
         default: 7
       cf:
-        description: The Worker is built and configured by cf (cloudflare.config.ts, @cloudflare/vite-plugin 2), not wrangler. The deploy, the gradual rollout, the promotion, the rollback and the D1 bookmark then go through bin/cf-ops.mjs. The deploy job runs the project's own pinned cf (a dependency in package.json); the live gate has no install and runs cf at CF_VERSION below. The SHA var has no flag: the config reads GITHUB_SHA when cf builds, so `sha-var` is ignored. Not with `preview`.
+        description: The Worker is built and configured by cf (cloudflare.config.ts, @cloudflare/vite-plugin 2), not wrangler. The deploy, the gradual rollout, the promotion, the rollback and the D1 bookmark then go through bin/cf-ops.mjs. The deploy job runs the project's own pinned cf (a dependency in package.json); the live gate has no install and runs cf at CF_VERSION below. The SHA var has no flag, so the config reads GITHUB_SHA when cf builds and `sha-var` is ignored. Not with `preview`.
         required: false
         type: boolean
         default: false
