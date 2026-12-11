@@ -94,6 +94,11 @@ on:
         required: false
         type: number
         default: 7
+      cf:
+        description: The Worker is built and configured by cf (cloudflare.config.ts, @cloudflare/vite-plugin 2), not wrangler. The deploy, the gradual rollout, the promotion, the rollback and the D1 bookmark then go through bin/cf-ops.mjs. The deploy job runs the project's own pinned cf (a dependency in package.json); the live gate has no install and runs cf at CF_VERSION below. The SHA var has no flag, so the config reads GITHUB_SHA when cf builds and `sha-var` is ignored. Not with `preview`.
+        required: false
+        type: boolean
+        default: false
       gradual-percent:
         description: Opt in to a gradual rollout (D4). 0, the default, deploys with `wrangler deploy`. 1 to 99 uploads a version, gives it this share of traffic beside the live one, applies the config's triggers (routes, crons), gates it through a version override, compares its error rate with the old version's, then gives it all traffic. Not for a Worker with a Durable Object migration to apply, nor one that declares its Durable Objects in `exports` (Cloudflare does not support gradual deployments there).
         required: false
@@ -162,6 +167,8 @@ permissions:
 # One pinned wrangler for the deploy and the rollback: the live gate installs nothing, so an unpinned npx would float to latest.
 env:
   WRANGLER_VERSION: "4.149.0"
+  # The same for a Worker deployed with cf: the live gate's rollback and promotion run this release (the deploy job runs the project's own).
+  CF_VERSION: "1.1.0"
 
 jobs:
   # No `if: secrets.X != ''` guard and no continue-on-error: a deploy whose credentials are missing fails loudly, so
@@ -239,11 +246,28 @@ jobs:
         if: inputs.d1-database != ''
         env:
           DB: ${{ inputs.d1-database }}
+          CF: ${{ inputs.cf }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -euo pipefail
           at=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          if [ "${CF:-false}" = "true" ]; then
+            info=$(cd "$RUNNER_TEMP" && CF_CMD="npx --yes cf@${CF_VERSION}" node "$GITHUB_WORKSPACE/.devkit/bin/cf-ops.mjs" bookmark "$DB") || {
+              echo "::error::could not read the Time Travel bookmark of ${DB}, so this deploy stops before any migration runs without an undo point."
+              exit 1
+            }
+            bookmark=$(printf '%s' "$info" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>process.stdout.write(JSON.parse(s).bookmark))')
+            restore=$(printf '%s' "$info" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>process.stdout.write(JSON.parse(s).restore))')
+            echo "bookmark=${bookmark}" >> "$GITHUB_OUTPUT"
+            echo "time=${at}" >> "$GITHUB_OUTPUT"
+            {
+              echo "D1 ${DB} before this deploy: bookmark ${bookmark} at ${at}. To undo a migration this deploy ran:"
+              echo ""
+              echo "    ${restore}"
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           info=$(cd "$RUNNER_TEMP" && npx --yes "wrangler@${WRANGLER_VERSION}" d1 time-travel info "$DB" --json) || info=""
           bookmark=$(printf '%s' "$info" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const b=JSON.parse(s.slice(s.indexOf("{"))).bookmark;if(typeof b!=="string"||!b)process.exit(1);process.stdout.write(b)})') || {
             echo "::error::could not read the Time Travel bookmark of ${DB}, so this deploy stops before any migration runs without an undo point."
@@ -311,10 +335,14 @@ jobs:
           SHA_VAR: ${{ inputs.sha-var }}
           GRADUAL: ${{ steps.rollout.outputs.percent }}
           GENERATED_SECRETS: ${{ inputs.generated-secrets }}
+          CF: ${{ inputs.cf }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -euo pipefail
+          if [ "${CF:-false}" = "true" ]; then
+            CF_CMD="npx --no-install cf" exec node "$GITHUB_WORKSPACE/.devkit/bin/cf-ops.mjs" deploy
+          fi
           if ! [[ "$GRADUAL" =~ ^[0-9]+$ ]] || [ "$GRADUAL" -gt 99 ]; then
             echo "::error::gradual-percent is a whole number from 0 to 99, not ${GRADUAL}."
             exit 1
@@ -753,10 +781,15 @@ jobs:
         env:
           WORKER: ${{ inputs.worker-name }}
           VERSION_ID: ${{ needs.deploy.outputs.version-id }}
+          CF: ${{ inputs.cf }}
+          DEVKIT_DIR: ${{ github.workspace }}/.devkit
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -euo pipefail
+          if [ "${CF:-false}" = "true" ]; then
+            CF_CMD="npx --yes cf@${CF_VERSION}" exec node "$DEVKIT_DIR/bin/cf-ops.mjs" promote
+          fi
           npx --yes "wrangler@${WRANGLER_VERSION}" versions deploy "${VERSION_ID}@100%" --name "$WORKER" --message "${GITHUB_SHA} passed the live gate" --yes
           echo "promoted ${VERSION_ID} (${GITHUB_SHA}) to 100%" >> "$GITHUB_STEP_SUMMARY"
 
@@ -805,6 +838,8 @@ jobs:
           WORKER: ${{ inputs.worker-name }}
           VERSION_ID: ${{ needs.deploy.outputs.version-id }}
           PREVIOUS_VERSION_ID: ${{ needs.deploy.outputs.previous-version-id }}
+          CF: ${{ inputs.cf }}
+          DEVKIT_DIR: ${{ github.workspace }}/.devkit
         run: |
           set -euo pipefail
           GUARD="$RUNNER_TEMP/rollback-guard.mjs"
@@ -830,7 +865,11 @@ jobs:
           echo "::warning::the live gate failed against ${ROLLBACK_FROM}; rolling back to the previous version"
           # A gradual rollout goes back to the version it shared traffic with; otherwise wrangler's default, the last
           # deployment that served one version at 100%.
-          npx --yes "wrangler@${WRANGLER_VERSION}" rollback --name "$WORKER" --message "live gate failed for ${GITHUB_SHA}" --yes ${PREVIOUS_VERSION_ID:+"$PREVIOUS_VERSION_ID"}
+          if [ "${CF:-false}" = "true" ]; then
+            CF_CMD="npx --yes cf@${CF_VERSION}" node "$DEVKIT_DIR/bin/cf-ops.mjs" rollback
+          else
+            npx --yes "wrangler@${WRANGLER_VERSION}" rollback --name "$WORKER" --message "live gate failed for ${GITHUB_SHA}" --yes ${PREVIOUS_VERSION_ID:+"$PREVIOUS_VERSION_ID"}
+          fi
           # The rollout is not instant, so read the sha back rather than assuming, and say so when it never moved.
           ROLLBACK_TO=unreadable
           for _ in $(seq 1 20); do
@@ -853,7 +892,7 @@ jobs:
   # The pre-deploy guard never runs here: it may migrate the live database.
   preview:
     name: preview
-    if: inputs.preview && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    if: inputs.preview && !inputs.cf && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
