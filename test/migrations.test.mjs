@@ -2,7 +2,7 @@
 
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -15,6 +15,7 @@ import {
   readBookmark,
   pendingBlockers,
   readPending,
+  readPendingCf,
   migrationHash,
 } from "../bin/migrations.mjs";
 
@@ -65,7 +66,11 @@ test("an edited, unrecorded, deleted or contracting migration each fails; a clea
     /0002_b\.sql is in the manifest but not on disk/,
   );
   const next = { ...sql, "0003_c.sql": "ALTER TABLE a DROP COLUMN b;" };
-  const problems = check({ files: Object.keys(next), read: (f) => next[f], manifest }).join("\n");
+  const problems = check({
+    files: Object.keys(next),
+    read: (f) => next[f],
+    manifest,
+  }).join("\n");
   assert.match(problems, /0003_c\.sql is not in the manifest/);
   assert.match(problems, /0003_c\.sql drops a column/);
 });
@@ -192,5 +197,87 @@ test("--write refuses a recorded migration that is gone from disk, unless --forc
     assert.equal(run("--force").status, 0);
   } finally {
     rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("--apply --cf reads cf's JSON list as pending, clean or unreadable", () => {
+  assert.deepEqual(
+    readPendingCf({
+      code: 0,
+      text: '[{"Name":"0002_b.sql"},{"Name":"0003_c.sql"}]',
+    }),
+    {
+      state: "pending",
+      pending: ["0002_b.sql", "0003_c.sql"],
+    },
+  );
+  assert.deepEqual(readPendingCf({ code: 0, text: "[]" }), {
+    state: "clean",
+    pending: [],
+  });
+  for (const text of ["", "No migrations", '{"Name":"0001_a.sql"}', "[1]", '[{"Name":4}]'])
+    assert.equal(readPendingCf({ code: 0, text }).state, "unreadable", text);
+  assert.equal(readPendingCf({ code: 1, text: "[]" }).state, "unreadable");
+});
+
+test("--apply --cf lists, takes the bookmark, then applies; a hand-only migration or an unreadable list changes nothing", () => {
+  const root = mkdtempSync(join(tmpdir(), "migrations-cf-"));
+  try {
+    mkdirSync(join(root, "m"));
+    writeFileSync(join(root, "m", "0001_a.sql"), "CREATE TABLE a (id INTEGER);\n");
+    writeFileSync(join(root, "m", "0002_b.sql"), "ALTER TABLE a ADD COLUMN b TEXT;\n");
+    const id = "11111111-2222-4333-8444-555555555555";
+    // A stand-in cf: a state file says whether 0002 is applied; every call is logged.
+    const stub = join(root, "cf.mjs");
+    writeFileSync(
+      stub,
+      `import { appendFileSync, existsSync, writeFileSync } from "node:fs";
+const args = process.argv.slice(2);
+appendFileSync(${JSON.stringify(join(root, "calls.log"))}, args.join(" ") + "\\n");
+const done = ${JSON.stringify(join(root, "applied"))};
+const [a, b, c] = args;
+if (a === "d1" && b === "list") console.log(JSON.stringify([{ name: "site", uuid: "${id}" }]));
+else if (b === "migrations" && c === "list") console.log(process.env.STUB_LIST ?? (existsSync(done) ? "[]" : '[{"Name":"0002_b.sql"}]'));
+else if (b === "time-travel") console.log(JSON.stringify({ bookmark: "00000001-00000002" }));
+else if (b === "migrations" && c === "apply") (writeFileSync(done, "1"), console.log("[]"));
+`,
+    );
+    const run = (/** @type {Record<string, string>} */ env = {}) =>
+      spawnSync(process.execPath, [BIN, "m", "--apply", "site", "--cf"], {
+        cwd: root,
+        encoding: "utf8",
+        env: { ...process.env, CF_CMD: `${process.execPath} ${stub}`, ...env },
+      });
+    const calls = () => readFileSync(join(root, "calls.log"), "utf8");
+
+    const bad = run({ STUB_LIST: "something new" });
+    assert.equal(bad.status, 1);
+    assert.match(bad.stdout, /could not tell which migrations site has applied/);
+    assert.doesNotMatch(calls(), /migrations apply|get-bookmark/);
+
+    const ok = run();
+    assert.equal(ok.status, 0, ok.stdout + ok.stderr);
+    assert.match(ok.stdout, /bookmark 00000001-00000002/);
+    assert.match(
+      ok.stdout,
+      new RegExp(`npx cf d1 time-travel restore ${id} --bookmark 00000001-00000002`),
+    );
+    assert.match(ok.stdout, /applied 0002_b.sql to site/);
+    assert.match(calls(), new RegExp(`d1 migrations apply ${id} --dir ${join(root, "m")}`));
+
+    // Level now: nothing more is applied.
+    const again = run();
+    assert.match(again.stdout, /site has every migration/);
+
+    // A pending drop is a person's call: nothing is applied.
+    rmSync(join(root, "applied"));
+    rmSync(join(root, "calls.log"));
+    writeFileSync(join(root, "m", "0002_b.sql"), "DROP TABLE a;\n");
+    const hand = run();
+    assert.equal(hand.status, 1);
+    assert.match(hand.stdout, /0002_b.sql drops a table/);
+    assert.doesNotMatch(calls(), /migrations apply|get-bookmark/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
   }
 });

@@ -24,7 +24,10 @@
 //
 // APPLY, IN A DEPLOY. So no site needs migrations run by hand before a merge:
 //
-//   npx devkit-migrations <dir> --apply <database> [--config <wrangler config>]
+//   npx devkit-migrations <dir> --apply <database> [--config <wrangler config> | --cf]
+//
+// --cf is a cf project: the same steps with `cf d1 list --name`, `cf d1 migrations list|apply <id> --dir` and
+// `cf d1 time-travel get-bookmark`, the database found by name because cf takes only an id.
 //
 // asks the remote database which migrations are pending (`wrangler d1 migrations list --remote`). None: exit 0. Pending
 // ones that only add are applied after the D1 Time Travel bookmark is read, and the restore command goes to the log and
@@ -40,6 +43,7 @@ import { parseArgs } from "node:util";
 
 import { appendSummary, escapeAnnotation } from "./annotate.mjs";
 import { contractions, handOnly } from "./migration-scan.mjs";
+import { bookmarkOf, cf, databaseId, jsonOf } from "./cf-ops.mjs";
 import { isMain } from "../node/index.mjs";
 
 export { contractions, handOnly };
@@ -85,6 +89,26 @@ export function readPending({ code, text }) {
     return { state: "pending", pending: names };
   if (!names.length && /No migrations to apply/.test(text)) return { state: "clean", pending: [] };
   return { state: "unreadable", pending: names };
+}
+
+/**
+ * `cf d1 migrations list <id>`, read the same three ways: stdout is a JSON array of `{ Name }`, empty when the database is
+ * level. Anything else, or a failed run, is unreadable, so a changed cf fails closed.
+ * @param {{ code: number, text: string }} listed
+ * @returns {{ state: "pending" | "clean" | "unreadable", pending: string[] }}
+ */
+export function readPendingCf({ code, text }) {
+  if (code !== 0) return { state: "unreadable", pending: [] };
+  let rows;
+  try {
+    rows = jsonOf(String(text));
+  } catch {
+    return { state: "unreadable", pending: [] };
+  }
+  const names = Array.isArray(rows) ? rows.map((r) => r?.Name ?? r?.name) : [];
+  if (!Array.isArray(rows) || names.some((n) => typeof n !== "string"))
+    return { state: "unreadable", pending: [] };
+  return names.length ? { state: "pending", pending: names } : { state: "clean", pending: [] };
 }
 
 /** The bookmark in `wrangler d1 time-travel info <db> --json` output, after any banner; "" when there is none. */
@@ -201,7 +225,62 @@ async function localLedgers(/** @type {string} */ state) {
   return out;
 }
 
+/**
+ * What --apply needs from the tool that talks to D1: wrangler or cf. `list` reads the pending migrations, `bookmark` the Time
+ * Travel bookmark (outside the checkout), `run` applies and says how it ended, `hand` is the command a person runs for a migration
+ * that is not applied here, and `undo` the restore command for a bookmark.
+ * @typedef {{ list: () => { state: "pending" | "clean" | "unreadable", pending: string[] }, bookmark: () => string, run: () => { ok: boolean, how: string }, hand: string, undo: (bookmark: string) => string }} D1Tool
+ */
+
 /** --apply: the remote database brought level with the files, or exit 1 before the caller deploys. */
+function applyWith(
+  /** @type {string} */ dir,
+  /** @type {string} */ database,
+  /** @type {D1Tool} */ tool,
+) {
+  const stop = (/** @type {string} */ message) => {
+    console.log(`::error title=devkit-migrations::${escapeAnnotation(message)}`);
+    process.exit(1);
+  };
+  const before = tool.list();
+  if (before.state === "unreadable")
+    stop(
+      `could not tell which migrations ${database} has applied, so nothing was applied or deployed.`,
+    );
+  if (before.state === "clean")
+    return console.log(`devkit-migrations: ${database} has every migration.`);
+  const blocked = before.pending.flatMap((file) => {
+    const why = pendingBlockers(
+      file,
+      existsSync(join(dir, file)) ? readFileSync(join(dir, file), "utf8") : null,
+    );
+    return why.length ? [`${file} ${why.join(" and ")}`] : [];
+  });
+  if (blocked.length)
+    stop(
+      `${blocked.join("; ")}. A person applies this one: ${tool.hand}, then re-run the deploy. Nothing was applied or deployed.`,
+    );
+
+  const bookmark = tool.bookmark();
+  if (!bookmark)
+    stop(
+      `could not read the Time Travel bookmark of ${database}, so nothing was applied without an undo point.`,
+    );
+  const undo = tool.undo(bookmark);
+  const note = `D1 ${database} before applying ${before.pending.join(", ")}: bookmark ${bookmark}. To undo:\n\n    ${undo}\n`;
+  console.log(note);
+  appendSummary(note);
+
+  const applied = tool.run();
+  const after = tool.list();
+  if (!applied.ok || after.state !== "clean")
+    stop(
+      `applying ${before.pending.join(", ")} did not leave ${database} level (${applied.how}, then read ${after.state}). Nothing was deployed. To go back: ${undo}`,
+    );
+  console.log(`devkit-migrations: applied ${before.pending.join(", ")} to ${database}.`);
+}
+
+/** --apply with wrangler, the database named in the repository's config. */
 function apply(
   /** @type {string} */ dir,
   /** @type {string} */ database,
@@ -232,54 +311,65 @@ function apply(
     process.stdout.write(text);
     return { code: r.status ?? 1, text };
   };
-  const stop = (/** @type {string} */ message) => {
-    console.log(`::error title=devkit-migrations::${escapeAnnotation(message)}`);
-    process.exit(1);
-  };
-  const handCommand = `npx wrangler d1 migrations apply ${database} --remote`;
-  const list = () =>
-    readPending(wrangler(["d1", "migrations", "list", database, "--remote", ...extra]));
-
-  const before = list();
-  if (before.state === "unreadable")
-    stop(
-      `could not tell which migrations ${database} has applied, so nothing was applied or deployed.`,
-    );
-  if (before.state === "clean")
-    return console.log(`devkit-migrations: ${database} has every migration.`);
-  const blocked = before.pending.flatMap((file) => {
-    const why = pendingBlockers(
-      file,
-      existsSync(join(dir, file)) ? readFileSync(join(dir, file), "utf8") : null,
-    );
-    return why.length ? [`${file} ${why.join(" and ")}`] : [];
-  });
-  if (blocked.length)
-    stop(
-      `${blocked.join("; ")}. A person applies this one: ${handCommand}, then re-run the deploy. Nothing was applied or deployed.`,
-    );
-
-  // Outside the checkout, as worker-deploy's bookmark step: by name through the API, not by a config id.
   const { tmpdir } = /** @type {typeof import("node:os")} */ (process.getBuiltinModule("node:os"));
-  const bookmark = readBookmark(
-    wrangler(["d1", "time-travel", "info", database, "--json"], tmpdir()).text,
-  );
-  if (!bookmark)
-    stop(
-      `could not read the Time Travel bookmark of ${database}, so nothing was applied without an undo point.`,
-    );
-  const undo = `npx wrangler d1 time-travel restore ${database} --bookmark=${bookmark}`;
-  const note = `D1 ${database} before applying ${before.pending.join(", ")}: bookmark ${bookmark}. To undo:\n\n    ${undo}\n`;
-  console.log(note);
-  appendSummary(note);
+  applyWith(dir, database, {
+    list: () => readPending(wrangler(["d1", "migrations", "list", database, "--remote", ...extra])),
+    // Outside the checkout, as worker-deploy's bookmark step: by name through the API, not by a config id.
+    bookmark: () =>
+      readBookmark(wrangler(["d1", "time-travel", "info", database, "--json"], tmpdir()).text),
+    run: () => {
+      const r = wrangler(["d1", "migrations", "apply", database, "--remote", ...extra]);
+      return { ok: r.code === 0, how: `wrangler exited ${r.code}` };
+    },
+    hand: `npx wrangler d1 migrations apply ${database} --remote`,
+    undo: (bookmark) => `npx wrangler d1 time-travel restore ${database} --bookmark=${bookmark}`,
+  });
+}
 
-  const applied = wrangler(["d1", "migrations", "apply", database, "--remote", ...extra]);
-  const after = list();
-  if (applied.code !== 0 || after.state !== "clean")
-    stop(
-      `applying ${before.pending.join(", ")} did not leave ${database} level (wrangler exited ${applied.code}, then read ${after.state}). Nothing was deployed. To go back: ${undo}`,
+/**
+ * --apply for a cf project: the database is found by name (`cf d1 list`), because cf takes only an id, and `cf d1 migrations
+ * apply` runs remote, which is cf's default.
+ */
+function applyCf(/** @type {string} */ dir, /** @type {string} */ database) {
+  // The repository's own cf by absolute path: cf runs its API calls outside the checkout (cf-ops), where `npx --no-install cf` finds nothing.
+  const env = {
+    ...process.env,
+    CF_CMD: process.env.CF_CMD || join(process.cwd(), "node_modules", ".bin", "cf"),
+  };
+  const found = cf(["d1", "list", "--name", database], env);
+  let id = "";
+  try {
+    id = found.ok ? databaseId(jsonOf(found.out), database) : "";
+  } catch {
+    id = "";
+  }
+  if (!id) {
+    console.log(
+      `::error title=devkit-migrations::${escapeAnnotation(`could not find the D1 database ${database}, so nothing was applied or deployed.`)}`,
     );
-  console.log(`devkit-migrations: applied ${before.pending.join(", ")} to ${database}.`);
+    process.exit(1);
+  }
+  const abs = join(process.cwd(), dir);
+  applyWith(dir, database, {
+    list: () => {
+      const r = cf(["d1", "migrations", "list", id, "--dir", abs], env);
+      return readPendingCf({ code: r.ok ? 0 : 1, text: r.out });
+    },
+    bookmark: () => {
+      const r = cf(["d1", "time-travel", "get-bookmark", id], env);
+      try {
+        return r.ok ? bookmarkOf(jsonOf(r.out)) : "";
+      } catch {
+        return "";
+      }
+    },
+    run: () => {
+      const r = cf(["d1", "migrations", "apply", id, "--dir", abs], env);
+      return { ok: r.ok, how: `cf ${r.ok ? "succeeded" : "failed"}` };
+    },
+    hand: `npx cf d1 migrations apply ${id} --dir ${dir}`,
+    undo: (bookmark) => `npx cf d1 time-travel restore ${id} --bookmark ${bookmark}`,
+  });
 }
 
 async function main() {
@@ -294,12 +384,13 @@ async function main() {
       force: { type: "boolean" },
       apply: { type: "string" },
       config: { type: "string" },
+      cf: { type: "boolean" },
     },
   });
   const [dir] = positionals;
   if (!dir || !existsSync(dir)) {
     console.error(
-      `usage: devkit-migrations <migrations dir> [--write [--force]] [--manifest <file>] [--min <n>] [--state <dir>] [--require-ledger]\n       devkit-migrations <migrations dir> --apply <database> [--config <wrangler config>]${dir ? `\n${dir} does not exist.` : ""}`,
+      `usage: devkit-migrations <migrations dir> [--write [--force]] [--manifest <file>] [--min <n>] [--state <dir>] [--require-ledger]\n       devkit-migrations <migrations dir> --apply <database> [--config <wrangler config> | --cf]${dir ? `\n${dir} does not exist.` : ""}`,
     );
     process.exit(2);
   }
@@ -309,7 +400,7 @@ async function main() {
       console.error(`devkit-migrations: "${values.apply}" is not a D1 database name.`);
       process.exit(2);
     }
-    return apply(dir, values.apply, values.config);
+    return values.cf ? applyCf(dir, values.apply) : apply(dir, values.apply, values.config);
   }
   const manifestPath = values.manifest ?? join(dir, "manifest.json");
   const files = readdirSync(dir)
