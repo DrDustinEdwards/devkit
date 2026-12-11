@@ -1,5 +1,14 @@
 {
   // Knip reaches scripts/review-check.mjs from .github/actions/review/action.yml on its own; nothing references the other two.
-  "entry": ["stryker.config.mjs", "drill/worker.mjs"],
+  "entry": [
+    // stryker.config.mjs: run by the weekly mutation workflow through node, never imported.
+    "stryker.config.mjs",
+    // drill/worker.mjs: the rollback drills' Worker, deployed by rollback-drill.yml and rollback-drill-cf.yml.
+    "drill/worker.mjs",
+    // drill/cf/*.config.ts: the cf drill's two configs, which cf reads by name from the project folder.
+    "drill/cf/*.config.ts"
+  ],
+  // cf: rollback-drill-cf.yml and worker-deploy.yml run it through npx, so it is in no package.json here.
+  "ignoreBinaries": ["cf"],
   "ignore": ["test/fixtures/oxlint/*.tsx"]
 }
