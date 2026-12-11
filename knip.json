@@ -10,5 +10,7 @@
   ],
   // cf: rollback-drill-cf.yml and worker-deploy.yml run it through npx, so it is in no package.json here.
   "ignoreBinaries": ["cf"],
+  // cf and wrangler: the cf drill's configs import them (drill/cf/package.json installs them), a package.json knip does not read.
+  "ignoreDependencies": ["cf", "wrangler"],
   "ignore": ["test/fixtures/oxlint/*.tsx"]
 }
