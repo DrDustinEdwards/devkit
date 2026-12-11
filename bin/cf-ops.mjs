@@ -9,7 +9,7 @@
 //   node bin/cf-ops.mjs rollback      PREVIOUS_VERSION_ID (or the last single-version deployment) to 100%
 //   node bin/cf-ops.mjs bookmark DB   the D1 Time Travel bookmark, as JSON
 //
-// CF_CMD is how cf is run: the deploy job uses the project's own copy (`npx --no-install cf`, the one that built), the live
+// CF_CMD is how cf is run: the deploy job uses the project's own copy (its `node_modules/.bin/cf` by absolute path, the one that built: cf-ops runs commands that read no project from a temp directory), the live
 // gate has no install and uses `npx --yes cf@<CF_VERSION>`.
 
 import { spawnSync } from "node:child_process";
