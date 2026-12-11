@@ -15,6 +15,7 @@
 import { spawnSync } from "node:child_process";
 import { randomBytes } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -111,15 +112,32 @@ export function versionIn(text) {
 const words = (line) => line.split(/\s+/).filter(Boolean);
 
 /**
+ * Whether cf reads the project's cloudflare.config.ts for these arguments: building and shipping the Build Output does, and so does
+ * uploading a version or applying triggers. Everything else is an API call by the Worker's name, which must not load the config:
+ * the live gate has no install, so cf cannot import "cf/config" there ("Cannot find package 'cf'", the first drill, 2026-12-11).
+ * @param {string[]} args
+ */
+export function readsProject(args) {
+  const [a, b, c] = args;
+  return (
+    a === "build" ||
+    a === "deploy" ||
+    (a === "workers" && (b === "triggers" || (b === "versions" && c === "create")))
+  );
+}
+
+/**
  * @param {string[]} args cf's arguments
  * @param {NodeJS.ProcessEnv} env
  * @returns {{ ok: boolean, out: string, err: string }}
  */
 export function cf(args, env = process.env) {
   const [bin, ...lead] = words(env.CF_CMD || "npx --no-install cf");
+  const cwd = readsProject(args) ? process.cwd() : env.RUNNER_TEMP || tmpdir();
   const r = spawnSync(bin, [...lead, ...args], {
     encoding: "utf8",
     env,
+    cwd,
     maxBuffer: 64 * 1024 * 1024,
   });
   if (r.stderr) process.stderr.write(r.stderr);

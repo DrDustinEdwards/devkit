@@ -15,6 +15,7 @@ import {
   databaseId,
   jsonOf,
   lastSingleVersion,
+  readsProject,
   mostServed,
   secretNames,
   versionIn,
@@ -85,6 +86,25 @@ test("a version id is read from the answer's version_id, else from the line that
   assert.equal(versionIn(JSON.stringify({ result: { version_id: A } })), A);
   assert.equal(versionIn(`Uploaded\nWorker Version ID: ${B}\n`), B);
   assert.equal(versionIn(`deployment ${C} done`), "");
+});
+
+test("only the commands that build or upload from the project read its config", () => {
+  for (const args of [
+    ["build"],
+    ["deploy"],
+    ["workers", "versions", "create"],
+    ["workers", "triggers", "deploy"],
+  ]) {
+    assert.equal(readsProject(args), true, args.join(" "));
+  }
+  for (const args of [
+    ["workers", "deployments", "create"],
+    ["workers", "deployments", "list"],
+    ["workers", "secrets", "list"],
+    ["d1", "list"],
+  ]) {
+    assert.equal(readsProject(args), false, args.join(" "));
+  }
 });
 
 /** A stub cf on PATH-free CF_CMD: it logs each call and answers from the files in its directory. */
