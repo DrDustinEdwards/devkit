@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.76.2
+
+### Patch Changes
+
+- `devkit-bootstrap` in a cf project drops a wrangler-only `--strict-vars` argument instead of passing it to `cf workers types`, which rejects it, so an install script written for wrangler still runs.
+
 ## 0.76.1
 
 ### Patch Changes
