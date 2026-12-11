@@ -11,10 +11,13 @@
 //   devkit-bootstrap --types-only            wrangler types alone (a typecheck script)
 //   devkit-bootstrap --check                 fail if a package.json script runs a bare `wrangler types`, which hangs
 //
-// WRANGLER_ENTRY stands a stub in for wrangler (the tests).
+// A cf project (a cloudflare.config.ts at the root) has no example to copy and no wrangler: `devkit-bootstrap` and
+// `--types-only` run `cf workers types`, which writes .cloudflare/types/index.d.ts offline, with stdin detached too.
+//
+// WRANGLER_ENTRY and CF_ENTRY stand a stub in for wrangler and cf (the tests).
 
 import { spawnSync } from "node:child_process";
-import { constants, copyFileSync, readFileSync, readdirSync } from "node:fs";
+import { constants, copyFileSync, existsSync, readFileSync, readdirSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { isMain } from "../node/index.mjs";
@@ -46,6 +49,14 @@ function wranglerEntry(/** @type {string} */ root) {
   return join(dirname(pkgPath), typeof bin === "string" ? bin : bin.wrangler);
 }
 
+/** The cf CLI's entry script, found through its package.json bin like wrangler's. */
+function cfEntry(/** @type {string} */ root) {
+  if (process.env.CF_ENTRY) return process.env.CF_ENTRY;
+  const pkgPath = createRequire(join(root, "package.json")).resolve("cf/package.json");
+  const { bin } = JSON.parse(readFileSync(pkgPath, "utf8"));
+  return join(dirname(pkgPath), typeof bin === "string" ? bin : bin.cf);
+}
+
 function main() {
   const root = process.cwd();
   const argv = process.argv.slice(2);
@@ -59,6 +70,16 @@ function main() {
         `devkit-bootstrap: ${name} runs a bare \`wrangler types\` (${command}), which waits on a hidden prompt. Use devkit-bootstrap --types-only.`,
       );
     process.exit(bare.length ? 1 : 0);
+  }
+
+  if (existsSync(join(root, "cloudflare.config.ts"))) {
+    const types = spawnSync(
+      process.execPath,
+      [cfEntry(root), "workers", "types", ...(dash >= 0 ? argv.slice(dash + 1) : [])],
+      { cwd: root, stdio: ["ignore", "inherit", "inherit"] },
+    );
+    if (types.error) throw types.error;
+    process.exit(types.status ?? 1);
   }
 
   if (!own.includes("--types-only")) {

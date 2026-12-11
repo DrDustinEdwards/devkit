@@ -59,7 +59,16 @@
       "Bash(npx wrangler secret*)",
       "Bash(npx wrangler d1 migrations apply*)",
       "Bash(npx wrangler d1 execute *DELETE*)",
-      "Bash(npx wrangler d1 execute *DROP*)"
+      "Bash(npx wrangler d1 execute *DROP*)",
+      "Bash(npx cf deploy*)",
+      "Bash(cf deploy*)",
+      "Bash(npx cf workers secrets*)",
+      "Bash(npx cf d1 migrations apply*)",
+      "Bash(npx --no-install cf d1 migrations apply*)",
+      "Bash(cf d1 migrations apply*)",
+      "Bash(node_modules/.bin/cf d1 migrations apply*)",
+      "Bash(npx cf d1 raw *DELETE*)",
+      "Bash(npx cf d1 raw *DROP*)"
     ],
     "deny": ["Bash(rm -rf *)", "Read(**/.env*)", "Read(**/.dev.vars)"]
   }

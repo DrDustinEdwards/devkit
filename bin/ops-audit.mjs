@@ -10,7 +10,7 @@
 // the newest commit that touched that path, for a Worker that deploys only when its own directory changes, such as an admin
 // MCP in mcp/, so a commit elsewhere in the repository is not read as a missed deploy), compares
 // /health's `checks` with the bindings the repository's wrangler config declares (H5; --wrangler names the file, else the
-// first of wrangler.jsonc, wrangler.json, wrangler.jsonc.example, wrangler.json.example at the root), and with
+// first of cloudflare.config.ts (cf), wrangler.jsonc, wrangler.json, wrangler.jsonc.example, wrangler.json.example at the root), and with
 // --drill-workflow reads that workflow's newest completed run. GitHub is read without a token, or with GITHUB_TOKEN when
 // set. A GitHub read that fails (401, 403, 429, a 5xx, no answer), or no --repo at all, leaves the items it would have
 // proved (H4's sha, H5, R1) not measured: each is a `::notice title=<item>::<url> could not measure: <reason>`, never a

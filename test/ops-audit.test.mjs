@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { parseJsonc } from "../node/index.mjs";
-import { bindingFindings, configBindings } from "../bin/ops-audit/bindings.mjs";
+import { bindingFindings, cfBindings, configBindings } from "../bin/ops-audit/bindings.mjs";
 import {
   drillFindings,
   explicit404Findings,
@@ -239,4 +239,37 @@ test("H5 names a check in any case: a lone D1 binding is covered by a check name
     }).map((f) => f.detail.match(/probes ([A-Z_]+)/)?.[1]),
     ["BLOG_IMAGES"],
   );
+});
+
+test("H5 reads a cf project's bindings from cloudflare.config.ts, once each, and skips values and the rest", () => {
+  const text = `import { bindings, defineConfig, exports } from "cf/config";
+export default defineConfig((ctx) => {
+  if (ctx.isPreview) return { worker: { env: { DB: bindings.d1({ name: "p", id: "x" }), PREVIEW: bindings.text("1") } } };
+  return {
+    worker: {
+      env: {
+        DB: bindings.d1({ name: "site", id: "y" }),
+        MEDIA: bindings.r2({ name: "media" }),
+        APP_KV: bindings.kv({ id: "z" }),
+        ASK_BUDGET: bindings.durableObject({ worker: "site", exportName: "AskBudget" }),
+        MAIL: bindings.sendEmail({}),
+        JOBS: bindings.queue<Job>({ name: "jobs" }),
+        ASSETS: bindings.assets(),
+        LIMIT: bindings.rateLimit({ namespace: "1" }),
+        ACCESS_AUD: bindings.text("abc"),
+        "ODD-NAME": bindings.ai(),
+      },
+      exports: { AskBudget: exports.durableObject({ storage: "sqlite" }) },
+    },
+  };
+});`;
+  assert.deepEqual(cfBindings(text), [
+    { name: "DB", kind: "d1" },
+    { name: "MEDIA", kind: "r2" },
+    { name: "APP_KV", kind: "kv" },
+    { name: "ASK_BUDGET", kind: "durable_object" },
+    { name: "MAIL", kind: "send_email" },
+    { name: "JOBS", kind: "queue" },
+    { name: "ODD-NAME", kind: "ai" },
+  ]);
 });

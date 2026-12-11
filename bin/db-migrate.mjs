@@ -7,7 +7,12 @@
 //   npx devkit-db-migrate <database>                    local D1 (the safe default)
 //   npx devkit-db-migrate <database> --remote-confirm   remote, that is production
 //
-// Other arguments go to wrangler. `--no-install` pins wrangler to the repository's devDependency, so npx never fetches an
+// `--cf` is a cf project: the first argument is the database's id (cf takes no name), and the command is
+// `cf d1 migrations apply <id>`, which is remote unless told `--local`, so this adds `--local` unless `--remote-confirm`.
+//
+//   npx devkit-db-migrate <database id> --cf [--remote-confirm]
+//
+// Other arguments go to wrangler (cf with --cf). `--no-install` pins wrangler to the repository's devDependency, so npx never fetches an
 // unpinned one that applies migrations to production.
 
 import { spawnSync } from "node:child_process";
@@ -21,7 +26,9 @@ import { isMain } from "../node/index.mjs";
 export function plan(args) {
   const [database, ...rest] = args;
   if (!database || database.startsWith("-"))
-    return { error: "usage: devkit-db-migrate <database> [--remote-confirm] [wrangler args]" };
+    return {
+      error: "usage: devkit-db-migrate <database> [--remote-confirm] [wrangler args]",
+    };
   if (!/^[\w.-]+$/.test(database))
     return {
       error: `"${database}" is not a D1 database name (letters, digits, "_", "-" and "." only).`,
@@ -31,7 +38,27 @@ export function plan(args) {
       error: `Refusing to run: pass --remote-confirm, not --remote. The database "${database}" is production; the explicit flag exists so that is acknowledged rather than assumed.`,
     };
   const remote = rest.includes("--remote-confirm");
-  const passthrough = rest.filter((a) => a !== "--remote-confirm" && a !== "--local");
+  const passthrough = rest.filter((a) => !["--remote-confirm", "--local", "--cf"].includes(a));
+  if (rest.includes("--cf")) {
+    if (!/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(database))
+      return {
+        error: `"${database}" is not a D1 database id; with --cf the first argument is the id.`,
+      };
+    return {
+      database,
+      remote,
+      wranglerArgs: [
+        "--no-install",
+        "cf",
+        "d1",
+        "migrations",
+        "apply",
+        database,
+        ...(remote ? [] : ["--local"]),
+        ...passthrough,
+      ],
+    };
+  }
   return {
     database,
     remote,

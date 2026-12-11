@@ -108,6 +108,21 @@ test("db-migrate: local by default, remote only with --remote-confirm, a bare --
   assert.ok("error" in plan(["a&calc"]));
 });
 
+test("db-migrate --cf: the id is the argument, local by default, remote (cf's own default) only with --remote-confirm", () => {
+  const id = "59158d1e-1720-4dab-81c1-ffe238c9bb4d";
+  const local = plan([id, "--cf", "--dir", "drizzle"]);
+  assert.ok(!("error" in local));
+  assert.equal(
+    local.wranglerArgs.join(" "),
+    `--no-install cf d1 migrations apply ${id} --local --dir drizzle`,
+  );
+  const remote = plan([id, "--cf", "--remote-confirm"]);
+  assert.ok(!("error" in remote) && remote.remote);
+  assert.equal(remote.wranglerArgs.join(" "), `--no-install cf d1 migrations apply ${id}`);
+  assert.ok("error" in plan(["foxhound", "--cf"]));
+  assert.ok("error" in plan([id, "--cf", "--remote"]));
+});
+
 test("siteScript's build names its script by content and hashes every island", async () => {
   // siteScript's build: /site.js is named by its content, and each island and chunk has its integrity in it.
   const dir = mkdtempSync(join(tmpdir(), "site-script-"));

@@ -4,7 +4,7 @@
 
 import assert from "node:assert/strict";
 import { spawn, spawnSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -43,12 +43,48 @@ test("copies a missing example once, passes the arguments to wrangler types, and
     writeFileSync(
       join(dir, "package.json"),
       JSON.stringify({
-        scripts: { typecheck: "wrangler types && tsc", postinstall: "devkit-bootstrap" },
+        scripts: {
+          typecheck: "wrangler types && tsc",
+          postinstall: "devkit-bootstrap",
+        },
       }),
     );
-    const check = spawnSync(process.execPath, [BIN, "--check"], { cwd: dir, encoding: "utf8" });
+    const check = spawnSync(process.execPath, [BIN, "--check"], {
+      cwd: dir,
+      encoding: "utf8",
+    });
     assert.equal(check.status, 1);
     assert.match(check.stderr, /typecheck runs a bare `wrangler types`/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("a cf project runs `cf workers types`, copies no example and never waits on stdin", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "bootstrap-cf-"));
+  try {
+    const stub = join(dir, "stub.js");
+    writeFileSync(
+      stub,
+      'require("fs").writeFileSync("args.json", JSON.stringify(process.argv.slice(2)));\nprocess.stdin.on("end", () => process.exit(0));\nprocess.stdin.resume();\n',
+    );
+    writeFileSync(join(dir, "cloudflare.config.ts"), "export default {};");
+    writeFileSync(join(dir, "wrangler.jsonc.example"), "example");
+    const child = spawn(process.execPath, [BIN, "--types-only"], {
+      cwd: dir,
+      env: { ...process.env, CF_ENTRY: stub },
+      stdio: ["pipe", "ignore", "inherit"],
+    });
+    const code = await new Promise((done) => {
+      const timer = setTimeout(() => (child.kill("SIGKILL"), done("waited on stdin")), 10_000);
+      child.on("exit", (c) => (clearTimeout(timer), done(c)));
+    });
+    assert.equal(code, 0);
+    assert.deepEqual(JSON.parse(readFileSync(join(dir, "args.json"), "utf8")), [
+      "workers",
+      "types",
+    ]);
+    assert.equal(existsSync(join(dir, "wrangler.jsonc")), false);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

@@ -5,8 +5,9 @@ import { githubFile } from "./net.mjs";
 /** @typedef {import("./probes.mjs").Finding} Finding */
 /** @typedef {import("./probes.mjs").Unread} Unread */
 
-/** The root wrangler configs read when --wrangler is not given, in order. */
+/** The root configs read when --wrangler is not given, in order: a cf project's first, then the wrangler ones. */
 const WRANGLER_FILES = [
+  "cloudflare.config.ts",
   "wrangler.jsonc",
   "wrangler.json",
   "wrangler.jsonc.example",
@@ -46,6 +47,45 @@ export function configBindings(config) {
   for (const kind of ["ai", "images", "browser"])
     if (typeof config[kind]?.binding === "string") out.push({ name: config[kind].binding, kind });
   return out;
+}
+
+/** cf's `bindings.<name>()` builders that /health can probe, and the kind each one is. */
+const CF_KINDS = /** @type {Record<string, string>} */ ({
+  d1: "d1",
+  r2: "r2",
+  kv: "kv",
+  durableObject: "durable_object",
+  queue: "queue",
+  worker: "service",
+  sendEmail: "send_email",
+  vectorize: "vectorize",
+  hyperdrive: "hyperdrive",
+  analyticsEngineDataset: "analytics_engine",
+  workflow: "workflow",
+  dispatchNamespace: "dispatch_namespace",
+  ai: "ai",
+  images: "images",
+  browser: "browser",
+});
+
+/**
+ * The same bindings as configBindings, read from a cf project's `cloudflare.config.ts`: every `NAME: bindings.d1({...})` entry
+ * of its `env` (a name declared twice, as a preview branch does, counts once). The file is read as text, not run, so a binding
+ * built another way is not seen; the rows `cf migrate` writes and the ones people add by hand are one entry per line.
+ * @param {string} text
+ * @returns {{ name: string, kind: string }[]}
+ */
+export function cfBindings(text) {
+  /** @type {Map<string, { name: string, kind: string }>} */
+  const out = new Map();
+  for (const m of String(text).matchAll(
+    /^\s*(?:"([^"\n]+)"|([A-Za-z_$][\w$]*))\s*:\s*bindings\.(\w+)\s*[<(]/gm,
+  )) {
+    const kind = CF_KINDS[/** @type {string} */ (m[3])];
+    const name = m[1] ?? m[2] ?? "";
+    if (kind && name) out.set(`${name}/${kind}`, { name, kind });
+  }
+  return [...out.values()];
 }
 
 /** A check named for its kind (`db`, `kv`, `email`) covers the one binding of that kind. */
@@ -164,14 +204,14 @@ export async function bindingCheck({
     say(
       path
         ? `bindings: ${repo} has no ${path}`
-        : `bindings: no wrangler config at the root of ${repo} (${WRANGLER_FILES.join(", ")}); name it with --wrangler`,
+        : `bindings: no cf or wrangler config at the root of ${repo} (${WRANGLER_FILES.join(", ")}); name it with --wrangler`,
     );
-    if (!path) unread.push(`no wrangler config at the root of ${repo}`);
+    if (!path) unread.push(`no cf or wrangler config at the root of ${repo}`);
     return;
   }
   let bindings;
   try {
-    bindings = configBindings(parseJsonc(text));
+    bindings = file.endsWith(".ts") ? cfBindings(text) : configBindings(parseJsonc(text));
   } catch (error) {
     unread.push(
       `${configUrl} is not JSON or JSONC: ${error instanceof Error ? error.message : String(error)}`,
