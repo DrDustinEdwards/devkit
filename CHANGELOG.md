@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.76.1
+
+### Patch Changes
+
+- The cf deploy runs the project's own cf by absolute path. Run from the temporary directory, `npx --no-install cf` found no install, so a deploy with generated secrets stopped before it listed them.
+
 ## 0.76.0
 
 ### Minor Changes
