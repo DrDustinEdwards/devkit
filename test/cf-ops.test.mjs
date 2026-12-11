@@ -76,6 +76,7 @@ test("a banner before the JSON is skipped, and no JSON is refused", () => {
 test("secret names, the bookmark and the database id come from the documented fields", () => {
   assert.deepEqual(secretNames({ items: [{ name: "A_KEY", type: "secret_text" }] }), ["A_KEY"]);
   assert.equal(bookmarkOf({ bookmark: "0000-abc" }), "0000-abc");
+  assert.equal(bookmarkOf({ result: { bookmark: "0000-abc", timestamp: "t" } }), "0000-abc");
   assert.equal(
     databaseId(
       {
