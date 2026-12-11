@@ -1,9 +1,9 @@
 name: rollback-drill-cf
 
 # THE WEEKLY ROLLBACK DRILL FOR THE cf DEPLOY (checklist F2): rollback-drill.yml again, for worker-deploy.yml with `cf: true` and the test
-# Worker drill-cf/, so the cf deploy, gate and rollback are proven on a test Worker rather than trusted from unit tests. Three jobs:
+# Worker drill/cf/, so the cf deploy, gate and rollback are proven on a test Worker rather than trusted from unit tests. Three jobs:
 #
-#   known good  deploys drill-cf/worker.mjs as devkit-rollback-drill-cf with DRILL_MODE good and a stand-in commit, and waits for
+#   known good  deploys drill/worker.mjs as devkit-rollback-drill-cf with DRILL_MODE good and a stand-in commit, and waits for
 #               /health to report it. This is the version a rollback must return to.
 #   planted     this commit's worker-deploy.yml ships the committed config (DRILL_MODE bad: every page answers 500) as this
 #               run's commit. Its live gate must refuse it and roll it back. `drill: true` keeps that refusal from failing
@@ -46,7 +46,7 @@ jobs:
       contents: read
     defaults:
       run:
-        working-directory: drill-cf
+        working-directory: drill/cf
     steps:
       - name: Harden the runner
         uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
@@ -86,7 +86,7 @@ jobs:
       verify-command: >-
         code=$(curl -sS --max-time 10 -o /dev/null -w '%{http_code}' https://devkit-rollback-drill-cf.dustin-edwards.workers.dev/) || exit 3;
         if [ "$code" = 200 ]; then echo "/ answered 200"; else echo "/ answered $code: refused"; exit 1; fi
-      working-directory: drill-cf
+      working-directory: drill/cf
       cf: true
       drill: true
     secrets:
@@ -103,7 +103,7 @@ jobs:
       contents: read
     defaults:
       run:
-        working-directory: drill-cf
+        working-directory: drill/cf
     steps:
       - name: Harden the runner
         uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0

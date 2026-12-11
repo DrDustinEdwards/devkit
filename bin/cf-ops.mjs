@@ -27,7 +27,7 @@ export function jsonOf(text) {
   return JSON.parse(text.slice(at));
 }
 
-/** Every object in a JSON value, outermost first. @param {unknown} v @returns {Record<string, unknown>[]} */
+/** Every object in a JSON value, outermost first. @param {unknown} v @returns {Generator<Record<string, unknown>>} */
 function* objects(v) {
   if (Array.isArray(v)) for (const x of v) yield* objects(x);
   else if (v && typeof v === "object") {
@@ -142,7 +142,7 @@ function refuse(message) {
   process.exit(1);
 }
 
-/** The version serving most traffic now, or "" when the Worker has no deployment yet. */
+/** The version serving most traffic now, or "" when the Worker has no deployment yet. @param {string} worker @param {NodeJS.ProcessEnv} env */
 function liveVersion(worker, env) {
   const r = cf(["workers", "deployments", "list", "--worker", worker], env);
   if (!r.ok) return { id: "", listed: false, json: null };
@@ -172,7 +172,7 @@ function setTraffic(worker, version, percent, previous, message, env) {
   );
 }
 
-/** Secrets the Worker needs that nobody has to know: a name it lacks is minted and goes up with the code. */
+/** Secrets the Worker needs that nobody has to know: a name it lacks is minted and goes up with the code. @param {string} worker @param {string[]} names @param {NodeJS.ProcessEnv} env */
 function generatedSecrets(worker, names, env) {
   if (!names.length) return { args: [], file: "" };
   const listed = cf(["workers", "secrets", "list", "--worker", worker], env);

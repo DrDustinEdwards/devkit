@@ -8,7 +8,7 @@ export default defineConfig({
     name: "devkit-rollback-drill-cf",
     compatibilityDate: "2026-10-01",
     compatibilityFlags: ["enable_request_signal"],
-    entrypoint: "./worker.mjs",
+    entrypoint: "../worker.mjs",
     workersDev: true,
     previewUrls: false,
     env: {
