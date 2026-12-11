@@ -12,7 +12,7 @@
 //   devkit-bootstrap --check                 fail if a package.json script runs a bare `wrangler types`, which hangs
 //
 // A cf project (a cloudflare.config.ts at the root) has no example to copy and no wrangler: `devkit-bootstrap` and
-// `--types-only` run `cf workers types`, which writes .cloudflare/types/index.d.ts offline, with stdin detached too.
+// `--types-only` run `cf workers types` (dropping a wrangler-only `--strict-vars`), which writes .cloudflare/types/index.d.ts offline, with stdin detached too.
 //
 // WRANGLER_ENTRY and CF_ENTRY stand a stub in for wrangler and cf (the tests).
 
@@ -75,7 +75,13 @@ function main() {
   if (existsSync(join(root, "cloudflare.config.ts"))) {
     const types = spawnSync(
       process.execPath,
-      [cfEntry(root), "workers", "types", ...(dash >= 0 ? argv.slice(dash + 1) : [])],
+      [
+        cfEntry(root),
+        "workers",
+        "types",
+        // cf has no `--strict-vars`: its text bindings are typed in cloudflare.config.ts (`bindings.text<string>`).
+        ...(dash >= 0 ? argv.slice(dash + 1) : []).filter((a) => !a.startsWith("--strict-vars")),
+      ],
       { cwd: root, stdio: ["ignore", "inherit", "inherit"] },
     );
     if (types.error) throw types.error;
