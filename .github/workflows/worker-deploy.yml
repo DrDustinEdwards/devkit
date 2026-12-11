@@ -341,7 +341,7 @@ jobs:
         run: |
           set -euo pipefail
           if [ "${CF:-false}" = "true" ]; then
-            CF_CMD="npx --no-install cf" exec node "$GITHUB_WORKSPACE/.devkit/bin/cf-ops.mjs" deploy
+            CF_CMD="$GITHUB_WORKSPACE/node_modules/.bin/cf" exec node "$GITHUB_WORKSPACE/.devkit/bin/cf-ops.mjs" deploy
           fi
           if ! [[ "$GRADUAL" =~ ^[0-9]+$ ]] || [ "$GRADUAL" -gt 99 ]; then
             echo "::error::gradual-percent is a whole number from 0 to 99, not ${GRADUAL}."
