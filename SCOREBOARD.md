@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-12 19:09 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-12 19:43 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -9,12 +9,12 @@ Newest run 2026-12-12 19:09 UTC. Filled only from the live checks and the verifi
 | Area | Package | dustinedwards.info | Germomics | julieedwards.info | Ind[ie] Gamers | TXASM | BSW | Foxhound | Foxing | Carrel | Enarratio | Capsomer | Prelum specimen | Capsid explorer | Capsid MCP | Foxhound admin MCP | Dustin Edwards admin MCP | Carrel MCP | Foxing admin MCP | Capsid Portal | Carrel Desk | Lines added | Lines removed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
 | 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
-| 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
+| 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
+| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
@@ -42,6 +42,11 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 - 🟡 Germomics: failed on 2026-12-06, after Verify security headers signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 TXASM: failed on 2026-12-08, after Verify security headers signed; needs a fresh verifier
+- ❌ Foxhound: site-runtime-security: 4 errors
+  - C8: https://foxhoundapp.com/ (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
+  - C8: https://foxhoundapp.com/pricing (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
+  - C8: https://foxhoundapp.com/site-runtime-security-ee4c8776-ce28-44ac-8047-48aed01ec428 (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
+  - C8: https://foxhoundapp.com/ (405) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
 ### 3. Sign-in and access
@@ -104,8 +109,7 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Enarratio: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Capsomer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ Prelum specimen: site-runtime-speed-static: 1 errors
-  - A3: https://prelum.dustinedwards.info/ desktop Lighthouse performance 77 (bar 100)
+- 🟡 Prelum specimen: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Capsid explorer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 
 ### 8. Running and recovery

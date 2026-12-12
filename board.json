@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12T19:09:05.683Z",
+ "as_of": "2026-12-12T19:43:08.948Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -344,12 +344,55 @@
      "clean_days": 40
     },
     "foxhound": {
-     "status": "complete",
-     "reason": "Complete apart from Dustin's steps (CAA, DNSSEC, HSTS preload, TLS 1.2 minimum: /mnt/project-files/area2-round3/dustin-steps.md). Re-run live 21 Nov 2026 22:55 UTC with site-runtime 0.173.5 (`node bin/site-runtime-security.mjs --origin https://foxhoundapp.com`): 0 errors. Live headers by `curl -sI https://foxhoundapp.com`: CSP frame-src lists the embed hosts (C16) and COEP is Report-Only (credentialless) on this content site, on purpose (I3).",
-     "evidence": [
-      "https://foxhoundapp.com/"
-     ],
-     "clean_days": 40
+     "status": "missing",
+     "reason": "site-runtime-security: 4 errors",
+     "findings": [
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-KPUZT4UiH83mfuN+oByX0g==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://foxhoundapp.com/ (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://foxhoundapp.com/pricing (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-YwaJL1QpNIkAlS8tWdkdVQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://foxhoundapp.com/pricing (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://foxhoundapp.com/site-runtime-security-ee4c8776-ce28-44ac-8047-48aed01ec428 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-oUhYlpwvN1dJy2KObLGc4A==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://foxhoundapp.com/site-runtime-security-ee4c8776-ce28-44ac-8047-48aed01ec428 (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-lWyFogNv2CeZYUPwp6o6KQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "warning",
+       "check": "C3",
+       "detail": "https://foxhoundapp.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-obL3SqAf3HjZKeEfW20MBA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://foxhoundapp.com/ (405) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com"
+      }
+     ]
     },
     "foxing": {
      "status": "complete",
@@ -1199,45 +1242,9 @@
      "clean_days": 4
     },
     "prelum": {
-     "status": "missing",
-     "reason": "site-runtime-speed-static: 1 errors",
-     "findings": [
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 24 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://prelum.dustinedwards.info/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "error",
-       "check": "A3",
-       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse performance 77 (bar 100)"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 23 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "D4",
-       "detail": "https://prelum.dustinedwards.info/ desktop Lighthouse unused-javascript: Est savings of 41 KiB"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://prelum.dustinedwards.info/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 6
     },
     "capsid": {
      "status": "partial",
