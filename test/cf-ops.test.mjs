@@ -22,7 +22,7 @@ import {
   bookmarkOf,
   cf,
   databaseId,
-  jsonOf,
+  parseCfJson,
   lastSingleVersion,
   readsProject,
   mostServed,
@@ -69,8 +69,8 @@ test("a rollback with no recorded version returns to the last single-version dep
 });
 
 test("a banner before the JSON is skipped, and no JSON is refused", () => {
-  assert.deepEqual(jsonOf('note\n[{"name":"X"}]'), [{ name: "X" }]);
-  assert.throws(() => jsonOf("nothing"));
+  assert.deepEqual(parseCfJson('note\n[{"name":"X"}]'), [{ name: "X" }]);
+  assert.throws(() => parseCfJson("nothing"));
 });
 
 test("secret names, the bookmark and the database id come from the documented fields", () => {

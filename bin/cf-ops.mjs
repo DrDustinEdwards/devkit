@@ -22,7 +22,7 @@ import { pathToFileURL } from "node:url";
 const UUID = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i;
 
 /** The first JSON value in a command's output, past any banner line. @param {string} text */
-export function jsonOf(text) {
+export function parseCfJson(text) {
   const at = text.search(/[[{]/);
   if (at === -1) throw new Error("no JSON in the output");
   return JSON.parse(text.slice(at));
@@ -98,7 +98,7 @@ export function databaseId(json, name) {
  */
 export function versionIn(text) {
   try {
-    for (const o of objects(jsonOf(text))) {
+    for (const o of objects(parseCfJson(text))) {
       const id = String(o.version_id ?? o.versionId ?? "");
       if (UUID.test(id)) return id;
     }
@@ -164,7 +164,7 @@ function refuse(message) {
 function liveVersion(worker, env) {
   const r = cf(["workers", "deployments", "list", "--worker", worker], env);
   if (!r.ok) return { id: "", listed: false, json: null };
-  const json = jsonOf(r.out);
+  const json = parseCfJson(r.out);
   return { id: mostServed(activeVersions(json)), listed: true, json };
 }
 
@@ -195,7 +195,7 @@ function generatedSecrets(worker, names, env) {
   if (!names.length) return { args: [], file: "" };
   const listed = cf(["workers", "secrets", "list", "--worker", worker], env);
   let have = new Set();
-  if (listed.ok) have = new Set(secretNames(jsonOf(listed.out)));
+  if (listed.ok) have = new Set(secretNames(parseCfJson(listed.out)));
   else if (!/10007|not found/i.test(listed.err + listed.out)) {
     refuse(`could not list the secrets of ${worker}, so none was minted and nothing was deployed.`);
   }
@@ -307,7 +307,7 @@ export function rollback(env = process.env) {
   let target = env.PREVIOUS_VERSION_ID ?? "";
   if (!target) {
     const r = cf(["workers", "deployments", "list", "--worker", worker], env);
-    target = r.ok ? lastSingleVersion(jsonOf(r.out)) : "";
+    target = r.ok ? lastSingleVersion(parseCfJson(r.out)) : "";
   }
   if (!target) refuse(`no earlier version of ${worker} to return to, so nothing was rolled back.`);
   const r = setTraffic(worker, target, 100, "", `live gate failed for ${env.GITHUB_SHA}`, env);
@@ -317,10 +317,10 @@ export function rollback(env = process.env) {
 /** @param {string} name @param {NodeJS.ProcessEnv} env */
 export function bookmark(name, env = process.env) {
   const listed = cf(["d1", "list", "--name", name], env);
-  const id = listed.ok ? databaseId(jsonOf(listed.out), name) : "";
+  const id = listed.ok ? databaseId(parseCfJson(listed.out), name) : "";
   if (!id) process.exit(1);
   const got = cf(["d1", "time-travel", "get-bookmark", id], env);
-  const mark = got.ok ? bookmarkOf(jsonOf(got.out)) : "";
+  const mark = got.ok ? bookmarkOf(parseCfJson(got.out)) : "";
   if (!mark) process.exit(1);
   console.log(
     JSON.stringify({
