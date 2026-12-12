@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-12 19:43 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-12 20:17 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -18,7 +18,7 @@ Newest run 2026-12-12 19:43 UTC. Filled only from the live checks and the verifi
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
-| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
+| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
 ## Why a cell is not complete
@@ -45,7 +45,7 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 - ❌ Foxhound: site-runtime-security: 4 errors
   - C8: https://foxhoundapp.com/ (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
   - C8: https://foxhoundapp.com/pricing (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
-  - C8: https://foxhoundapp.com/site-runtime-security-ee4c8776-ce28-44ac-8047-48aed01ec428 (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
+  - C8: https://foxhoundapp.com/site-runtime-security-31178b0d-fafe-41e1-928a-9d063f856777 (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
   - C8: https://foxhoundapp.com/ (405) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
@@ -160,8 +160,7 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 Foxhound: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Capsid explorer: Closed: the AI Search call is raced against an 8 s timeout and an upstream error goes to the log only, so the caller gets a fixed sentence. Still open: the gateway is attached only when the AI_GATEWAY_ID dashboard var is set, and whether it is set live cannot be checked from here.
-- ❌ Capsid MCP: site-runtime-ai-audit: 1 errors
-  - P3: https://mcp.dustinedwards.info/ops/mcp conformance server-stateless passed 24/25 (failing: sep-2575-server-no-log-without-loglevel)
+- 🟡 Capsid MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Dustin Edwards admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Carrel MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
