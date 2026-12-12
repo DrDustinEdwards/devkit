@@ -90,3 +90,26 @@ test("a cf project runs `cf workers types`, copies no example and never waits on
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test("a cloudflare.config.ts without cf installed leaves the install on wrangler", () => {
+  const dir = mkdtempSync(join(tmpdir(), "bootstrap-staged-"));
+  try {
+    const stub = join(dir, "stub.js");
+    writeFileSync(
+      stub,
+      'require("fs").writeFileSync("args.json", JSON.stringify(process.argv.slice(2)));\n',
+    );
+    writeFileSync(join(dir, "cloudflare.config.ts"), "export default {};");
+    writeFileSync(join(dir, "wrangler.jsonc.example"), "example");
+    const run = spawnSync(process.execPath, [BIN], {
+      cwd: dir,
+      env: { ...process.env, WRANGLER_ENTRY: stub, CF_ENTRY: "" },
+      encoding: "utf8",
+    });
+    assert.equal(run.status, 0, run.stderr);
+    assert.equal(readFileSync(join(dir, "wrangler.jsonc"), "utf8"), "example");
+    assert.deepEqual(JSON.parse(readFileSync(join(dir, "args.json"), "utf8")), ["types"]);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
