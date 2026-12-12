@@ -57,7 +57,7 @@ export function resultOf(
   const { errors, warnings, unmeasured, reason } = tally(findings);
   const ran = code === 0 || code === 1 || code === EXIT_UNMEASURED;
   const status = ran && errors ? "fail" : code === 0 && !unmeasured ? "pass" : "unmeasured";
-  const last = output.trim().split("\n").slice(-3).join(" ").slice(0, 300);
+  const last = output.trim().split("\n").slice(-3).join(" ").slice(-300);
   const tail = killed
     ? `could not run: ${killed}${last ? `: ${last}` : ""}`
     : code === 1 && !errors
