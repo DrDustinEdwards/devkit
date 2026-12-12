@@ -43,7 +43,7 @@ import { parseArgs } from "node:util";
 
 import { appendSummary, escapeAnnotation } from "./annotate.mjs";
 import { contractions, handOnly } from "./migration-scan.mjs";
-import { bookmarkOf, cf, databaseId, jsonOf } from "./cf-ops.mjs";
+import { bookmarkOf, cf, databaseId, parseCfJson } from "./cf-ops.mjs";
 import { isMain } from "../node/index.mjs";
 
 export { contractions, handOnly };
@@ -101,7 +101,7 @@ export function readPendingCf({ code, text }) {
   if (code !== 0) return { state: "unreadable", pending: [] };
   let rows;
   try {
-    rows = jsonOf(String(text));
+    rows = parseCfJson(String(text));
   } catch {
     return { state: "unreadable", pending: [] };
   }
@@ -339,7 +339,7 @@ function applyCf(/** @type {string} */ dir, /** @type {string} */ database) {
   const found = cf(["d1", "list", "--name", database], env);
   let id = "";
   try {
-    id = found.ok ? databaseId(jsonOf(found.out), database) : "";
+    id = found.ok ? databaseId(parseCfJson(found.out), database) : "";
   } catch {
     id = "";
   }
@@ -358,7 +358,7 @@ function applyCf(/** @type {string} */ dir, /** @type {string} */ database) {
     bookmark: () => {
       const r = cf(["d1", "time-travel", "get-bookmark", id], env);
       try {
-        return r.ok ? bookmarkOf(jsonOf(r.out)) : "";
+        return r.ok ? bookmarkOf(parseCfJson(r.out)) : "";
       } catch {
         return "";
       }
