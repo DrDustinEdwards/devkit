@@ -686,6 +686,8 @@ test("a Knip plugin's config, and what a config in code imports, is a change of 
   assert.equal(ok(["deferResolveEntry:site/gen/a.html", "deferResolveEntry:site/page.ts"]), true);
   assert.equal(ok(["deferResolveEntry:site/dead.ts"]), false);
   assert.equal(ok(["dependency:left-pad"]), false);
+  // A plugin's alias spells the checkout's depth, which the base's worktree does not share, so it is no new input.
+  assert.equal(ok(["alias:../../../*"]), true);
   // Dropping an entry makes Knip count more, so it is code; dropping a negation or anything else is a change of measure.
   const knip = (/** @type {string[]} */ entry, project = ["**/*.ts"], more = {}) =>
     JSON.stringify({ entry, project, ...more });

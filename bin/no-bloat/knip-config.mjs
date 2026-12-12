@@ -94,6 +94,9 @@ export function inputsNarrowed(config, before, now, filesBefore, filesNow, pageS
         input.slice(0, input.indexOf(":")),
         input.slice(input.indexOf(":") + 1),
       ];
+      // An alias is where a plugin maps a path from the config's folder to the filesystem root, so its text is the depth
+      // of the checkout (`../../*` here, `../../../*` in the base's worktree): it names no file Knip counts.
+      if (type === "alias") return false;
       if (!/entry/i.test(type) || /[*?{[(!$]/.test(spec)) return true;
       return [spec, posix.join(posix.dirname(config), spec)].some((p) =>
         files.has(posix.normalize(p)),
