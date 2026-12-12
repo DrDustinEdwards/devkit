@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.0
+
+### Major Changes
+
+- First stable release, 1.0.0. The public API is now stable: breaking changes from here on need a new major version. No code, token or class changes in this release.
+
+### Patch Changes
+
+- Rename cf-ops's `jsonOf` to `parseCfJson`, so the copies check no longer pairs it with site-runtime's unrelated `jsonOf`.
+- When a check crashes, the scoreboard now shows the last 300 characters of its output, not the first 300 of its last three lines. A crash's message is at the end, and a long report line hid it, so a truncated report read as "exit 1 with no ::error line" with nothing to go on.
+
 ## 0.76.4
 
 ### Patch Changes
