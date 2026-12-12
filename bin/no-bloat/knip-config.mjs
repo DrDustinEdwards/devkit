@@ -88,8 +88,12 @@ export function knipConfigInputs(debug) {
  * @param {string[]} filesBefore @param {string[]} filesNow @param {string[]} [pageScripts]
  */
 export function inputsNarrowed(config, before, now, filesBefore, filesNow, pageScripts = []) {
+  // A plugin maps a path from the config's folder to the filesystem root as an alias of only `../` steps and `*`, whose text
+  // is the depth of the checkout (`../../*` in the base's worktree, `../../../*` in the checkout). Its presence is read, its
+  // depth is not; an alias that names a path stays an input as written.
+  const depth = (/** @type {string} */ input) => input.replace(/^(alias:)(?:\.\.\/)+\*$/, "$1../*");
   const real = (/** @type {string[]} */ list, /** @type {Set<string>} */ files) =>
-    list.filter((input) => {
+    list.map(depth).filter((input) => {
       const [type, spec] = [
         input.slice(0, input.indexOf(":")),
         input.slice(input.indexOf(":") + 1),
