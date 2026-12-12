@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-12 21:18 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-12 22:44 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -45,7 +45,7 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 - ❌ Foxhound: site-runtime-security: 4 errors
   - C8: https://foxhoundapp.com/ (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
   - C8: https://foxhoundapp.com/pricing (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
-  - C8: https://foxhoundapp.com/site-runtime-security-494e1482-1197-4a07-839e-269adb938332 (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
+  - C8: https://foxhoundapp.com/site-runtime-security-34068ff9-5e91-48dd-880d-ed0e423b4e3a (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
   - C8: https://foxhoundapp.com/ (405) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
@@ -161,7 +161,7 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 - 🟡 Foxhound: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Capsid explorer: Closed: the AI Search call is raced against an 8 s timeout and an upstream error goes to the log only, so the caller gets a fixed sentence. Still open: the gateway is attached only when the AI_GATEWAY_ID dashboard var is set, and whether it is set live cannot be checked from here.
 - ❌ Capsid MCP: site-runtime-ai-audit: 1 errors
-  - P3: https://mcp.dustinedwards.info/ops/mcp conformance server-stateless passed 24/25 (failing: sep-2575-server-no-log-without-loglevel)
+  - P3: https://mcp.dustinedwards.info/ops/mcp conformance server-stateless passed 24/25 (failing: sep-2575-http-server-no-independent-requests-on-stream)
 - 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Dustin Edwards admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Carrel MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
