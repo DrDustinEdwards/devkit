@@ -11,8 +11,9 @@
 //   devkit-bootstrap --types-only            wrangler types alone (a typecheck script)
 //   devkit-bootstrap --check                 fail if a package.json script runs a bare `wrangler types`, which hangs
 //
-// A cf project (a cloudflare.config.ts at the root) has no example to copy and no wrangler: `devkit-bootstrap` and
+// A cf project (a cloudflare.config.ts at the root and cf installed) has no example to copy and no wrangler: `devkit-bootstrap` and
 // `--types-only` run `cf workers types` (dropping a wrangler-only `--strict-vars`), which writes .cloudflare/types/index.d.ts offline, with stdin detached too.
+// A cloudflare.config.ts without cf installed is a config staged ahead of the move, so the install stays on wrangler.
 //
 // WRANGLER_ENTRY and CF_ENTRY stand a stub in for wrangler and cf (the tests).
 
@@ -57,6 +58,17 @@ function cfEntry(/** @type {string} */ root) {
   return join(dirname(pkgPath), typeof bin === "string" ? bin : bin.cf);
 }
 
+/** Whether the project has installed cf: the config file alone does not move it off wrangler. */
+function hasCf(/** @type {string} */ root) {
+  if (process.env.CF_ENTRY) return true;
+  try {
+    createRequire(join(root, "package.json")).resolve("cf/package.json");
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 function main() {
   const root = process.cwd();
   const argv = process.argv.slice(2);
@@ -72,7 +84,7 @@ function main() {
     process.exit(bare.length ? 1 : 0);
   }
 
-  if (existsSync(join(root, "cloudflare.config.ts"))) {
+  if (existsSync(join(root, "cloudflare.config.ts")) && hasCf(root)) {
     const types = spawnSync(
       process.execPath,
       [
