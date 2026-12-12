@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-12 22:44 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-12 23:18 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -45,7 +45,7 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 - ❌ Foxhound: site-runtime-security: 4 errors
   - C8: https://foxhoundapp.com/ (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
   - C8: https://foxhoundapp.com/pricing (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
-  - C8: https://foxhoundapp.com/site-runtime-security-34068ff9-5e91-48dd-880d-ed0e423b4e3a (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
+  - C8: https://foxhoundapp.com/site-runtime-security-66b96c3b-1ccf-4a04-b1f6-29127806b7c6 (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
   - C8: https://foxhoundapp.com/ (405) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
