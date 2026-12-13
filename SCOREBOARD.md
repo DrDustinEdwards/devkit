@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-12 23:18 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-13 10:10 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -9,16 +9,16 @@ Newest run 2026-12-12 23:18 UTC. Filled only from the live checks and the verifi
 | Area | Package | dustinedwards.info | Germomics | julieedwards.info | Ind[ie] Gamers | TXASM | BSW | Foxhound | Foxing | Carrel | Enarratio | Capsomer | Prelum specimen | Capsid explorer | Capsid MCP | Foxhound admin MCP | Dustin Edwards admin MCP | Carrel MCP | Foxing admin MCP | Capsid Portal | Carrel Desk | Lines added | Lines removed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
 | 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
-| 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
+| 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
 | 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
-| 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
+| 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | · | · | · | · | · | ❌ | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
-| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
+| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
 ## Why a cell is not complete
@@ -42,11 +42,7 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 - 🟡 Germomics: failed on 2026-12-06, after Verify security headers signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 TXASM: failed on 2026-12-08, after Verify security headers signed; needs a fresh verifier
-- ❌ Foxhound: site-runtime-security: 4 errors
-  - C8: https://foxhoundapp.com/ (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
-  - C8: https://foxhoundapp.com/pricing (200) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
-  - C8: https://foxhoundapp.com/site-runtime-security-66b96c3b-1ccf-4a04-b1f6-29127806b7c6 (404) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
-  - C8: https://foxhoundapp.com/ (405) form-action, when set, is 'self' or 'none' (and the declared formTargets): got 'self' https://checkout.stripe.com https://connect.stripe.com https://marketplace.stripe.com https://dashboard.stripe.com
+- 🟡 Foxhound: failed on 2026-12-12, after Verify security headers signed; needs a fresh verifier
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 
 ### 3. Sign-in and access
@@ -120,11 +116,13 @@ Builder: Complete shared running and recovery. Verifier: Verify backups, repo se
 - 🟡 dustinedwards.info: failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Germomics: failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❌ TXASM: ops-audit: 1 errors
+  - H4: https://txasm.org/health serves 4b0aee6828b25484c4e82b4023c2e58f311e2e38, not the branch head e1351a7aaee17238ad9dc99fd2b582f3dfb08e2e (https://github.com/DrDustinEdwards/txasm/commit/e1351a7aaee17238ad9dc99fd2b582f3dfb08e2e), committed 112 minutes ago
 - 🟡 BSW: failed on 2026-12-06, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxing: failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
-- 🟡 Capsid MCP: failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❌ Capsid MCP: ops-audit: 1 errors
+  - H5: https://mcp.dustinedwards.info/health no check on /health probes PORTAL_PAGES (service), declared in https://github.com/DrDustinEdwards/capsid/blob/master/wrangler.jsonc.example; probe each, or name it in .ops-audit.json's unprobed with the reason
 - 🟡 Dustin Edwards admin MCP: failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Carrel MCP: failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxing admin MCP: failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
@@ -160,8 +158,7 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 Foxhound: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Capsid explorer: Closed: the AI Search call is raced against an 8 s timeout and an upstream error goes to the log only, so the caller gets a fixed sentence. Still open: the gateway is attached only when the AI_GATEWAY_ID dashboard var is set, and whether it is set live cannot be checked from here.
-- ❌ Capsid MCP: site-runtime-ai-audit: 1 errors
-  - P3: https://mcp.dustinedwards.info/ops/mcp conformance server-stateless passed 24/25 (failing: sep-2575-http-server-no-independent-requests-on-stream)
+- 🟡 Capsid MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Dustin Edwards admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Carrel MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
