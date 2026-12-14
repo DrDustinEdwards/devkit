@@ -66,7 +66,7 @@ jobs:
         working-directory: pkg
         run: for f in .nvmrc .node-version; do if [ -f "$f" ]; then echo "file=pkg/$f" >> "$GITHUB_OUTPUT"; exit 0; fi; done; echo "file=" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: ${{ steps.node.outputs.file }}
           node-version: ${{ steps.node.outputs.file == '' && 'lts/*' || '' }}
@@ -139,7 +139,7 @@ jobs:
         working-directory: consumer
         run: for f in .nvmrc .node-version; do if [ -f "$f" ]; then echo "file=consumer/$f" >> "$GITHUB_OUTPUT"; exit 0; fi; done; echo "file=" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: ${{ steps.node.outputs.file }}
           node-version: ${{ steps.node.outputs.file == '' && 'lts/*' || '' }}
