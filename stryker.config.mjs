@@ -17,7 +17,7 @@ import { isMain } from "./node/is-main.mjs";
  * @type {Readonly<Record<string, number>>}
  */
 export const BARS = {
-  "bin/bootstrap": 47,
+  "bin/bootstrap": 91,
   "bin/check-trailers": 70,
   "bin/conformance": 51,
   "bin/shared": 72,
