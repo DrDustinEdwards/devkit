@@ -190,6 +190,11 @@
       "allowedVersions": "<26.0.0"
     },
     {
+      "description": "@modelcontextprotocol/server is held below 2.5.0. agents peers it at exactly 2.4.0 (agents 0.36.3, the newest release, peerOptional 2.4.0), so a server 2.5.0 PR beside agents cannot install: npm ci fails because the lockfile cannot hold both (carrel #793, dustinedwards-info #1229, txasm #728, 2026-12-15). Lift the ceiling when an agents release peers server 2.5.0.",
+      "matchPackageNames": ["@modelcontextprotocol/server"],
+      "allowedVersions": "<2.5.0"
+    },
+    {
       "description": "katex never automerges, at any update type, and is held below 0.17.0. The floor above already refuses it; this rule states it rather than leaving it implied, because the reason is specific and outlives the floor: app/styles/katex.generated.css and the twenty woff2 faces under app/fonts/katex/ are committed and byte-compared by check:content against a fresh derivation from the installed package, so a bump that does not run build:katex in the same PR is red by construction. The version ceiling is rehype-katex 7's peer range.",
       "matchPackageNames": ["katex"],
       "automerge": false,
