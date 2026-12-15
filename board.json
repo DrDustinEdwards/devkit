@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T02:53:09.673Z",
+ "as_of": "2026-12-15T16:03:56.130Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -1603,15 +1603,12 @@
      "clean_days": 22
     },
     "enarratio": {
-     "status": "unmeasured",
-     "reason": "chart-audit could not measure: G: https://enarratio.dustinedwards.info/shadcn could not measure: the browser could not open it: page.evaluate: Target page, context or browser has been closed; could not run: timed out after 20 minutes: ::notice title=G::https://enarratio.dustinedwards.info/shadcn could not measure: the browser could not open it: page.evaluate: Target page, context or browser has been closed prelum-chart-audit: 7 pages on https://enarratio.dustinedwards.info, 286 charts on 6 of them; G 1.",
-     "findings": [
-      {
-       "severity": "unmeasured",
-       "check": "G",
-       "detail": "https://enarratio.dustinedwards.info/shadcn could not measure: the browser could not open it: page.evaluate: Target page, context or browser has been closed"
-      }
-     ]
+     "status": "complete",
+     "reason": "prelum-chart-audit (devkit live run --areas 10, by hand, 22 Nov 2026): full crawl, light and dark, 0 errors, 0 warnings. Focused chart points checked in Chromium on /data/cholera-soho-1854, /astro, /numbers/ and /cv: no focused point has another element on top, and the focus ring and tooltip show.",
+     "evidence": [
+      "https://enarratio.dustinedwards.info/"
+     ],
+     "clean_days": 22
     },
     "capsomer": {
      "status": "complete",
@@ -1658,75 +1655,9 @@
      "reason": "no check for a worker"
     },
     "capsid-portal": {
-     "status": "missing",
-     "reason": "chart-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Open handoffs\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"How many threads started each day?\" (bar): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Recent threads\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "D5",
-       "detail": "https://portal.dustinedwards.info/demos/ at 1280 px, charts shift the page by 0.011 (layout shift); largest 0.011, tbody +7 px in \"Open handoffs\" at 4118 ms"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/agents \"Live agents\" (table+sparkline): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/agents?tab=claims \"Live agents\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Backup runs, last 14 days\" (timeline): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Daily\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Weekly\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Monthly\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample-b\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): the finding sentence is hidden from sight"
-      }
-     ]
+     "status": "partial",
+     "reason": "could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
+     "clean_days": 8
     },
     "carrel-desk": {
      "status": "complete",

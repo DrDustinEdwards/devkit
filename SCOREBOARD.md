@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-15 02:53 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-15 16:03 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -17,7 +17,7 @@ Newest run 2026-12-15 02:53 UTC. Filled only from the live checks and the verifi
 | 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
-| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ❔ | ✅ | ✅ | ✅ | · | · | · | · | · | ❌ | ✅ | +33215 | −9539 |
+| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
 
@@ -148,9 +148,7 @@ Builder: Complete shared charts. Verifier: Verify backups, repo settings and rem
 
 - ❌ Package: no verifier has checked the package
 - 🟡 dustinedwards.info: failed on 2026-12-05, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
-- ❔ Enarratio: chart-audit could not measure: G: https://enarratio.dustinedwards.info/shadcn could not measure: the browser could not open it: page.evaluate: Target page, context or browser has been closed; could not run: timed out after 20 minutes: ::notice title=G::https://enarratio.dustinedwards.info/shadcn could not measure: the browser could not open it: page.evaluate: Target page, context or browser has been closed prelum-chart-audit: 7 pages on https://enarratio.dustinedwards.info, 286 charts on 6 of them; G 1.
-- ❌ Capsid Portal: chart-audit: 1 errors
-  - D5: https://portal.dustinedwards.info/demos/ at 1280 px, charts shift the page by 0.011 (layout shift); largest 0.011, tbody +7 px in "Open handoffs" at 4118 ms
+- 🟡 Capsid Portal: could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 
 ### 11. AI and MCP
 
