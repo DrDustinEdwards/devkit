@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-16 03:04 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-16 03:39 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -146,7 +146,7 @@ Builder: Complete shared charts. Verifier: Verify backups, repo settings and rem
 - ❌ Package: no verifier has checked the package
 - 🟡 dustinedwards.info: failed on 2026-12-05, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - ❌ Capsid Portal: chart-audit: 1 errors
-  - D5: https://portal.dustinedwards.info/demos/ at 1280 px, charts shift the page by 0.011 (layout shift); largest 0.011, tbody +7 px in "Open handoffs" at 4051 ms
+  - D5: https://portal.dustinedwards.info/demos/ at 1280 px, charts shift the page by 0.011 (layout shift); largest 0.011, tbody +7 px in "Open handoffs" at 3681 ms
 
 ### 11. AI and MCP
 
