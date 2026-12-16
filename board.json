@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T06:53:53.110Z",
+ "as_of": "2026-12-16T18:02:25.316Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -166,120 +166,9 @@
      "clean_days": 8
     },
     "txasm": {
-     "status": "missing",
-     "reason": "prelum-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "link-redirect",
-       "detail": "https://txasm.org/history links to https://txasm.org/history/a-brief-history-of-the-texas-branch-1974, which redirects to /archives/a-brief-history-of-the-texas-branch-1974"
-      },
-      {
-       "severity": "warning",
-       "check": "h1-missing",
-       "detail": "https://txasm.org/meetings/spring-2019/abstracts/bf92e218-2636-46c9-bf2a-44d43387aaa7 no <h1>, so the page has no top heading"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2024/abstracts/fix-r3b-f24-ugp18 \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2024/abstracts/fix-r3b-f24-ugp18 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2018/abstracts/7f06b027-3871-4ad3-a106-f4482b5741f5 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2018/abstracts/078e2d71-96c6-48f0-b74a-c7e31937a83c the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2017/abstracts/aef1cc88-7806-4991-88d2-9d4258c61ad5 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2017/abstracts/50321f43-77ce-4076-a7e1-e14ef0a083a7 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb the same description is on 2 pages"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
+     "clean_days": 4
     },
     "bsw": {
      "status": "n/a",
@@ -1374,9 +1263,15 @@
      "clean_days": 7
     },
     "germomics": {
-     "status": "partial",
-     "reason": "failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 11
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://germomics.com/health serves 50a91f38420f67355dbff3b4f6500cb7f4c90cb4, not the branch head a1caf9db4908794cd760140d8369137dbde46bc1 (https://github.com/DrDustinEdwards/germomics/commit/a1caf9db4908794cd760140d8369137dbde46bc1), committed 130 minutes ago"
+      }
+     ]
     },
     "julieedwards-info": {
      "status": "complete",
@@ -1388,9 +1283,15 @@
      "clean_days": 23
     },
     "indgamers": {
-     "status": "partial",
-     "reason": "checks pass; no verifier yet",
-     "clean_days": 7
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "H4",
+       "detail": "https://indgamers.com/health serves cb527412dd7e9bb9db1e54b3866b1052fcd1ba51, not the branch head 727ecf30312a7c31083d1a8097fa65d9735e3d1c (https://github.com/DrDustinEdwards/indgamers/commit/727ecf30312a7c31083d1a8097fa65d9735e3d1c), committed 135 minutes ago"
+      }
+     ]
     },
     "txasm": {
      "status": "missing",
@@ -1399,7 +1300,7 @@
       {
        "severity": "error",
        "check": "B1",
-       "detail": "https://txasm.org/health the newest complete backup is 27.4 hours old, not under 26"
+       "detail": "https://txasm.org/health the newest complete backup is 37.9 hours old, not under 26"
       },
       {
        "severity": "warning",
