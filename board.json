@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T03:39:15.429Z",
+ "as_of": "2026-12-16T06:53:53.110Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -166,9 +166,120 @@
      "clean_days": 8
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 4
+     "status": "missing",
+     "reason": "prelum-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "link-redirect",
+       "detail": "https://txasm.org/history links to https://txasm.org/history/a-brief-history-of-the-texas-branch-1974, which redirects to /archives/a-brief-history-of-the-texas-branch-1974"
+      },
+      {
+       "severity": "warning",
+       "check": "h1-missing",
+       "detail": "https://txasm.org/meetings/spring-2019/abstracts/bf92e218-2636-46c9-bf2a-44d43387aaa7 no <h1>, so the page has no top heading"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/fix-r3b-f24-ugp18 \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/fix-r3b-f24-ugp18 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/7f06b027-3871-4ad3-a106-f4482b5741f5 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/078e2d71-96c6-48f0-b74a-c7e31937a83c the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2017/abstracts/aef1cc88-7806-4991-88d2-9d4258c61ad5 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2017/abstracts/50321f43-77ce-4076-a7e1-e14ef0a083a7 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb the same description is on 2 pages"
+      }
+     ]
     },
     "bsw": {
      "status": "n/a",
@@ -1282,9 +1393,20 @@
      "clean_days": 7
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 4
+     "status": "missing",
+     "reason": "ops-audit: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://txasm.org/health the newest complete backup is 27.4 hours old, not under 26"
+      },
+      {
+       "severity": "warning",
+       "check": "C2",
+       "detail": "https://txasm.org/health the cron check is warn: backup failed"
+      }
+     ]
     },
     "bsw": {
      "status": "partial",
@@ -1409,9 +1531,15 @@
      "clean_days": 23
     },
     "indgamers": {
-     "status": "partial",
-     "reason": "checks pass; no verifier yet",
-     "clean_days": 8
+     "status": "missing",
+     "reason": "devkit-a11y: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "L3",
+       "detail": "https://indgamers.com/subscribe scrolls sideways at 320 px: scrollWidth 337, widest `input#_R_5vj5_-control` reaches 337 px"
+      }
+     ]
     },
     "txasm": {
      "status": "complete",
@@ -1639,75 +1767,9 @@
      "reason": "no check for a worker"
     },
     "capsid-portal": {
-     "status": "missing",
-     "reason": "chart-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Open handoffs\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"How many threads started each day?\" (bar): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/ \"Recent threads\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "error",
-       "check": "D5",
-       "detail": "https://portal.dustinedwards.info/demos/ at 1280 px, charts shift the page by 0.011 (layout shift); largest 0.011, tbody +7 px in \"Open handoffs\" at 3681 ms"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/agents \"Live agents\" (table+sparkline): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/agents?tab=claims \"Live agents\" (table): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Backup runs, last 14 days\" (timeline): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Daily\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Weekly\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=backups \"Monthly\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/health?tab=ci \"sample-b\" (heat-strip): the finding sentence is hidden from sight"
-      },
-      {
-       "severity": "warning",
-       "check": "B18",
-       "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): the finding sentence is hidden from sight"
-      }
-     ]
+     "status": "partial",
+     "reason": "could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
+     "clean_days": 9
     },
     "carrel-desk": {
      "status": "complete",
