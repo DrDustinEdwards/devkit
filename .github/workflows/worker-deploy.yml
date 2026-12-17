@@ -104,6 +104,11 @@ on:
         required: false
         type: number
         default: 0
+      cf-force:
+        description: With cf, pass --force to `cf deploy`, which uploads over remote changes made in the dashboard instead of stopping on them. Off by default; set it for one run after declaring those changes in cloudflare.config.ts, since forcing replaces them.
+        required: false
+        type: boolean
+        default: false
       gradual-minutes:
         description: With gradual-percent, the longest the new version serves its share of real traffic before the verify command runs (0 to 25). The wait ends sooner, at the first read that shows it served MIN_REQUESTS, enough to compare error rates.
         required: false
@@ -336,6 +341,7 @@ jobs:
           GRADUAL: ${{ steps.rollout.outputs.percent }}
           GENERATED_SECRETS: ${{ inputs.generated-secrets }}
           CF: ${{ inputs.cf }}
+          CF_FORCE: ${{ inputs.cf-force }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
