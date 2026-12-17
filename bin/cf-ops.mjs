@@ -234,8 +234,10 @@ export function deploy(env = process.env) {
   try {
     const live = liveVersion(worker, env);
     const common = ["--prebuilt", "--mode", "production", "--message", sha, ...secrets.args];
+    // cf stops on remote changes made in the dashboard; CF_FORCE (the cf-force input) uploads over them for one run.
+    const force = env.CF_FORCE === "true" ? ["--force"] : [];
     if (gradual === 0) {
-      const r = cf(["deploy", ...common], env);
+      const r = cf(["deploy", ...common, ...force], env);
       if (!r.ok) process.exit(1);
       // The version this deploy replaced is where a refusal returns to; a first deploy has none.
       if (live.id) output("previous-version-id", live.id, env);

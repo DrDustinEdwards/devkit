@@ -197,6 +197,11 @@ test("gradual-percent 0 deploys the built output and records the version it repl
     assert.equal(r.status, 0, r.stderr);
     assert.ok(r.calls.includes("deploy --prebuilt --mode production --message abc1234"));
     assert.match(r.output, new RegExp(`previous-version-id=${A}`));
+    // cf-force adds --force to the one deploy that must upload over dashboard changes.
+    const forced = run(dir, "deploy", { GRADUAL: "0", CF_FORCE: "true" });
+    assert.ok(
+      forced.calls.includes("deploy --prebuilt --mode production --message abc1234 --force"),
+    );
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
