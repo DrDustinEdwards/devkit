@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+### Patch Changes
+
+- worker-deploy takes a `cf-force` input (off by default) that passes `--force` to `cf deploy`, for the one run after a dashboard change is declared in cloudflare.config.ts.
+
 ## 1.0.1
 
 ### Patch Changes
