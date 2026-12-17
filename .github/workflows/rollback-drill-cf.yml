@@ -122,7 +122,12 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -euo pipefail
-          live=$(curl -sS --max-time 10 "$ORIGIN/health" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{process.stdout.write(String(JSON.parse(s).sha))}catch{process.stdout.write("unreadable")}})')
+          # A rollback reaches every edge a little after the gate writes it (2026-12-17: /health still answered the planted commit 29 seconds on), so wait for it as the known good job waits for its deploy.
+          for _ in $(seq 1 40); do
+            live=$(curl -sS --max-time 10 "$ORIGIN/health" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{process.stdout.write(String(JSON.parse(s).sha))}catch{process.stdout.write("unreadable")}})')
+            [ "$live" = "$GOOD_SHA" ] && break
+            sleep 3
+          done
           # From the runner temp folder: run in drill/cf, cf would load its cloudflare.config.ts, which this job has not installed.
           (cd "$RUNNER_TEMP" && npx --yes "cf@${CF_VERSION}" workers deployments list --worker "$WORKER") > "$RUNNER_TEMP/deployments.json"
           # The newest deployment and the one before it, by creation time, with the message each was made with.
