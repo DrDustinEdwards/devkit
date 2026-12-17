@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T04:15:08.316Z",
+ "as_of": "2026-12-17T06:01:15.469Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -1277,15 +1277,9 @@
      "clean_days": 24
     },
     "indgamers": {
-     "status": "missing",
-     "reason": "ops-audit: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "H4",
-       "detail": "https://indgamers.com/health serves cb527412dd7e9bb9db1e54b3866b1052fcd1ba51, not the branch head c25a2341aed2df61e2ad1c2241931bd76f4f6d53 (https://github.com/DrDustinEdwards/indgamers/commit/c25a2341aed2df61e2ad1c2241931bd76f4f6d53), committed 240 minutes ago"
-      }
-     ]
+     "status": "partial",
+     "reason": "checks pass; no verifier yet",
+     "clean_days": 1
     },
     "txasm": {
      "status": "partial",
