@@ -189,9 +189,13 @@ jobs:
           done
           run_all before "$RUNNER_TEMP/before.txt"
           broke=0
+          # A consumer's lockfile can hold a peer conflict that only a fresh resolve shows (a sibling package's release waiting on this
+          # one's). When the tree already fails to resolve without the candidate, that conflict is not the candidate's: install it past peers.
           for manifest in $MANIFESTS; do
             dir="$(dirname "$manifest")"
-            if own "$dir"; then (cd "$dir" && npm install --no-save --ignore-scripts "$tarball") || installed=0; else npm install --no-save --ignore-scripts -w "$dir" "$tarball" || installed=0; fi
+            peers=""
+            if own "$dir"; then (cd "$dir" && npm install --no-save --ignore-scripts --dry-run > /dev/null 2>&1) || peers="--legacy-peer-deps"; else npm install --no-save --ignore-scripts --dry-run -w "$dir" > /dev/null 2>&1 || peers="--legacy-peer-deps"; fi
+            if own "$dir"; then (cd "$dir" && npm install --no-save --ignore-scripts $peers "$tarball") || installed=0; else npm install --no-save --ignore-scripts $peers -w "$dir" "$tarball" || installed=0; fi
             if [ "${installed:-1}" = 0 ]; then
               broke=1
               installed=1
