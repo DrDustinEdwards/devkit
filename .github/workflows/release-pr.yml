@@ -197,12 +197,18 @@ jobs:
           # warning. Only an install that fails for the candidate alone fails the release.
           # A bare `npm install` trusts the lockfile and never re-resolves, so the baseline installs the package at the spec
           # the consumer already pins it by: the same re-resolve as the candidate's, with the candidate left out.
+          # One npm install for every use below, in the consumer's own manifest or as a workspace of the root.
+          add() {
+            local dir="$1"
+            shift
+            if own "$dir"; then (cd "$dir" && npm install --no-save --ignore-scripts "$@"); else npm install --no-save --ignore-scripts -w "$dir" "$@"; fi
+          }
           resolves() {
             local name spec
             name="$(tar -xzOf "$tarball" package/package.json | jq -r .name)"
             spec="$(jq -r --arg n "$name" '(.dependencies[$n] // .devDependencies[$n] // empty)' "$1/package.json")"
             [ -n "$spec" ] || return 0
-            if own "$1"; then (cd "$1" && npm install --dry-run --no-save --ignore-scripts "$name@$spec"); else npm install --dry-run --no-save --ignore-scripts -w "$1" "$name@$spec"; fi
+            add "$1" --dry-run "$name@$spec"
           }
           overlay() {
             local name target d="$PWD/$1"
@@ -215,7 +221,7 @@ jobs:
           broke=0
           for manifest in $MANIFESTS; do
             dir="$(dirname "$manifest")"
-            if own "$dir"; then (cd "$dir" && npm install --no-save --ignore-scripts "$tarball") && continue; else npm install --no-save --ignore-scripts -w "$dir" "$tarball" && continue; fi
+            add "$dir" "$tarball" && continue
             if ! resolves "$dir" > /dev/null 2>&1 && overlay "$dir"; then
               echo "::warning::${CONSUMER}: no install resolves in $dir at its own pins (npm ERESOLVE even at its pinned ${PACKAGE}), so ${PACKAGE} ${VERSION} was laid over the installed package instead of installed."
             else
