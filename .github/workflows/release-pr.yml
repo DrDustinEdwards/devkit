@@ -192,10 +192,18 @@ jobs:
           # own pins already hold (its lockfile passes `npm ci`, which trusts the lock) fails there whatever the candidate
           # is: capsid pinned Capsomer 1.3.0 and Prelum 1.0.0, whose enarratio peers stop at ^0.17, then took enarratio
           # 0.18.0, and no release could install in it, the releases that fix the peers included. So when the install
-          # fails, the same install with nothing added is tried: if that fails too, the consumer cannot take any install
+          # fails, the same install at the version it is pinned at is tried: if that fails too, the consumer cannot take any install
           # and the candidate is laid over the installed package instead (what the tarball holds, no resolving), with a
           # warning. Only an install that fails for the candidate alone fails the release.
-          resolves() { if own "$1"; then (cd "$1" && npm install --dry-run --no-save --ignore-scripts "${@:2}"); else npm install --dry-run --no-save --ignore-scripts -w "$1" "${@:2}"; fi; }
+          # A bare `npm install` trusts the lockfile and never re-resolves, so the baseline installs the package at the spec
+          # the consumer already pins it by: the same re-resolve as the candidate's, with the candidate left out.
+          resolves() {
+            local name spec
+            name="$(tar -xzOf "$tarball" package/package.json | jq -r .name)"
+            spec="$(jq -r --arg n "$name" '(.dependencies[$n] // .devDependencies[$n] // empty)' "$1/package.json")"
+            [ -n "$spec" ] || return 0
+            if own "$1"; then (cd "$1" && npm install --dry-run --no-save --ignore-scripts "$name@$spec"); else npm install --dry-run --no-save --ignore-scripts -w "$1" "$name@$spec"; fi
+          }
           overlay() {
             local name target d="$PWD/$1"
             name="$(tar -xzOf "$tarball" package/package.json | jq -r .name)"
@@ -209,7 +217,7 @@ jobs:
             dir="$(dirname "$manifest")"
             if own "$dir"; then (cd "$dir" && npm install --no-save --ignore-scripts "$tarball") && continue; else npm install --no-save --ignore-scripts -w "$dir" "$tarball" && continue; fi
             if ! resolves "$dir" > /dev/null 2>&1 && overlay "$dir"; then
-              echo "::warning::${CONSUMER}: no install resolves in $dir at its own pins (npm ERESOLVE with nothing added), so ${PACKAGE} ${VERSION} was laid over the installed package instead of installed."
+              echo "::warning::${CONSUMER}: no install resolves in $dir at its own pins (npm ERESOLVE even at its pinned ${PACKAGE}), so ${PACKAGE} ${VERSION} was laid over the installed package instead of installed."
             else
               broke=1
               echo "::error::${CONSUMER}: ${PACKAGE} ${VERSION} does not install in $dir, so its scripts cannot run against it."
