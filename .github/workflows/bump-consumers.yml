@@ -87,6 +87,10 @@ jobs:
             const dryRun = process.env.DRY_RUN === "true";
             const UNTICKED = "- [ ] <!-- manual job -->";
             const TICKED = "- [x] <!-- manual job -->";
+            // Mend answers a tick within minutes and unticks the box when its run finishes. A box still ticked after this
+            // long never started a run (2026-12-19: five repositories stayed ticked 26 hours, so every later release saw
+            // "already requested" and skipped them), and only an unticked-then-ticked edit starts one.
+            const STALE_MS = 30 * 60 * 1000;
 
             // A manifest that cannot be read is a failure, never a skip: it could be the one that makes the repository a
             // consumer. The contents API returns no content for a file over 1 MB; the blob API reads those (to 100 MB).
@@ -144,8 +148,17 @@ jobs:
                   failed += 1;
                   outcome = "no Dependency Dashboard: Renovate is not active here (add the repository to the Renovate app's access, or merge its onboarding PR)";
                   core.error(`${repo.name}: ${outcome}`);
-                } else if (dashboard.body?.includes(TICKED)) {
+                } else if (dashboard.body?.includes(TICKED) && !(Date.now() - Date.parse(dashboard.updated_at) > STALE_MS)) {
                   outcome = `run already requested (#${dashboard.number})`;
+                } else if (dashboard.body?.includes(TICKED)) {
+                  if (dryRun) {
+                    outcome = `would tick #${dashboard.number} again: its box has stood ticked since ${dashboard.updated_at}`;
+                  } else {
+                    const body = dashboard.body.replace(TICKED, UNTICKED);
+                    await github.rest.issues.update({ owner, repo: repo.name, issue_number: dashboard.number, body });
+                    await github.rest.issues.update({ owner, repo: repo.name, issue_number: dashboard.number, body: dashboard.body });
+                    outcome = `run requested again (#${dashboard.number}): the box had stood ticked since ${dashboard.updated_at}`;
+                  }
                 } else if (!dashboard.body?.includes(UNTICKED)) {
                   failed += 1;
                   outcome = `dashboard #${dashboard.number} has no manual-run checkbox`;
