@@ -153,7 +153,8 @@ test("a box that has stood ticked for an hour is unticked and ticked again, and 
   const files = {
     "package.json": { dependencies: { capsomer: "github:DrDustinEdwards/capsomer#v0.5.0" } },
   };
-  const ago = (/** @type {number} */ minutes) => new Date(Date.now() - minutes * 60_000).toISOString();
+  const ago = (/** @type {number} */ minutes) =>
+    new Date(Date.now() - minutes * 60_000).toISOString();
   const { updates, log } = await run({
     capsomer: { files: { "package.json": { name: "capsomer" } } },
     stale: { files, issues: [{ ...dashboard(3), body: ticked, updated_at: ago(60) }] },
@@ -166,7 +167,9 @@ test("a box that has stood ticked for an hour is unticked and ticked again, and 
       ["stale", ticked],
     ],
   );
-  assert.ok(log.info.some((line) => line.startsWith("fresh") && line.includes("already requested")));
+  assert.ok(
+    log.info.some((line) => line.startsWith("fresh") && line.includes("already requested")),
+  );
   assert.ok(log.info.some((line) => line.startsWith("stale") && line.includes("requested again")));
 });
 
