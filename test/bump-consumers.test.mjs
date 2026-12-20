@@ -148,6 +148,31 @@ test("a consumer by github: reference, at any depth, gets its manual-run box tic
   assert.equal(log.failed, null);
 });
 
+test("a box that has stood ticked for an hour is unticked and ticked again, and a fresh tick is left alone", async () => {
+  const ticked = UNTICKED.replace("- [ ] <!-- manual job -->", "- [x] <!-- manual job -->");
+  const files = {
+    "package.json": { dependencies: { capsomer: "github:DrDustinEdwards/capsomer#v0.5.0" } },
+  };
+  const ago = (/** @type {number} */ minutes) =>
+    new Date(Date.now() - minutes * 60_000).toISOString();
+  const { updates, log } = await run({
+    capsomer: { files: { "package.json": { name: "capsomer" } } },
+    stale: { files, issues: [{ ...dashboard(3), body: ticked, updated_at: ago(60) }] },
+    fresh: { files, issues: [{ ...dashboard(4), body: ticked, updated_at: ago(5) }] },
+  });
+  assert.deepEqual(
+    updates.map((u) => [u.repo, u.body]),
+    [
+      ["stale", UNTICKED],
+      ["stale", ticked],
+    ],
+  );
+  assert.ok(
+    log.info.some((line) => line.startsWith("fresh") && line.includes("already requested")),
+  );
+  assert.ok(log.info.some((line) => line.startsWith("stale") && line.includes("requested again")));
+});
+
 test("git+https and sha pins count, and so does the npm name for a package that is also on npm", async () => {
   const { updates } = await run(
     {
