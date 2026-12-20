@@ -156,6 +156,8 @@ jobs:
                   } else {
                     const body = dashboard.body.replace(TICKED, UNTICKED);
                     await github.rest.issues.update({ owner, repo: repo.name, issue_number: dashboard.number, body });
+                    // Measured 2026-12-20: with three seconds between the edits Mend started a run within two minutes.
+                    await new Promise((resolve) => setTimeout(resolve, 3000));
                     await github.rest.issues.update({ owner, repo: repo.name, issue_number: dashboard.number, body: dashboard.body });
                     outcome = `run requested again (#${dashboard.number}): the box had stood ticked since ${dashboard.updated_at}`;
                   }
