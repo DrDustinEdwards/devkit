@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-20 04:16 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-20 06:21 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -11,7 +11,7 @@ Newest run 2026-12-20 04:16 UTC. Filled only from the live checks and the verifi
 | 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
 | 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
-| 4. Writing and rendering | ✅ | ❌ | ❌ | 🟡 | 🟡 | ❌ | ✅ | ❌ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
+| 4. Writing and rendering | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
 | 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
@@ -56,30 +56,12 @@ Builder: Complete shared sign-in and access. Verifier: Re-sign partial devkit ar
 
 Builder: Complete shared writing and rendering. Verifier: Fresh verifier: re-sign of areas 1, 4 and 9.
 
-- ❌ dustinedwards.info: prelum-content: 61 errors
-  - writing-render-version: https://dustinedwards.info/about stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://dustinedwards.info/research stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://dustinedwards.info/research/retroviruses stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://dustinedwards.info/research/retroviruses/human stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://dustinedwards.info/research/retroviruses/avian stored HTML from render version 28; the pipeline is at 29
-- ❌ Germomics: prelum-content: 16 errors
-  - writing-render-version: https://germomics.com/about stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://germomics.com/about stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://germomics.com/about/dustin-edwards stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://germomics.com/terms stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://germomics.com/contact stored HTML from render version 28; the pipeline is at 29
+- 🟡 dustinedwards.info: failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
+- 🟡 Germomics: failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
 - 🟡 julieedwards.info: prelum-content v0.63.7 (run by hand, 21 Nov 2026): 2 pages, 0 errors, 0 warnings. The repository is not readable from this session; an earlier note says the site has its own section grammar rather than Prelum, and nothing here refutes it.
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- ❌ TXASM: prelum-content: 3 errors
-  - writing-render-version: https://txasm.org/registration stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://txasm.org/award-nominations stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://txasm.org/sponsorship stored HTML from render version 28; the pipeline is at 29
-- ❌ Foxhound: prelum-content: 43 errors
-  - writing-render-version: https://foxhoundapp.com/blog/look-up-a-stripe-decline-code stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://foxhoundapp.com/blog/dunning-emails-for-each-decline-category stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://foxhoundapp.com/blog/answer-a-stripe-subscription-canceled-dispute stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://foxhoundapp.com/blog/fix-a-confusing-stripe-statement-descriptor stored HTML from render version 28; the pipeline is at 29
-  - writing-render-version: https://foxhoundapp.com/blog/stripe-billing-descriptor stored HTML from render version 28; the pipeline is at 29
+- 🟡 TXASM: failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
+- 🟡 Foxhound: failed on 2026-11-24, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
 - 🟡 Enarratio: prelum-content v0.63.7 (run by hand, 21 Nov 2026): 140 pages, 0 errors, 0 warnings. The repository is not readable from this session, so use of Prelum and the absence of a second renderer are not proven.
 - 🟡 Capsomer: prelum-content v0.63.7 (run by hand, 21 Nov 2026): 200 pages, 0 errors, 0 warnings, but the showcase still renders its doc pages with its own renderer (site/markdown.ts, which uses Prelum only for slugify), so there is a second renderer; it also pins Prelum v0.63.3, behind v0.63.7.
 - 🟡 Prelum specimen: failed on 2026-12-18, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
