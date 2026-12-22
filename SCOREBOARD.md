@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-21 16:25 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-22 10:43 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -105,10 +105,8 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Foxhound: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Foxing: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ Enarratio: site-runtime-speed-static: 3 errors
-  - B1: https://enarratio.dustinedwards.info/ not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW
-  - B1: https://enarratio.dustinedwards.info/shadcn not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW
-  - B1: https://enarratio.dustinedwards.info/radix not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW
+- ❌ Enarratio: site-runtime-speed-static: 1 errors
+  - B1: https://enarratio.dustinedwards.info/material not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW
 - 🟡 Capsomer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Prelum specimen: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Capsid explorer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
