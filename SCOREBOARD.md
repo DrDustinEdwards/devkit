@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-22 10:43 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-22 14:58 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -8,7 +8,7 @@ Newest run 2026-12-22 10:43 UTC. Filled only from the live checks and the verifi
 
 | Area | Package | dustinedwards.info | Germomics | julieedwards.info | Ind[ie] Gamers | TXASM | BSW | Foxhound | Foxing | Carrel | Enarratio | Capsomer | Prelum specimen | Capsid explorer | Capsid MCP | Foxhound admin MCP | Dustin Edwards admin MCP | Carrel MCP | Foxing admin MCP | Capsid Portal | Carrel Desk | Lines added | Lines removed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
-| 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
+| 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | ❔ | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +18963 | −960 |
 | 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | +6996 | −3129 |
@@ -16,7 +16,7 @@ Newest run 2026-12-22 10:43 UTC. Filled only from the live checks and the verifi
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | +30007 | −3470 |
 | 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | +28958 | −2924 |
-| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | +7063 | −801 |
+| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | ❔ | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | +3950 | −382 |
@@ -29,7 +29,7 @@ Builder: Share SEO and other key site code. Verifier: Fresh verifier: re-sign of
 
 - 🟡 dustinedwards.info: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (563 pages). Gap: 27 of 204 sitemap URLs have no lastmod (contact, colophon, features and every /systems page).
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
+- ❔ TXASM: prelum-audit could not measure: fetch-failed: https://txasm.org/meetings/spring-2017/abstracts/6dfb0888-1748-4f96-865a-47dfb92bc9cf could not measure: no answer (fetch failed), so the page was not audited
 - 🟡 Enarratio: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (140 pages) and all 8 sitemap URLs carry lastmod. Gap: 140 of 140 pages have no &lt;meta name="text-scale" content="scale"&gt; (a prelum-audit warning).
 - 🟡 Capsomer: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (210 pages) and all 209 sitemap URLs carry lastmod. Gap: the title "Icons · Capsomer" is on two pages (/components/icons/ and /icons/), a prelum-audit warning.
 - 🟡 Prelum specimen: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (7 pages). Gap, minor: /accessibility is in the sitemap with no lastmod (1 of 2 URLs).
@@ -106,7 +106,7 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Foxing: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - ❌ Enarratio: site-runtime-speed-static: 1 errors
-  - B1: https://enarratio.dustinedwards.info/material not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW
+  - B1: https://enarratio.dustinedwards.info/capsomer not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo IAD then IAD
 - 🟡 Capsomer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Prelum specimen: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Capsid explorer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
@@ -139,7 +139,7 @@ Builder: Complete accessibility and Capsomer components. Verifier: Fresh verifie
 - 🟡 Foxing: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer.
 - 🟡 Enarratio: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 9 pages, 0 errors, 1 warning: on /astro a focused chart point is covered by another element.
 - 🟡 Capsomer: could not be measured on 2026-12-09, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
-- 🟡 Capsid explorer: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: on /numbers/ a focused chart point is covered by another element on 3 Tab stops.
+- ❔ Capsid explorer: devkit-a11y could not measure: L1: https://capsid.dustinedwards.info/tools/capsid_start_session/ could not measure: the page could not be scanned: page.goto: Timeout 45000ms exceeded.
 - Not checked, the MCP servers' consent pages: each renders only for a registered OAuth client mid-sign-in, so a stranger's scan cannot reach it
 
 ### 10. Charts

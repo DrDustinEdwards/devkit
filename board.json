@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22T10:43:00.903Z",
+ "as_of": "2026-12-22T14:58:05.149Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -166,9 +166,115 @@
      "clean_days": 14
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 10
+     "status": "unmeasured",
+     "reason": "prelum-audit could not measure: fetch-failed: https://txasm.org/meetings/spring-2017/abstracts/6dfb0888-1748-4f96-865a-47dfb92bc9cf could not measure: no answer (fetch failed), so the page was not audited",
+     "findings": [
+      {
+       "severity": "unmeasured",
+       "check": "fetch-failed",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/6dfb0888-1748-4f96-865a-47dfb92bc9cf could not measure: no answer (fetch failed), so the page was not audited"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/fix-r3b-f24-ugp18 \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/fix-r3b-f24-ugp18 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/7f06b027-3871-4ad3-a106-f4482b5741f5 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/078e2d71-96c6-48f0-b74a-c7e31937a83c the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2017/abstracts/aef1cc88-7806-4991-88d2-9d4258c61ad5 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2017/abstracts/50321f43-77ce-4076-a7e1-e14ef0a083a7 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb the same description is on 2 pages"
+      }
+     ]
     },
     "bsw": {
      "status": "n/a",
@@ -1175,7 +1281,12 @@
       {
        "severity": "error",
        "check": "B1",
-       "detail": "https://enarratio.dustinedwards.info/material not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW"
+       "detail": "https://enarratio.dustinedwards.info/capsomer not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo IAD then IAD"
+      },
+      {
+       "severity": "warning",
+       "check": "A3",
+       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse performance 93 (bar 95)"
       },
       {
        "severity": "warning",
@@ -1488,13 +1599,15 @@
      "clean_days": 29
     },
     "capsid": {
-     "status": "partial",
-     "reason": "devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: on /numbers/ a focused chart point is covered by another element on 3 Tab stops.",
-     "evidence": [
-      "https://capsid.dustinedwards.info/",
-      "https://capsid.dustinedwards.info/numbers/"
-     ],
-     "clean_days": 29
+     "status": "unmeasured",
+     "reason": "devkit-a11y could not measure: L1: https://capsid.dustinedwards.info/tools/capsid_start_session/ could not measure: the page could not be scanned: page.goto: Timeout 45000ms exceeded.",
+     "findings": [
+      {
+       "severity": "unmeasured",
+       "check": "L1",
+       "detail": "https://capsid.dustinedwards.info/tools/capsid_start_session/ could not measure: the page could not be scanned: page.goto: Timeout 45000ms exceeded."
+      }
+     ]
     },
     "capsid-mcp": {
      "status": "n/a",
