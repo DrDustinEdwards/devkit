@@ -6,8 +6,7 @@ import { bindings, defineConfig } from "cf/config";
 export default defineConfig({
   worker: {
     name: "devkit-rollback-drill-cf",
-    compatibilityDate: "2026-10-01",
-    compatibilityFlags: ["enable_request_signal"],
+    compatibilityDate: "2026-12-22",
     entrypoint: "../worker.mjs",
     workersDev: true,
     previewUrls: false,
