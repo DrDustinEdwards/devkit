@@ -89,7 +89,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `mermaidConfig`, `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 1.2.0 (DrDustinEdwards/site-runtime)
+## site-runtime 1.3.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `PERMISSIONS_POLICY_UNRECOGNIZED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -206,7 +206,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./newsletter-drizzle`: `drizzleSubscriberStore`, `unsubscribeFlow`
 - bins: `site-runtime-access-drift`, `site-runtime-ai-audit`, `site-runtime-headers`, `site-runtime-images`, `site-runtime-security`, `site-runtime-session-check`, `site-runtime-sign-in`, `site-runtime-speed`
 
-## site-api 1.0.0 (DrDustinEdwards/site-api)
+## site-api 1.1.0 (DrDustinEdwards/site-api)
 
 - `.`: `PACKAGE_VERSION`, `PREFIX`, `Capabilities`, `Meta`, `ErrorCode`, `ErrorBody`, `HASHED`, `schemaHash`, `MIN_KEY_LENGTH`, `isSiteApiRequest`, `insidePrefix`, `createSiteApi`, `PAGE_ACTIONS`, `hears`, `hookError`, `runHooks`, `indexNowHook`, `MEDIA_VERSION_PATTERN`, `mediaVersion`, `mediaRev`, `answerWrite`, `toArrayBuffer`, `SUGGEST_MODEL`, `SUGGEST_FEATURE`, `readSuggestion`, `mediaSuggester`, `previewDocument`, `placeholderAndColor`, `fileNameFor`, `REENCODED`, `prepareUpload`, `mediaLibrary`, `textMediaInUse`, `textMediaLibrary`, `webmentionHook`, `addressRefusal`, `guardedFetch`, `outboundRefusal`, `publicAddress`, `resolveRefusal`, `OutboundRefusal`, `altRefusal`, `checkUpload`, `imageRights`, `kindOf`, `orientationOf`, `transformFocus`, `turnsSize`, `d1MediaStore`, `MEDIA_LIBRARY_RIGHTS_SQL`, `MEDIA_LIBRARY_SQL`, `siteApiStep`, `standardSiteApi`, `POST_FIELDS`, `SEARCH_FIELDS`, `Actor`, `ActorName`, `ChangeId`, `ContentId`, `SiteInfo`, `SortDir`, `Version`, `ROUTES`, `tombstoneResponse`, `gonePath`, `tombstoned`, `HOOK_BACKOFF_MINUTES`, `PREVIEW_LINK_PATH`, `TRASH_DAYS`, `MAINTENANCE_BATCH_LIMIT`, `readEmbedded`, `duplicateKey`, `stripMetadata`, `PICTURE_RESIZE`, `PICTURE_TYPES`, `datedKey`, `extensionFor`, `pictureLimits`
 - `./admin`: `runPostsIntent`, `readMentionsQuery`, `loadMentions`, `runMentionsIntent`, `summary`, `liveSaveWarning`, `loadPosts`, `loadScheduledUpdate`, `readPostQuery`, `loadMedia`, `loadMediaChanges`, `readMediaQuery`, `runMediaIntent`
