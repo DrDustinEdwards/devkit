@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22T14:58:05.149Z",
+ "as_of": "2026-12-23T14:37:16.531Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -136,7 +136,7 @@
       "https://dustinedwards.info/sitemap.xml",
       "https://dustinedwards.info/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "germomics": {
      "status": "complete",
@@ -147,7 +147,7 @@
       "https://germomics.com/sitemap.xml",
       "https://germomics.com/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "julieedwards-info": {
      "status": "complete",
@@ -158,123 +158,17 @@
       "https://julieedwards.info/sitemap.xml",
       "https://julieedwards.info/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
-     "status": "unmeasured",
-     "reason": "prelum-audit could not measure: fetch-failed: https://txasm.org/meetings/spring-2017/abstracts/6dfb0888-1748-4f96-865a-47dfb92bc9cf could not measure: no answer (fetch failed), so the page was not audited",
-     "findings": [
-      {
-       "severity": "unmeasured",
-       "check": "fetch-failed",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/6dfb0888-1748-4f96-865a-47dfb92bc9cf could not measure: no answer (fetch failed), so the page was not audited"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2024/abstracts/fix-r3b-f24-ugp18 \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "title-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2024/abstracts/fix-r3b-f24-ugp18 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2018/abstracts/7f06b027-3871-4ad3-a106-f4482b5741f5 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2018/abstracts/078e2d71-96c6-48f0-b74a-c7e31937a83c the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2017/abstracts/aef1cc88-7806-4991-88d2-9d4258c61ad5 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/fall-2017/abstracts/50321f43-77ce-4076-a7e1-e14ef0a083a7 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf the same description is on 2 pages"
-      },
-      {
-       "severity": "warning",
-       "check": "description-duplicate",
-       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb the same description is on 2 pages"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "bsw": {
      "status": "n/a",
@@ -289,7 +183,7 @@
       "https://foxhoundapp.com/sitemap.xml",
       "https://foxhoundapp.com/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "foxing": {
      "status": "complete",
@@ -300,7 +194,7 @@
       "https://foxing.app/sitemap.xml",
       "https://foxing.app/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "carrel": {
      "status": "complete",
@@ -311,7 +205,7 @@
       "https://carrel.dustinedwards.info/sitemap.xml",
       "https://carrel.dustinedwards.info/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "enarratio": {
      "status": "partial",
@@ -322,7 +216,7 @@
       "https://enarratio.dustinedwards.info/sitemap.xml",
       "https://enarratio.dustinedwards.info/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsomer": {
      "status": "partial",
@@ -333,7 +227,7 @@
       "https://capsomer.dustinedwards.info/sitemap.xml",
       "https://capsomer.dustinedwards.info/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "prelum": {
      "status": "partial",
@@ -344,7 +238,7 @@
       "https://prelum.dustinedwards.info/sitemap.xml",
       "https://prelum.dustinedwards.info/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsid": {
      "status": "partial",
@@ -355,7 +249,7 @@
       "https://capsid.dustinedwards.info/sitemap.xml",
       "https://capsid.dustinedwards.info/index.md"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -416,12 +310,12 @@
      "evidence": [
       "https://dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-06, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "julieedwards-info": {
      "status": "complete",
@@ -429,17 +323,17 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-12-08, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 10
+     "clean_days": 11
     },
     "bsw": {
      "status": "complete",
@@ -447,12 +341,12 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-12-12, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 9
+     "clean_days": 10
     },
     "foxing": {
      "status": "complete",
@@ -460,7 +354,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "carrel": {
      "status": "complete",
@@ -468,7 +362,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "enarratio": {
      "status": "complete",
@@ -476,7 +370,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "capsomer": {
      "status": "complete",
@@ -484,7 +378,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 43
+     "clean_days": 44
     },
     "prelum": {
      "status": "complete",
@@ -492,7 +386,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "capsid": {
      "status": "complete",
@@ -500,7 +394,7 @@
      "evidence": [
       "https://capsid.dustinedwards.info/"
      ],
-     "clean_days": 48
+     "clean_days": 49
     },
     "capsid-mcp": {
      "status": "complete",
@@ -508,7 +402,7 @@
      "evidence": [
       "https://mcp.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -516,7 +410,7 @@
      "evidence": [
       "https://admin-mcp.foxhoundapp.com/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -524,7 +418,7 @@
      "evidence": [
       "https://admin-mcp.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "carrel-mcp": {
      "status": "complete",
@@ -532,7 +426,7 @@
      "evidence": [
       "https://carrel-mcp.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "foxing-mcp": {
      "status": "complete",
@@ -540,7 +434,7 @@
      "evidence": [
       "https://admin-mcp.foxing.app/"
      ],
-     "clean_days": 48
+     "clean_days": 49
     },
     "capsid-portal": {
      "status": "complete",
@@ -549,12 +443,12 @@
       "https://portal.dustinedwards.info/",
       "https://mcp.dustinedwards.info/reports/signed-in-security.json"
      ],
-     "clean_days": 48
+     "clean_days": 49
     },
     "carrel-desk": {
      "status": "partial",
      "reason": "failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 26
+     "clean_days": 27
     }
    }
   },
@@ -590,7 +484,7 @@
       "https://dustinedwards.info/lab-bench",
       "https://dustinedwards.info/admin"
      ],
-     "clean_days": 44
+     "clean_days": 45
     },
     "germomics": {
      "status": "complete",
@@ -599,7 +493,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/routes/admin.tsx#L56",
       "https://germomics.com/admin"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "julieedwards-info": {
      "status": "n/a",
@@ -612,7 +506,7 @@
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-12-08, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 11
+     "clean_days": 12
     },
     "bsw": {
      "status": "n/a",
@@ -627,7 +521,7 @@
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/app/routes/oauth/authorize.tsx",
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/app/routes/health.ts"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "foxing": {
      "status": "complete",
@@ -638,7 +532,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/test/security-notice.integration.test.ts#L81",
       "https://foxing.app/login"
      ],
-     "clean_days": 48
+     "clean_days": 49
     },
     "carrel": {
      "status": "n/a",
@@ -664,7 +558,7 @@
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/portal-auth.ts#L318",
       "https://portal.dustinedwards.info/health"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "capsid-mcp": {
      "status": "complete",
@@ -673,7 +567,7 @@
       "https://mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/index.ts"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -682,7 +576,7 @@
       "https://admin-mcp.foxhoundapp.com/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/mcp/src/index.ts"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -691,7 +585,7 @@
       "https://admin-mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/mcp"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "carrel-mcp": {
      "status": "complete",
@@ -700,7 +594,7 @@
       "https://carrel-mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/app/lib/mcp/door.ts"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "foxing-mcp": {
      "status": "complete",
@@ -709,7 +603,7 @@
       "https://admin-mcp.foxing.app/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/mcp/src/index.ts"
      ],
-     "clean_days": 48
+     "clean_days": 49
     },
     "capsid-portal": {
      "status": "complete",
@@ -718,7 +612,7 @@
       "https://portal.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/portal-auth.ts#L63"
      ],
-     "clean_days": 48
+     "clean_days": 49
     },
     "carrel-desk": {
      "status": "complete",
@@ -728,7 +622,7 @@
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/workers/gate.ts#L50",
       "https://desk.dustinedwards.info/"
      ],
-     "clean_days": 48
+     "clean_days": 49
     }
    }
   },
@@ -757,12 +651,12 @@
     "dustinedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "julieedwards-info": {
      "status": "partial",
@@ -770,17 +664,17 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "bsw": {
      "status": "complete",
@@ -788,12 +682,12 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/cookie-policy"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-24, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 3
+     "clean_days": 4
     },
     "foxing": {
      "status": "complete",
@@ -802,7 +696,7 @@
       "https://foxing.app/books",
       "https://github.com/DrDustinEdwards/foxing/blob/main/apps/web/package.json"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "carrel": {
      "status": "complete",
@@ -811,7 +705,7 @@
       "https://carrel.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/carrel/blob/main/package.json"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "enarratio": {
      "status": "partial",
@@ -819,7 +713,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsomer": {
      "status": "partial",
@@ -828,12 +722,12 @@
       "https://github.com/DrDustinEdwards/capsomer/blob/main/site/markdown.ts",
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "prelum": {
      "status": "partial",
      "reason": "failed on 2026-12-18, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 4
+     "clean_days": 5
     },
     "capsid": {
      "status": "complete",
@@ -842,7 +736,7 @@
       "https://capsid.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/capsid/blob/main/explorer/package.json"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -910,7 +804,7 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/editor/publish.server.ts",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 28
+     "clean_days": 29
     },
     "germomics": {
      "status": "complete",
@@ -923,7 +817,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/routes/admin.content.$key.tsx",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 28
+     "clean_days": 29
     },
     "julieedwards-info": {
      "status": "partial",
@@ -936,12 +830,12 @@
       "https://julieedwards.info/api/carrel/v1/meta",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 36
+     "clean_days": 37
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "partial",
@@ -953,7 +847,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/site-meta.ts",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 36
+     "clean_days": 37
     },
     "bsw": {
      "status": "n/a",
@@ -973,7 +867,7 @@
       "https://foxhoundapp.com/api/carrel/v1/meta",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 28
+     "clean_days": 29
     },
     "foxing": {
      "status": "complete",
@@ -986,7 +880,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/packages/core/src/repositories/admin-journal.ts#L357",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 28
+     "clean_days": 29
     },
     "carrel": {
      "status": "n/a",
@@ -1075,22 +969,22 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/media/images.mjs#L15-L19",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/content/pipeline.mjs#L244"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-02, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 7
+     "clean_days": 8
     },
     "julieedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-12-06, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "partial",
@@ -1100,7 +994,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/routes/admin.documents.tsx#L226-L256",
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/carrel/render.server.ts#L64"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "bsw": {
      "status": "partial",
@@ -1109,7 +1003,7 @@
       "https://bsw.dustin-edwards.workers.dev/",
       "https://bsw.dustin-edwards.workers.dev/sitemap.xml"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "foxhound": {
      "status": "partial",
@@ -1118,7 +1012,7 @@
       "https://foxhoundapp.com/og/default",
       "https://foxhoundapp.com/blog/stripe-billing-descriptor"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "foxing": {
      "status": "partial",
@@ -1129,7 +1023,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/app/lib/journal-images.server.ts#L76-L120",
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/package.json#L22"
      ],
-     "clean_days": 32
+     "clean_days": 33
     },
     "carrel": {
      "status": "complete",
@@ -1138,7 +1032,7 @@
       "https://carrel.dustinedwards.info/",
       "https://carrel.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "enarratio": {
      "status": "complete",
@@ -1147,7 +1041,7 @@
       "https://enarratio.dustinedwards.info/",
       "https://enarratio.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 45
+     "clean_days": 46
     },
     "capsomer": {
      "status": "complete",
@@ -1156,7 +1050,7 @@
       "https://capsomer.dustinedwards.info/",
       "https://capsomer.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 43
+     "clean_days": 44
     },
     "prelum": {
      "status": "complete",
@@ -1165,7 +1059,7 @@
       "https://prelum.dustinedwards.info/",
       "https://prelum.dustinedwards.info/share-card.png"
      ],
-     "clean_days": 48
+     "clean_days": 49
     },
     "capsid": {
      "status": "complete",
@@ -1174,7 +1068,7 @@
       "https://capsid.dustinedwards.info/",
       "https://capsid.dustinedwards.info/assets/og-card.png"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1232,47 +1126,134 @@
     "dustinedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "julieedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 10
+     "clean_days": 11
     },
     "bsw": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 16
+     "clean_days": 17
     },
     "foxhound": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 14
+     "status": "missing",
+     "reason": "site-runtime-speed: 1 errors",
+     "findings": [
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://foxhoundapp.com/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://foxhoundapp.com/ desktop Lighthouse performance 92 (bar 100)"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://foxhoundapp.com/ desktop: no Chrome field data for this page yet"
+      }
+     ]
     },
     "foxing": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 14
+     "status": "missing",
+     "reason": "site-runtime-speed: 12 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/writers not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/writers no ETag or Last-Modified, so a repeat visit downloads the page again"
+      },
+      {
+       "severity": "error",
+       "check": "E2",
+       "detail": "https://foxing.app/writers a public page sent no-store, which keeps it out of the back/forward cache"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/clubs not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/clubs no ETag or Last-Modified, so a repeat visit downloads the page again"
+      },
+      {
+       "severity": "error",
+       "check": "E2",
+       "detail": "https://foxing.app/clubs a public page sent no-store, which keeps it out of the back/forward cache"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y no ETag or Last-Modified, so a repeat visit downloads the page again"
+      },
+      {
+       "severity": "error",
+       "check": "E2",
+       "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y a public page sent no-store, which keeps it out of the back/forward cache"
+      },
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://foxing.app/clubs/chapter-one-6cwc_b not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW"
+      },
+      {
+       "severity": "error",
+       "check": "B7",
+       "detail": "https://foxing.app/clubs/chapter-one-6cwc_b no ETag or Last-Modified, so a repeat visit downloads the page again"
+      },
+      {
+       "severity": "error",
+       "check": "E2",
+       "detail": "https://foxing.app/clubs/chapter-one-6cwc_b a public page sent no-store, which keeps it out of the back/forward cache"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://foxing.app/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://foxing.app/ desktop: no Chrome field data for this page yet"
+      }
+     ]
     },
     "carrel": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 15
+     "clean_days": 16
     },
     "enarratio": {
      "status": "missing",
@@ -1281,12 +1262,7 @@
       {
        "severity": "error",
        "check": "B1",
-       "detail": "https://enarratio.dustinedwards.info/capsomer not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo IAD then IAD"
-      },
-      {
-       "severity": "warning",
-       "check": "A3",
-       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse performance 93 (bar 95)"
+       "detail": "https://enarratio.dustinedwards.info/ not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW"
       },
       {
        "severity": "warning",
@@ -1311,19 +1287,30 @@
      ]
     },
     "capsomer": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 13
+     "status": "unmeasured",
+     "reason": "site-runtime-speed-static could not measure: A3: https://capsomer.dustinedwards.info/ could not measure: desktop: PageSpeed Insights answered 400, so A1, A3, D2, D3, D4 and D6 were not measured",
+     "findings": [
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://capsomer.dustinedwards.info/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "unmeasured",
+       "check": "A3",
+       "detail": "https://capsomer.dustinedwards.info/ could not measure: desktop: PageSpeed Insights answered 400, so A1, A3, D2, D3, D4 and D6 were not measured"
+      }
+     ]
     },
     "prelum": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 15
+     "clean_days": 16
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1380,12 +1367,12 @@
     "dustinedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 6
+     "clean_days": 7
     },
     "julieedwards-info": {
      "status": "complete",
@@ -1394,32 +1381,32 @@
       "https://julieedwards.info/health",
       "https://github.com/DrDustinEdwards/julieedwards-info/actions/runs/45023650785"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 6
+     "clean_days": 7
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 4
+     "clean_days": 5
     },
     "bsw": {
      "status": "partial",
      "reason": "failed on 2026-12-06, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 24
+     "clean_days": 25
     },
     "foxing": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "carrel": {
      "status": "n/a",
@@ -1444,7 +1431,7 @@
     "capsid-mcp": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -1452,22 +1439,22 @@
      "evidence": [
       "https://admin-mcp.foxhoundapp.com/health"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "dustinedwards-mcp": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "carrel-mcp": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "foxing-mcp": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "capsid-portal": {
      "status": "n/a",
@@ -1509,7 +1496,7 @@
      "evidence": [
       "https://dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "germomics": {
      "status": "partial",
@@ -1518,7 +1505,7 @@
       "https://germomics.com/",
       "https://germomics.com/data/cholera-soho-1854"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "julieedwards-info": {
      "status": "complete",
@@ -1526,12 +1513,12 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 3
+     "clean_days": 4
     },
     "txasm": {
      "status": "complete",
@@ -1542,7 +1529,7 @@
       "https://txasm.dustin-edwards.workers.dev/awardees",
       "https://txasm.dustin-edwards.workers.dev/no-such-page-devkit-a11y"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "bsw": {
      "status": "partial",
@@ -1550,7 +1537,7 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "foxhound": {
      "status": "complete",
@@ -1558,7 +1545,7 @@
      "evidence": [
       "https://foxhoundapp.com/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "foxing": {
      "status": "partial",
@@ -1566,7 +1553,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "carrel": {
      "status": "complete",
@@ -1574,7 +1561,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "enarratio": {
      "status": "partial",
@@ -1583,12 +1570,12 @@
       "https://enarratio.dustinedwards.info/",
       "https://enarratio.dustinedwards.info/astro"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsomer": {
      "status": "partial",
      "reason": "could not be measured on 2026-12-09, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 11
+     "clean_days": 12
     },
     "prelum": {
      "status": "complete",
@@ -1596,18 +1583,12 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsid": {
-     "status": "unmeasured",
-     "reason": "devkit-a11y could not measure: L1: https://capsid.dustinedwards.info/tools/capsid_start_session/ could not measure: the page could not be scanned: page.goto: Timeout 45000ms exceeded.",
-     "findings": [
-      {
-       "severity": "unmeasured",
-       "check": "L1",
-       "detail": "https://capsid.dustinedwards.info/tools/capsid_start_session/ could not measure: the page could not be scanned: page.goto: Timeout 45000ms exceeded."
-      }
-     ]
+     "status": "partial",
+     "reason": "could not be measured on 2026-12-22, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1658,7 +1639,7 @@
     "dustinedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-12-05, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "germomics": {
      "status": "complete",
@@ -1666,7 +1647,7 @@
      "evidence": [
       "https://germomics.com/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "julieedwards-info": {
      "status": "n/a",
@@ -1690,7 +1671,7 @@
      "evidence": [
       "https://foxhoundapp.com/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "foxing": {
      "status": "complete",
@@ -1698,7 +1679,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "carrel": {
      "status": "complete",
@@ -1706,7 +1687,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "enarratio": {
      "status": "complete",
@@ -1714,7 +1695,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsomer": {
      "status": "complete",
@@ -1722,7 +1703,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "prelum": {
      "status": "complete",
@@ -1730,7 +1711,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsid": {
      "status": "complete",
@@ -1738,7 +1719,7 @@
      "evidence": [
       "https://capsid.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1763,7 +1744,7 @@
     "capsid-portal": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 15
+     "clean_days": 16
     },
     "carrel-desk": {
      "status": "complete",
@@ -1771,7 +1752,7 @@
      "evidence": [
       "https://desk.dustinedwards.info/"
      ],
-     "clean_days": 29
+     "clean_days": 30
     }
    }
   },
@@ -1807,7 +1788,7 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/search/ask.server.ts",
       "https://dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "germomics": {
      "status": "complete",
@@ -1816,7 +1797,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/lib/media/suggest.server.ts",
       "https://germomics.com/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "julieedwards-info": {
      "status": "complete",
@@ -1827,12 +1808,12 @@
       "https://github.com/DrDustinEdwards/site-api/blob/b850638bfe26136ba617a99fcc96a5bad8514ed0/src/media-kit.ts#L73-L215",
       "https://julieedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 14
+     "clean_days": 15
     },
     "txasm": {
      "status": "complete",
@@ -1841,7 +1822,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/media/suggest.server.ts",
       "https://txasm.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "bsw": {
      "status": "complete",
@@ -1852,12 +1833,12 @@
       "https://github.com/DrDustinEdwards/site-api/blob/b850638bfe26136ba617a99fcc96a5bad8514ed0/src/media-kit.ts#L73-L215",
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "foxhound": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 25
+     "clean_days": 26
     },
     "foxing": {
      "status": "complete",
@@ -1867,7 +1848,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/packages/core/src/domain/recommendations.ts",
       "https://foxing.app/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "carrel": {
      "status": "complete",
@@ -1877,7 +1858,7 @@
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/app/lib/social/routine.server.ts",
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "enarratio": {
      "status": "complete",
@@ -1885,7 +1866,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "capsomer": {
      "status": "complete",
@@ -1893,7 +1874,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "prelum": {
      "status": "complete",
@@ -1901,7 +1882,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "capsid": {
      "status": "partial",
@@ -1909,32 +1890,32 @@
      "evidence": [
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/doc-index.ts"
      ],
-     "clean_days": 49
+     "clean_days": 50
     },
     "capsid-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 9
+     "clean_days": 10
     },
     "foxhound-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 25
+     "clean_days": 26
     },
     "dustinedwards-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 18
+     "clean_days": 19
     },
     "carrel-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 25
+     "clean_days": 26
     },
     "foxing-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 25
+     "clean_days": 26
     },
     "capsid-portal": {
      "status": "n/a",
