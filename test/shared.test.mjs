@@ -392,6 +392,17 @@ test("PLANT: a React Router app without a year on its hashed files fails, and pa
   );
 });
 
+test("a build that writes _headers needs no committed copy", () => {
+  const found = (/** @type {Record<string, string>} */ files) =>
+    checkFeatures(tree({ "react-router.config.ts": "export default {};", ...files }), {
+      apps: { ".": "worker" },
+    }).filter((f) => /assets layer/.test(f.message)).length;
+  const build = "site-runtime-headers --site x --out public/_headers && react-router build";
+  assert.equal(found({ "package.json": JSON.stringify({ scripts: { build } }) }), 0);
+  assert.equal(found({ "scripts/write-headers.ts": 'writeFileSync("public/_headers", file);' }), 0);
+  assert.equal(found({ "package.json": '{"scripts":{"build":"react-router build"}}' }), 1);
+});
+
 test("PLANT: security.txt's fixed Expires fails the check a month before it lapses", () => {
   const files = {
     "app/security-txt.ts": 'export const SECURITY_TXT_EXPIRES = "2027-09-28T00:00:00Z";',
