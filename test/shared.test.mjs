@@ -401,6 +401,10 @@ test("a build that writes _headers needs no committed copy", () => {
   assert.equal(found({ "package.json": JSON.stringify({ scripts: { build } }) }), 0);
   assert.equal(found({ "scripts/write-headers.ts": 'writeFileSync("public/_headers", file);' }), 0);
   assert.equal(found({ "package.json": '{"scripts":{"build":"react-router build"}}' }), 1);
+  // Only what runs counts: not a comment, a file outside scripts/, or a package.json field that is not a script.
+  assert.equal(found({ "app/note.ts": 'writeFileSync("public/_headers", file);' }), 1);
+  assert.equal(found({ "scripts/old.ts": '// writeFileSync("public/_headers", file);' }), 1);
+  assert.equal(found({ "package.json": JSON.stringify({ description: build }) }), 1);
 });
 
 test("PLANT: security.txt's fixed Expires fails the check a month before it lapses", () => {
