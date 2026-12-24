@@ -114,6 +114,26 @@ export const ASSET_CACHE = {
   use: "public/_headers: Cache-Control: public, max-age=31536000, immutable",
 };
 
+/**
+ * A build that writes its own `_headers` keeps the file out of git (a committed copy goes stale when a site-runtime
+ * release changes it, and no-bloat fails on the rewrite), so there is nothing to read: the site's registry entry holds
+ * the cache rules. Only what runs counts: a package.json script calling site-runtime's bin, or a `scripts/` file
+ * writing `public/_headers`, comments aside.
+ */
+function writesHeaders(/** @type {string[]} */ files, /** @type {(f: string) => string} */ read) {
+  return files.some((f) => {
+    if (posix.basename(f) === "package.json")
+      return /"[^"\n]+":\s*"(?:[^"\\\n]|\\.)*\bsite-runtime-headers --/.test(
+        /"scripts"\s*:\s*\{(?:[^{}"]|"(?:[^"\\]|\\.)*")*\}/.exec(read(f))?.[0] ?? "",
+      );
+    return (
+      /(^|\/)scripts\//.test(f) &&
+      SOURCE.test(f) &&
+      /\bwriteFileSync\(\s*["'`]public\/_headers["'`]/.test(blankComments(read(f)))
+    );
+  });
+}
+
 /** Whether a `_headers` text gives `dir` a Cache-Control with immutable. */
 function cachesHashed(/** @type {string} */ headers, /** @type {string} */ dir) {
   const blocks = headers.split(/\r?\n(?=\S)/);
@@ -259,8 +279,10 @@ export function checkFeatures(tree, config, now = Date.now()) {
         .filter((f) => posix.basename(f) === "_headers")
         .map(tree.read)
         .join("\n");
+      const written = writesHeaders(mine, tree.read);
       for (const { dir: hashed, needed } of HASHED_DIRS) {
         if (
+          !written &&
           needed(text) &&
           !cachesHashed(headers, hashed) &&
           !excused(config, "waive", `${prefix}assetCache`)
