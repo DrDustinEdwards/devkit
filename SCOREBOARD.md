@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-23 14:37 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-24 14:40 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -9,16 +9,16 @@ Newest run 2026-12-23 14:37 UTC. Filled only from the live checks and the verifi
 | Area | Package | dustinedwards.info | Germomics | julieedwards.info | Ind[ie] Gamers | TXASM | BSW | Foxhound | Foxing | Carrel | Enarratio | Capsomer | Prelum specimen | Capsid explorer | Capsid MCP | Foxhound admin MCP | Dustin Edwards admin MCP | Carrel MCP | Foxing admin MCP | Capsid Portal | Carrel Desk | Home | Lines added | Lines removed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
 | 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | · | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +18963 | −960 |
-| 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ❌ | +52000 | −8463 |
-| 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | +67457 | −2968 |
+| 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ❌ | +52000 | −8463 |
+| 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
-| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | ❌ | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ❌ | 🟡 | ❌ | ❔ | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
+| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | ❌ | +30007 | −3470 |
+| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | · | +28958 | −2924 |
-| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
-| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | ❌ | +33215 | −9539 |
-| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | +52017 | −7048 |
+| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❌ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
+| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | ❔ | +33215 | −9539 |
+| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | · | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | +3950 | −382 |
 
 ## Why a cell is not complete
@@ -43,8 +43,15 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 TXASM: failed on 2026-12-08, after Verify security headers signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-12-12, after Verify security headers signed; needs a fresh verifier
+- ❌ Foxing: site-runtime-security: 6 errors
+  - H5: https://foxing.app/ (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, interest-cohort, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), interest-cohort=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
+  - H5: https://foxing.app/sitemap.xml (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, interest-cohort, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), interest-cohort=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
+  - H5: https://foxing.app/books (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, interest-cohort, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), interest-cohort=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
+  - H5: https://foxing.app/site-runtime-security-6a7e7f9a-b044-45e7-9081-0dd070602c5b (404) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, interest-cohort, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), interest-cohort=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
+  - H5: https://foxing.app/.well-known/security.txt (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, interest-cohort, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), interest-cohort=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
-- ❌ Home: not run yet
+- ❌ Home: site-runtime-security: 1 errors
+  - D1: https://home.dustinedwards.info/.well-known/security.txt is behind Cloudflare Access; it must be public (RFC 9116)
 
 ### 3. Sign-in and access
 
@@ -52,7 +59,7 @@ Builder: Complete shared sign-in and access. Verifier: Re-sign partial devkit ar
 
 - 🟡 TXASM: failed on 2026-12-08, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxhound: Merchant MCP now advertises CIMD live and passes H4; consent page uses the shared ConsentScreen with client name, publisher host and an Allow changes box; health has authSpikeCheck. Still open and unverified: whether the merchant MCP call log is shared or local (the repo tree could not be listed from here), and Foxhound's own sign-in wiring for the package features could not be read.
-- ❌ Home: not run yet
+- 🟡 Home: checks pass; no verifier yet
 
 ### 4. Writing and rendering
 
@@ -89,9 +96,19 @@ Builder: Complete shared images and media. Verifier: Re-sign partial devkit area
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 TXASM: Open and cannot change now: og:image only resolves on workers.dev because txasm.org is still WordPress (Apache). Closed: brand-image upload goes through prepareUpload (byte check, GPS strip), card has CORP cross-origin, placeholder is passed from the library row. Unverified: credit and ImageObject (no content pictures on the live pages). Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 BSW: Now serves the logo through /media with srcset and sizes, has Carrel's API (401 without a key), 6 sitemap image entries, and the images check passes. Open: the repo is not reachable from this session, so uploads, the library and placeholder could not be read; the share card is still only the logo card. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
-- 🟡 Foxhound: Closed live: footer SVG has loading and decoding, card has CORP cross-origin and a type. Open: the repo is not reachable from this session, so whether cover-picture.tsx now uses pictureProps could not be checked; no blog post with a cover was live; no image sitemap entries. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
-- 🟡 Foxing: Open: Journal body images get no placeholder (code comment says the site does not load picture.css) and drop GIF reduced-motion stills although Prelum 0.63.7 supports them. Closed: og:image:type present, LCP cover eager and high, covers carry focus and placeholder, body images get srcset and AVIF, 1434 sitemap image entries, share-image field exists in Carrel. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
-- ❌ Home: not run yet
+- ❌ Foxhound: site-runtime-images: 4 errors
+  - A2: https://foxhoundapp.com/ /home/stripe-panel.webp is 426 px wide with no srcset and sizes, so every screen downloads the whole of it
+  - A7: https://foxhoundapp.com/home/stripe-panel.webp is 426 px wide for /home/stripe-panel.webp shown about 24 px wide at 390 (DPR 3) on https://foxhoundapp.com/: 5.9 times what the screen needs
+  - A7: https://foxhoundapp.com/home/stripe-panel.webp is 426 px wide for /home/stripe-panel.webp shown about 24 px wide at 1440 (DPR 1) on https://foxhoundapp.com/: 17.8 times what the screen needs
+  - C8: https://foxhoundapp.com/ 1 content image on this page, and its sitemap entry has no image:image
+- ❌ Foxing: site-runtime-images: 33 errors
+  - A6: https://foxing.app/ /home/harvest.webp is below the fold (y≈1428 at 390, y≈1502 at 1440) and no decoding="async"
+  - A2: https://foxing.app/ /home/harvest.webp is 600 px wide with no srcset and sizes, so every screen downloads the whole of it
+  - A6: https://foxing.app/ /home/flowers.webp is below the fold (y≈2096 at 390, y≈2234 at 1440) and no decoding="async"
+  - A2: https://foxing.app/ /home/flowers.webp is 600 px wide with no srcset and sizes, so every screen downloads the whole of it
+  - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=260 Cache-Control is "public, max-age=300", not immutable
+- ❌ Home: site-runtime-images: 1 errors
+  - C1: https://home.dustinedwards.info/ sends a stranger to dustinedwards.cloudflareaccess.com before any page, so a shared link shows that host's card, not one of the site's own; nothing else is visible to check
 - Not checked, Capsid Portal and Carrel Desk pages behind sign-in: a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views) are not checked live
 
 ### 7. Speed and caching
@@ -105,18 +122,16 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ Foxhound: site-runtime-speed: 1 errors
-  - A3: https://foxhoundapp.com/ desktop Lighthouse performance 92 (bar 100)
-- ❌ Foxing: site-runtime-speed: 12 errors
+- 🟡 Foxhound: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ Foxing: site-runtime-speed: 15 errors
   - B1: https://foxing.app/writers not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW
   - B7: https://foxing.app/writers no ETag or Last-Modified, so a repeat visit downloads the page again
   - E2: https://foxing.app/writers a public page sent no-store, which keeps it out of the back/forward cache
-  - B1: https://foxing.app/clubs not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW
+  - B1: https://foxing.app/clubs not from the edge on the second request: cf-cache-status BYPASS (first BYPASS), cache-control private, no-store, no-transform, colo DFW then DFW
   - B7: https://foxing.app/clubs no ETag or Last-Modified, so a repeat visit downloads the page again
 - 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- ❌ Enarratio: site-runtime-speed-static: 1 errors
-  - B1: https://enarratio.dustinedwards.info/ not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW
-- ❔ Capsomer: site-runtime-speed-static could not measure: A3: https://capsomer.dustinedwards.info/ could not measure: desktop: PageSpeed Insights answered 400, so A1, A3, D2, D3, D4 and D6 were not measured
+- 🟡 Enarratio: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- 🟡 Capsomer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Prelum specimen: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Capsid explorer: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 
@@ -144,6 +159,8 @@ Builder: Complete accessibility and Capsomer components. Verifier: Fresh verifie
 - 🟡 Package: devkit-a11y finds real issues (it flagged the warnings below), and Capsomer's CI is green on main. Not complete: the shared 404 page has a main but no header, nav or footer (S2 on germomics, txasm, bsw, foxing and capsomer); Enarratio's chart points are covered by another element when focused (L2 on germomics, enarratio and capsid); and two Capsomer showcase pages warn: contact-card (h3 after h1 inside its demo frame, duplicate #main landmark) and not-found-report (duplicate #main).
 - 🟡 Germomics: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 2 warnings: the 404 page has no header, nav or footer; on /data/cholera-soho-1854 the focused map point is covered by another element on 2 Tab stops.
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
+- ❌ TXASM: devkit-a11y: 1 errors
+  - L3: https://txasm.org/newsletters/fall-1988-newsletter text clipped with WCAG 1.4.12 text spacing: &#96;div.cap-pdf &gt; div.cap-pdf-page:nth-of-type(2) &gt; div.pdf-stage &gt; div.textLayer&#96; (horizontal)
 - 🟡 BSW: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer. A mockup.
 - 🟡 Foxing: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer.
 - 🟡 Enarratio: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 9 pages, 0 errors, 1 warning: on /astro a focused chart point is covered by another element.
@@ -158,7 +175,7 @@ Builder: Complete shared charts. Verifier: Verify backups, repo settings and rem
 - ❌ Package: no verifier has checked the package
 - 🟡 dustinedwards.info: failed on 2026-12-05, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Capsid Portal: could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
-- ❌ Home: not run yet
+- ❔ Home: chart-audit could not measure: could not run: prelum-chart-audit: https://home.dustinedwards.info/sitemap.xml lists no pages, or did not load, so there is nothing to crawl
 
 ### 11. AI and MCP
 
@@ -173,7 +190,8 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 - 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Dustin Edwards admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Carrel MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
-- 🟡 Foxing admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
+- ❌ Foxing admin MCP: site-runtime-ai-audit: 1 errors
+  - T12: https://admin-mcp.foxing.app/mcp the tool list changed: it hashes to c6600601281470d0c891c30491fe03a4a61d0627d3d6a555a112d71150f1ebb9, not the pinned f198a9a8985c704c9bb633bca80fbf359c96337274158989204c5edb9d0d09ca; review the change, then pin the new hash
 
 ### 12. Checks and tooling
 
