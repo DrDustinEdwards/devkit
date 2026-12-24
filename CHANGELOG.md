@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.5
+
+### Patch Changes
+
+- The shared check's asset-cache rule accepts a `_headers` file the build writes, so a site no longer has to commit it.
+  A committed copy went stale whenever a site-runtime release changed the headers, and every update pull request failed
+  no-bloat's checkout check.
+- A release gives each consumer 45 minutes for its checks, not 20: Foxing runs its suite twice in about 27.
+
 ## 1.0.4
 
 ### Patch Changes
