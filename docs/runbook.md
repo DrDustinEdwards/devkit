@@ -128,6 +128,7 @@ RTO, measured and not:
 | Carrel             | `carrel-desk`   | `carrel`        | `carrel-backups`                             | 03:17              | none (holds no files of its own) | 1 min (30 days), else 24 h | none                               | 2 min / untimed, allow 15 min / 1 h |
 | dustinedwards.info | `dustinedwards` | `dustinedwards` | `dustinedwards-backups`                      | 05:00              | media (its own mirror)           | 1 min (30 days), else 24 h | 24 h                               | 2 min / untimed, allow 15 min / 1 h |
 | Capsid             | `capsid-mcp`    | `capsid`        | its own (`src/backup.ts`)                    | 09:00              | its own                          | 1 min (30 days), else 24 h | its own                            | 2 min / untimed, allow 15 min / 1 h |
+| Home               | `home`          | `home`          | `home-backups`                               | 08:52              | none (holds no files of its own) | 1 min (30 days), else 24 h | none                               | 2 min / untimed, allow 15 min / 1 h |
 | BioScience Writers | `bsw`           | none            | none                                         | none               | none                             | nothing stored             | nothing stored                     | 2 min / none / none                 |
 
 The static sites (Capsomer, Prelum, Enarratio) hold no data: their source is the repository, and a redeploy is the recovery.
