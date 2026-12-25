@@ -89,7 +89,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `mermaidConfig`, `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 1.3.1 (DrDustinEdwards/site-runtime)
+## site-runtime 1.3.2 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `PERMISSIONS_POLICY_UNRECOGNIZED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -206,7 +206,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./newsletter-drizzle`: `drizzleSubscriberStore`, `unsubscribeFlow`
 - bins: `site-runtime-access-drift`, `site-runtime-ai-audit`, `site-runtime-headers`, `site-runtime-images`, `site-runtime-security`, `site-runtime-session-check`, `site-runtime-sign-in`, `site-runtime-speed`
 
-## site-api 1.1.0 (DrDustinEdwards/site-api)
+## site-api 1.1.1 (DrDustinEdwards/site-api)
 
 - `.`: `PACKAGE_VERSION`, `PREFIX`, `Capabilities`, `Meta`, `ErrorCode`, `ErrorBody`, `HASHED`, `schemaHash`, `MIN_KEY_LENGTH`, `isSiteApiRequest`, `insidePrefix`, `createSiteApi`, `PAGE_ACTIONS`, `hears`, `hookError`, `runHooks`, `indexNowHook`, `MEDIA_VERSION_PATTERN`, `mediaVersion`, `mediaRev`, `answerWrite`, `toArrayBuffer`, `SUGGEST_MODEL`, `SUGGEST_FEATURE`, `readSuggestion`, `mediaSuggester`, `previewDocument`, `placeholderAndColor`, `fileNameFor`, `REENCODED`, `prepareUpload`, `mediaLibrary`, `textMediaInUse`, `textMediaLibrary`, `webmentionHook`, `addressRefusal`, `guardedFetch`, `outboundRefusal`, `publicAddress`, `resolveRefusal`, `OutboundRefusal`, `altRefusal`, `checkUpload`, `imageRights`, `kindOf`, `orientationOf`, `transformFocus`, `turnsSize`, `d1MediaStore`, `MEDIA_LIBRARY_RIGHTS_SQL`, `MEDIA_LIBRARY_SQL`, `siteApiStep`, `standardSiteApi`, `POST_FIELDS`, `SEARCH_FIELDS`, `Actor`, `ActorName`, `ChangeId`, `ContentId`, `SiteInfo`, `SortDir`, `Version`, `ROUTES`, `tombstoneResponse`, `gonePath`, `tombstoned`, `HOOK_BACKOFF_MINUTES`, `PREVIEW_LINK_PATH`, `TRASH_DAYS`, `MAINTENANCE_BATCH_LIMIT`, `readEmbedded`, `duplicateKey`, `stripMetadata`, `PICTURE_RESIZE`, `PICTURE_TYPES`, `datedKey`, `extensionFor`, `pictureLimits`
 - `./admin`: `runPostsIntent`, `readMentionsQuery`, `loadMentions`, `runMentionsIntent`, `summary`, `liveSaveWarning`, `loadPosts`, `loadScheduledUpdate`, `readPostQuery`, `loadMedia`, `loadMediaChanges`, `readMediaQuery`, `runMediaIntent`
@@ -219,7 +219,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./testing`: `memoryAdapter`, `memoryLimiter`, `MEMORY_MEDIA_LIMITS`
 - bins: `site-api-live`
 
-## d1-dump 1.0.3 (DrDustinEdwards/d1-dump)
+## d1-dump 1.1.0 (DrDustinEdwards/d1-dump)
 
 - `.`: `COMPLETE_MARKER`, `DEFAULT_PREFIX`, `LATEST_POINTER`, `latestPointerKey`, `SCHEMA_SIDECAR`, `dumpDatabase`, `runIdFor`, `writeCompleteMarker`, `BackupIncomplete`, `CREDENTIAL_COLUMN`, `columnNames`, `credentialProblems`, `runCheckedBackup`, `standardProblems`, `restoreDump`, `DEFAULT_STALE_HOURS`, `backupHealth`, `latestDump`, `rotatedDump`, `rotationIds`, `DEFAULT_MIN_KEPT`, `DEFAULT_RETENTION`, `DEFAULT_RETENTION_DAYS`, `pruneDumps`, `selectStaleRuns`, `readDumpJson`, `listAllKeys`, `readPlan`, `DEFAULT_KEEP_DELETED_DAYS`, `DEFAULT_MAX_OBJECTS`, `DEFAULT_TIME_BUDGET_MS`, `FILES_COMPLETE`, `FILES_PREFIX`, `SOURCE_ETAG`, `backupFiles`, `filesHealth`, `restoreFiles`, `D1_MAX_STATEMENT_BYTES`, `SCRATCH_PREFIX`, `guardStatements`, `runRestoreDrill`, `scratchName`, `createSiteBackup`
 - bins: `d1-dump`
@@ -244,7 +244,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - bins: `devkit-a11y`, `devkit-bootstrap`, `devkit-check-trailers`, `devkit-conformance`, `devkit-console`, `devkit-css-vars`, `devkit-db-migrate`, `devkit-declarations`, `devkit-deploy-install`, `devkit-destructive`, `devkit-gates`, `devkit-keep-assets`, `devkit-live`, `devkit-migrations`, `devkit-mutation-report`, `devkit-no-bloat`, `devkit-ops-audit`, `devkit-pre-push`, `devkit-rollout-percent`, `devkit-route-weight`, `devkit-secrets`, `devkit-shared`, `devkit-test-assertions`, `devkit-tokens`, `devkit-verify-deploy`, `devkit-warm`
 - Claude Code hooks (`claude/hooks`, run from `.claude/settings.json`, README "The shared Claude Code hooks"): `no-em-dash.sh`, `scoped-git-add.sh`, `pre-push.sh`
 
-## Capsomer 2.2.0 (DrDustinEdwards/capsomer)
+## Capsomer 2.2.1 (DrDustinEdwards/capsomer)
 
 - `./token-check`: `stripCss`, `readDeclarations`, `resolveToken`, `tokenScale`, `rawValues`, `invalidValues`, `fixCss`
 - `./build`: `CAPSOMER_ROOT`, `inlineCss`, `capsomerStylesheet`, `copyFonts`, `minifyCss`, `bundleScript`
@@ -358,7 +358,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./behavior/range-slider`: `COMMIT_DELAY_MS`, `COMMIT_EVENT`, `rangeFill`, `clampPair`, `trackPick`, `formatValue`, `paint`, `enhance`
 - `./behavior/repeater-field`: `rowFieldName`, `rowsFromForm`
 - `./behavior/rich-editor`: `BLOCK_TYPES`, `fingerprints`, `fromDoc`, `pastedBlocks`, `sameBlock`, `toDoc`, `writeChecked`, `baseExtensions`, `editorSchema`, `SourceBlock`, `SourceInline`, `SUGGESTION_BLOCKS`
-- `./behavior/rich-text-field`: `RICH_TEXT_TAGS`, `decodeEntities`, `RICH_TEXT_MAX_INPUT`, `parseRichText`, `serializeRichText`, `sanitizeRichText`, `richTextPlain`, `richTextWords`, `isEmptyRichText`, `richTextNodes`, `tagsAround`, `toggleTag`, `insertNodes`
+- `./behavior/rich-text-field`: `RICH_TEXT_TAGS`, `decodeEntities`, `RICH_TEXT_MAX_INPUT`, `RICH_TEXT_MAX_DEPTH`, `parseRichText`, `serializeRichText`, `sanitizeRichText`, `richTextPlain`, `richTextWords`, `isEmptyRichText`, `richTextNodes`, `tagsAround`, `toggleTag`, `insertNodes`
 - `./behavior/route-splash`: `normalPath`, `shouldShowRouteSplash`
 - `./behavior/router`: `onlyParamsChanged`
 - `./behavior/row-list`: `rowTargets`, `moveRowFocus`, `isTypingKey`, `listOwnsKeys`, `queueKey`, `attachRowList`, `enhance`
