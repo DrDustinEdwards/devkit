@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-25 14:36 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-26 14:01 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -14,10 +14,10 @@ Newest run 2026-12-25 14:36 UTC. Filled only from the live checks and the verifi
 | 4. Writing and rendering | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
 | 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | ❌ | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
+| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ❌ | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❌ | 🟡 | ❌ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
-| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | ❔ | +33215 | −9539 |
+| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | ❔ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | · | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | +3950 | −382 |
 
@@ -47,7 +47,7 @@ Builder: Complete shared security headers and CSP. Verifier: Verify security hea
   - H5: https://foxing.app/ (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
   - H5: https://foxing.app/sitemap.xml (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
   - H5: https://foxing.app/books (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
-  - H5: https://foxing.app/site-runtime-security-59654639-77ff-4a38-ae35-46ac699e81f4 (404) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
+  - H5: https://foxing.app/site-runtime-security-cd106b4b-7d5a-4d50-bae3-a0fd93097f79 (404) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
   - H5: https://foxing.app/.well-known/security.txt (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)"
 - 🟡 Carrel Desk: failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier
 - ❌ Home: site-runtime-security: 1 errors
@@ -97,7 +97,7 @@ Builder: Complete shared images and media. Verifier: Re-sign partial devkit area
 - 🟡 TXASM: Open and cannot change now: og:image only resolves on workers.dev because txasm.org is still WordPress (Apache). Closed: brand-image upload goes through prepareUpload (byte check, GPS strip), card has CORP cross-origin, placeholder is passed from the library row. Unverified: credit and ImageObject (no content pictures on the live pages). Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 BSW: Now serves the logo through /media with srcset and sizes, has Carrel's API (401 without a key), 6 sitemap image entries, and the images check passes. Open: the repo is not reachable from this session, so uploads, the library and placeholder could not be read; the share card is still only the logo card. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 Foxhound: failed on 2026-12-24, after Re-sign partial devkit areas signed; needs a fresh verifier
-- ❌ Foxing: site-runtime-images: 36 errors
+- ❌ Foxing: site-runtime-images: 26 errors
   - A6: https://foxing.app/ /home/harvest.webp is below the fold (y≈1402 at 390, y≈1502 at 1440) and no decoding="async"
   - A2: https://foxing.app/ /home/harvest.webp is 600 px wide with no srcset and sizes, so every screen downloads the whole of it
   - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=260 Cache-Control is "public, max-age=300", not immutable
@@ -115,15 +115,21 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 dustinedwards.info: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Germomics: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 julieedwards.info: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
-- 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ Ind[ie] Gamers: site-runtime-speed: 1 errors
+  - B5: https://indgamers.com/?utm_source=speedcheck-60yldhj3 a campaign link missed the stored home page: cf-cache-status MISS
+- ❌ TXASM: site-runtime-speed: 17 errors
+  - B1: https://txasm.org/ not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo ORD then ORD
+  - B1: https://txasm.org/meetings not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo ORD then ORD
+  - B1: https://txasm.org/abstracts not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo ORD then ORD
+  - B1: https://txasm.org/registration not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo ORD then ORD
+  - B1: https://txasm.org/awards not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=0, colo ORD then ORD
 - 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - ❌ Foxing: site-runtime-speed: 9 errors
-  - B1: https://foxing.app/clubs not from the edge on the second request: cf-cache-status BYPASS (first BYPASS), cache-control private, no-store, no-transform, colo PDX then PDX
+  - B1: https://foxing.app/clubs not from the edge on the second request: cf-cache-status BYPASS (first BYPASS), cache-control private, no-store, no-transform, colo ORD then ORD
   - B7: https://foxing.app/clubs no ETag or Last-Modified, so a repeat visit downloads the page again
   - E2: https://foxing.app/clubs a public page sent no-store, which keeps it out of the back/forward cache
-  - B1: https://foxing.app/clubs/well-read-mother-s-sanf6y not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo PDX then PDX
+  - B1: https://foxing.app/clubs/well-read-mother-s-sanf6y not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo ORD then ORD
   - B7: https://foxing.app/clubs/well-read-mother-s-sanf6y no ETag or Last-Modified, so a repeat visit downloads the page again
 - 🟡 Carrel: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Enarratio: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
@@ -158,8 +164,9 @@ Builder: Complete accessibility and Capsomer components. Verifier: Fresh verifie
 - ❌ TXASM: devkit-a11y: 1 errors
   - L3: https://txasm.org/newsletters/fall-1988-newsletter text clipped with WCAG 1.4.12 text spacing: &#96;div.cap-pdf &gt; div.cap-pdf-page:nth-of-type(2) &gt; div.pdf-stage &gt; div.textLayer&#96; (horizontal)
 - 🟡 BSW: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer. A mockup.
-- ❌ Foxhound: devkit-a11y: 1 errors
-  - L1: https://foxhoundapp.com/ axe color-contrast (serious, WCAG) at 1440-light, 1440-dark: 3 elements, first &#96;.fh-route-pay.fh-route[data-decline="soft"] &gt; .fh-route-steps &gt; li[data-won=""] &gt; .fh-copy&#96;
+- ❌ Foxhound: devkit-a11y: 2 errors
+  - L1: https://foxhoundapp.com/ axe color-contrast (serious, WCAG) at 390-light: 3 elements, first &#96;.fh-green&#96;
+  - L1: https://foxhoundapp.com/ axe scrollable-region-focusable (serious, WCAG) at 390-light, 390-dark: 1 element, first &#96;.fh-home-panels&#96;
 - 🟡 Foxing: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer.
 - 🟡 Enarratio: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 9 pages, 0 errors, 1 warning: on /astro a focused chart point is covered by another element.
 - 🟡 Capsomer: could not be measured on 2026-12-09, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
@@ -172,6 +179,10 @@ Builder: Complete shared charts. Verifier: Verify backups, repo settings and rem
 
 - ❌ Package: no verifier has checked the package
 - 🟡 dustinedwards.info: failed on 2026-12-05, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❌ Foxhound: chart-audit: 3 errors
+  - C12: https://foxhoundapp.com/demos "MRR by plan" (bar), 320 px: 19 text under 12 px, smallest "Scale" at 10.7 px
+  - C12: https://foxhoundapp.com/product/intelligence "MRR by plan" (bar), 320 px: 19 text under 12 px, smallest "Scale" at 10.6 px
+  - D5: https://foxhoundapp.com/product/intelligence at 320 px, charts shift the page by 0.019 (layout shift); largest 0.019, p.enarratio-summary -65 px, height +4 in "MRR by plan" at 851 ms
 - 🟡 Capsid Portal: could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - ❔ Home: chart-audit could not measure: could not run: prelum-chart-audit: https://home.dustinedwards.info/sitemap.xml lists no pages, or did not load, so there is nothing to crawl
 
