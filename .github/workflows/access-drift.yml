@@ -130,7 +130,7 @@ jobs:
             exit 2
           fi
           # The lockfile's commit, never a tag or branch: nothing moves under a run that holds the Cloudflare credentials.
-          ref=$(node -p 'require("./package-lock.json").packages["node_modules/@dustinedwards/site-runtime"].resolved.split("#")[1]' 2> /dev/null)
+          ref=$(node -p 'require("./package-lock.json").packages["node_modules/@dustinedwards/site-runtime"].resolved.split("#")[1]' 2> /dev/null || true)
           if ! printf '%s' "$ref" | grep -Eq '^[0-9a-f]{40}$'; then
             echo "::error::package-lock.json resolves no commit of @dustinedwards/site-runtime, so there is no check to run."
             exit 2
