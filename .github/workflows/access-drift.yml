@@ -16,7 +16,8 @@ name: access-drift
 # public repository are public.
 #
 # A CALLER (examples/access-drift-caller.yml) pins a full 40-character sha; scripts/check-callers.mjs fails on anything else.
-# It pins site-runtime too: `site-runtime-ref` has no default, so a new release reaches the check through a reviewed change.
+# THE CHECK RUNS THE SITE'S OWN SITE-RUNTIME: the commit the caller's package-lock.json resolves, so it moves with the site's
+# reviewed dependency updates and agrees with the deployed list's format. No release is named a second time in the caller.
 
 on:
   workflow_call:
@@ -35,10 +36,6 @@ on:
         required: false
         type: boolean
         default: false
-      site-runtime-ref:
-        description: The site-runtime release tag the check runs, v0.59.0 or later.
-        required: true
-        type: string
       node-version:
         description: A Node version to run on instead of the caller's own (empty, the default, runs the Node its CI runs).
         required: false
@@ -78,6 +75,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             package.json
+            package-lock.json
             ${{ inputs.node-version-file }}
           sparse-checkout-cone-mode: false
 
@@ -112,7 +110,6 @@ jobs:
           APP: ${{ inputs.app }}
           ADMINS_URL: ${{ inputs.admins-url }}
           ROSTER_GATED: ${{ inputs.roster-gated }}
-          SITE_RUNTIME_REF: ${{ inputs.site-runtime-ref }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.ACCESS_READ_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           ACCESS_CLIENT_ID: ${{ secrets.ACCESS_CLIENT_ID }}
@@ -132,17 +129,20 @@ jobs:
             echo "::error title=I2 access drift::not set up: the secret(s)${missing} are missing, so the Access policy of ${APP} is not checked."
             exit 2
           fi
-          if ! printf '%s' "$SITE_RUNTIME_REF" | grep -Eq '^(v[0-9]+\.[0-9]+\.[0-9]+|[0-9a-f]{40})$'; then
-            echo "::error::site-runtime-ref \"$SITE_RUNTIME_REF\" is neither a release tag (vX.Y.Z) nor a full 40-character commit sha; a branch moves under a run that holds the Cloudflare credentials."
+          # The lockfile's commit, never a tag or branch: nothing moves under a run that holds the Cloudflare credentials.
+          ref=$(node -p 'require("./package-lock.json").packages["node_modules/@dustinedwards/site-runtime"].resolved.split("#")[1]' 2> /dev/null || true)
+          if ! printf '%s' "$ref" | grep -Eq '^[0-9a-f]{40}$'; then
+            echo "::error::package-lock.json resolves no commit of @dustinedwards/site-runtime, so there is no check to run."
             exit 2
           fi
+          echo "site-runtime ${ref}" | tee -a "$GITHUB_STEP_SUMMARY"
           set +e
           if [ "$ROSTER_GATED" = "true" ]; then
             list=(--roster-gated)
           else
             list=(--admins-url "$ADMINS_URL")
           fi
-          npx --yes --ignore-scripts --package "github:DrDustinEdwards/site-runtime#${SITE_RUNTIME_REF}" site-runtime-access-drift \
+          npx --yes --ignore-scripts --package "github:DrDustinEdwards/site-runtime#${ref}" site-runtime-access-drift \
             --account "$CLOUDFLARE_ACCOUNT_ID" --app "$APP" "${list[@]}" 2>&1 | tee "$RUNNER_TEMP/drift.txt"
           code=${PIPESTATUS[0]}
           { echo '```'; cat "$RUNNER_TEMP/drift.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
