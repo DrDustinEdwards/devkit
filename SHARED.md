@@ -44,7 +44,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 | Claude Code hooks | devkit | devkit claude/hooks, run from .claude/settings.json: a repository's own copy fails (copies) |
 | the nightly dump | d1-dump | d1-dump runCheckedBackup and backupHealth in the app's cron: an app with D1 and no dump fails (features) |
 
-## Prelum 1.2.1 (DrDustinEdwards/prelum)
+## Prelum 1.2.2 (DrDustinEdwards/prelum)
 
 - `.`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`, `rssItem`, `rssDocument`, `atomEntry`, `atomDocument`, `feedItem`, `jsonFeedDocument`, `feedResponse`, `FEED_CONTENT_TYPES`, `pageDates`, `readPageRecord`, `trackPageDates`, `kvPageRecord`, `setPageRenderer`, `trackRenderedPageDates`, `sitemapDocument`, `sitemapIndexDocument`, `sitemapResponse`, `sitemapEntries`, `readSitemapTree`, `SITEMAP_MAX_URLS`, `llmsDocument`, `llmsLink`, `markdownPage`, `llmsFullDocument`, `markdownPath`, `withMarkdownLink`, `prefersMarkdown`, `markdownResponse`, `serveMarkdownCopies`, `llmsResponse`, `pageOfMarkdown`, `splitSource`, `joinSource`, `blocks`, `unquote`, `withoutComment`, `splitFlow`, `readKey`, `readList`, `setRawKey`, `setBlock`, `frontmatter`, `ftsLiteral`, `toMatchExpression`, `fuse`, `staticSearchIndex`, `searchWords`, `staticSearch`, `likePattern`, `parseQuery`, `hasFilters`, `parseSort`, `applySort`, `isPubliclyVisible`, `normalizeZeroResultQuery`, `RRF_K`, `PUBLISHED_STATUS`, `slugify`, `isSlug`, `uniqueSlug`, `foldText`, `SLUG_PATTERN`, `SLUG_MAX_LENGTH`, `SLUG_ATTRIBUTE_PATTERN`, `wordCount`, `readingMinutes`, `excerpt`, `htmlToText`, `isoDuration`, `hasWideDash`, `findWideDashes`, `plural`, `formatCount`, `capitalize`, `titleCase`, `humanize`, `normalizeHex`, `normalizeNewlines`, `mdCell`, `escapeMarkdown`
 - `./xml`: `unescapeXml`, `escapeXml`, `cdata`, `rfc822`, `isoDay`, `isoTime`, `feedDate`, `absolutizeUrls`, `mathToTex`, `documentResponse`
@@ -89,7 +89,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `mermaidConfig`, `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 1.5.0 (DrDustinEdwards/site-runtime)
+## site-runtime 1.6.0 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `PERMISSIONS_POLICY_UNRECOGNIZED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -121,7 +121,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./encoding`: `concatBytes`, `toHex`, `fromHex`, `toBase64`, `fromBase64`, `base64url`, `fromBase64url`, `fromBase64Text`, `fromBase64urlText`, `pageCursor`, `readPageCursor`, `sha256`, `sha256Hex`, `hmacSha256`, `hmacSha256Hex`, `crc32`, `canonicalJson`, `fnv1a32`
 - `./jwt`: `pkcs8FromPem`, `signJwt`, `githubAppJwt`
 - `./github`: `githubHeaders`, `installationToken`, `readAllPages`, `githubJson`, `canDispatch`, `parsePrUrl`, `GITHUB_API`, `GITHUB_API_VERSION`, `DISPATCH_PROBE_REF`, `PR_URL_SOURCE`
-- `./time`: `toSqlTime`, `parseSqlTime`, `toDate`, `toMs`, `monthKey`, `dayKey`, `withTimeout`
+- `./time`: `toSqlTime`, `parseSqlTime`, `toDate`, `toMs`, `monthKey`, `addDays`, `dayKey`, `withTimeout`
 - `./google-service-account`: `parseServiceAccountKey`, `clearServiceAccountTokens`, `serviceAccountToken`, `GOOGLE_TOKEN_URL`
 - `./signed-token`: `signToken`, `readSignedToken`
 - `./turnstile`: `mountTurnstile`, `verifyTurnstile`, `TURNSTILE_ORIGIN`, `SITEVERIFY_URL`, `turnstileSiteKey`
@@ -141,7 +141,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./site-kit`: `standardCron`, `themedPageSecurity`, `mediaStep`
 - `./money`: `currencyExponent`, `currencyDigits`, `toMajorUnits`, `fromMajorUnits`, `formatMoney`, `formatMoneyShort`, `moneyInputValue`, `parseMoneyInput`
 - `./check`: `checkSecurityHeaders`, `failures`, `checkSecurityTxt`, `declined`, `parsePolicy`
-- `./sites`: `siteEntry`, `siteForOrigin`, `siteOverrides`, `bsw`, `capsid`, `capsidMcp`, `capsidPortal`, `capsomer`, `carrel`, `carrelDesk`, `carrelMcp`, `dustinedwardsInfo`, `dustinedwardsMcp`, `enarratio`, `foxhound`, `foxhoundMcp`, `foxing`, `foxingMcp`, `germomics`, `indgamers`, `julieedwardsInfo`, `prelum`, `txasm`, `SITES`, `PASSKEY_OVERRIDES`, `permissionsAllowingSelf`
+- `./sites`: `siteEntry`, `siteForOrigin`, `siteOverrides`, `bsw`, `capsid`, `capsidMcp`, `capsidPortal`, `capsomer`, `carrel`, `carrelDesk`, `carrelMcp`, `dustinedwardsInfo`, `dustinedwardsMcp`, `enarratio`, `foxhound`, `foxhoundMcp`, `foxing`, `foxingMcp`, `germomics`, `home`, `indgamers`, `julieedwardsInfo`, `prelum`, `txasm`, `SITES`, `PASSKEY_OVERRIDES`, `permissionsAllowingSelf`
 - `./owasp`: `OWASP_SOURCE`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`
 - `./rate-limit`: `hitRules`, `peekRules`, `secondsLeft`, `assertRules`, `idleDeadline`, `purgeExpired`, `limit`, `limitedResponse`, `mustStop`, `ipKey`, `emailKey`, `matchRule`, `normalizePath`
 - `./rate-limit/durable-object`: `RateLimiter`
@@ -179,7 +179,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./sign-in-passkey`: `passkeyUserHandle`, `signalAllAcceptedCredentials`, `signalCurrentUserDetails`, `signalPasskeys`, `signalUnknownCredential`, `signInWithPasskey`, `canOfferPasskey`, `passkeySignIn`
 - `./sign-in-form`: `safeNextPath`, `requestSignInLink`, `signInWithCode`, `signInFormAction`, `startSocialSignIn`, `authHandler`, `SIGN_IN_INTENT`, `ACCOUNT_WORDS`, `DISPOSABLE_EMAIL`, `EMAIL_CHANGE_EXPIRES_IN_SECONDS`, `EMAIL_CHANGE_EXPIRES_IN_WORDS`, `SIGN_IN_WORDS`, `emailLinkWords`, `passkeyErrorWords`, `securityHistoryWords`, `signInErrorWords`, `isDisposableEmail`, `refuseDisposable`, `accountFormAction`, `accountOptions`, `ACCOUNT_INTENTS`
 - `./sign-in-words`: `signInErrorWords`, `passkeyErrorWords`, `emailLinkWords`, `securityHistoryWords`, `EMAIL_CHANGE_EXPIRES_IN_SECONDS`, `EMAIL_CHANGE_EXPIRES_IN_WORDS`, `SIGN_IN_WORDS`, `ACCOUNT_WORDS`, `DISPOSABLE_EMAIL`, `SIGN_IN_EXPIRES_IN_WORDS`, `SIGN_IN_LINK_WORDS`, `UNDELIVERABLE_EMAIL`
-- `./d1`: `inList`, `notInList`, `chunked`, `rowsPerInsert`, `escapeLike`, `likeContains`, `likeStartsWith`, `encodeCursor`, `decodeCursor`, `olderThan`, `isUniqueViolation`, `D1_MAX_BOUND_PARAMS`, `IN_LIST_CHUNK`
+- `./d1`: `runBatch`, `inList`, `notInList`, `chunked`, `rowsPerInsert`, `escapeLike`, `likeContains`, `likeStartsWith`, `encodeCursor`, `decodeCursor`, `olderThan`, `isUniqueViolation`, `D1_MAX_BOUND_PARAMS`, `IN_LIST_CHUNK`
 - `./d1-session`: `nearestReads`, `withNearestReads`, `D1_SESSION_START`, `D1_BINDINGS`
 - `./drizzle`: `cronRuns`, `cronRunLog`, `page404Daily`, `alertsSent`, `authEvents`
 - `./drizzle-check`: `assertMirror`
