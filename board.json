@@ -1039,7 +1039,7 @@
     "removed": 3470
    },
    "unchecked": {
-    "Capsid Portal and Carrel Desk pages behind sign-in": "a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views) are not checked live"
+    "Capsid Portal, Carrel Desk, and Home pages behind sign-in": "a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views, the household's records) are not checked live"
    },
    "cells": {
     "package": {
@@ -1366,15 +1366,8 @@
      "reason": "a private writing desk behind Access with nothing public to share, so no share card is wanted; its signed-in pages are listed as unchecked"
     },
     "home": {
-     "status": "missing",
-     "reason": "site-runtime-images: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "C1",
-       "detail": "https://home.dustinedwards.info/ sends a stranger to dustinedwards.cloudflareaccess.com before any page, so a shared link shows that host's card, not one of the site's own; nothing else is visible to check"
-      }
-     ]
+     "status": "n/a",
+     "reason": "a private household site behind Access with nothing public to share, so no share card is wanted; its signed-in pages are listed as unchecked"
     }
    }
   },

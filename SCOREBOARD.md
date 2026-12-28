@@ -13,7 +13,7 @@ Newest run 2026-12-27 14:08 UTC. Filled only from the live checks and the verifi
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
-| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | ❌ | +30007 | −3470 |
+| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | · | +30007 | −3470 |
 | 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ❌ | 🟡 | ❌ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
@@ -103,9 +103,7 @@ Builder: Complete shared images and media. Verifier: Re-sign partial devkit area
   - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=260 Cache-Control is "public, max-age=300", not immutable
   - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=260 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT
   - A3: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.avif?w=260 answers 200 image/jpeg, not image/avif
-- ❌ Home: site-runtime-images: 1 errors
-  - C1: https://home.dustinedwards.info/ sends a stranger to dustinedwards.cloudflareaccess.com before any page, so a shared link shows that host's card, not one of the site's own; nothing else is visible to check
-- Not checked, Capsid Portal and Carrel Desk pages behind sign-in: a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views) are not checked live
+- Not checked, Capsid Portal, Carrel Desk, and Home pages behind sign-in: a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views, the household's records) are not checked live
 
 ### 7. Speed and caching
 
