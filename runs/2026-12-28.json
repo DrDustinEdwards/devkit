@@ -1,24 +1,24 @@
 {
- "at": "2026-12-28T17:35:11.528Z",
+ "at": "2026-12-28T22:27:55.714Z",
  "public_token": false,
  "results": [
   {
    "area": 1,
    "site": "capsid",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 13
+   "seconds": 9
   },
   {
    "area": 1,
    "site": "capsomer",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -35,13 +35,13 @@
      "detail": "https://capsomer.dustinedwards.info/icons/ \"Icons · Capsomer\" is on 2 pages"
     }
    ],
-   "seconds": 14
+   "seconds": 13
   },
   {
    "area": 1,
    "site": "carrel",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -53,55 +53,55 @@
    "area": 1,
    "site": "dustinedwards-info",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 145
+   "seconds": 127
   },
   {
    "area": 1,
    "site": "enarratio",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 111
+   "seconds": 119
   },
   {
    "area": 1,
    "site": "foxhound",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 42
+   "seconds": 11
   },
   {
    "area": 1,
    "site": "foxing",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 64
+   "seconds": 77
   },
   {
    "area": 1,
    "site": "germomics",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -113,31 +113,31 @@
    "area": 1,
    "site": "indgamers",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 3
   },
   {
    "area": 1,
    "site": "julieedwards-info",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 3
   },
   {
    "area": 1,
    "site": "prelum",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -149,7 +149,7 @@
    "area": 1,
    "site": "txasm",
    "check": "prelum-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 20,
@@ -256,13 +256,13 @@
      "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb the same description is on 2 pages"
     }
    ],
-   "seconds": 659
+   "seconds": 569
   },
   {
    "area": 2,
    "site": "bsw",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 6,
@@ -271,7 +271,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-uctha4hSgL0qfLVUwv7XcA==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-LjFLqrxH2ipxjXtESBEf7g==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     },
     {
      "severity": "warning",
@@ -281,31 +281,31 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/grant-proposal-support (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-j9Auxpc/jAqRway6u8wDWQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/grant-proposal-support (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-JbSnF8QMThtE/s4nqzeP6g==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/site-runtime-security-800cb982-d5c7-4300-bc67-7f8028742fd2 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-WGr+/m0kXvck3FcixrtH7w==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/site-runtime-security-cc1e4355-f2b6-40ad-b9b2-1d410510bef2 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-CwraOv41DHgHsWIt8FzMUg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-I/M6gPlsagTEkrbUmKKruQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-Mv9AyEG/c+OVKN+LXyIuwA==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-VvCf6qqlKTPLUZFKVtk8Eg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-uVd1afjEVbtmTlQUdNZelg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     }
    ],
-   "seconds": 4
+   "seconds": 3
   },
   {
    "area": 2,
    "site": "capsid",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -324,7 +324,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://capsid.dustinedwards.info/site-runtime-security-55a6dc27-aa97-4709-ac1e-4f560e34f5b5 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://capsid.dustinedwards.info/site-runtime-security-dc4591b3-f099-41de-bbc8-234f6875e115 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -338,19 +338,19 @@
    "area": 2,
    "site": "capsid-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "area": 2,
    "site": "capsid-portal",
    "check": "signed-in-security",
-   "ref": "capsid 81e47a404fb0",
+   "ref": "capsid 067df3652021",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -359,12 +359,12 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://portal.dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The dashboard is a Vite build served as files under script-src 'self' (src/dashboard-csp.ts): no nonce or hash for 'strict-dynamic' to start from. (script sources: 'nonce-+pT/woxmYV2EucN4GPgDFg==' 'self')"
+     "detail": "https://portal.dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The dashboard is a Vite build served as files under script-src 'self' (src/dashboard-csp.ts): no nonce or hash for 'strict-dynamic' to start from. (script sources: 'nonce-FV2t5vrR4u5oBALg8kEkOQ==' 'self')"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://portal.dustinedwards.info/signed-in-crawl-404 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The dashboard is a Vite build served as files under script-src 'self' (src/dashboard-csp.ts): no nonce or hash for 'strict-dynamic' to start from. (script sources: 'nonce-fmKHoyntetbrThneffLQ1A==' 'self')"
+     "detail": "https://portal.dustinedwards.info/signed-in-crawl-404 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The dashboard is a Vite build served as files under script-src 'self' (src/dashboard-csp.ts): no nonce or hash for 'strict-dynamic' to start from. (script sources: 'nonce-dk6V8XN26RdrgMRB7soDcw==' 'self')"
     }
    ],
    "seconds": 0
@@ -373,7 +373,7 @@
    "area": 2,
    "site": "capsid-portal",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -391,7 +391,7 @@
    "area": 2,
    "site": "capsomer",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -410,7 +410,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://capsomer.dustinedwards.info/site-runtime-security-410243f8-ed08-441c-acaf-0efb71e72bfa (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://capsomer.dustinedwards.info/site-runtime-security-0926e450-0699-4668-a0f4-90ffa18e81b4 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -418,13 +418,13 @@
      "detail": "https://capsomer.dustinedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 2,
    "site": "carrel",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -443,7 +443,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://carrel.dustinedwards.info/site-runtime-security-d4429c3b-c6bc-45fc-ab81-89aec972e609 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://carrel.dustinedwards.info/site-runtime-security-b970c192-e3f2-4a6f-8e93-a343dcb3a414 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -451,13 +451,13 @@
      "detail": "https://carrel.dustinedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 2,
    "site": "carrel-desk",
    "check": "signed-in-security",
-   "ref": "carrel c6bcef679fdd",
+   "ref": "carrel 4e74bf97ac68",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -480,7 +480,7 @@
    "area": 2,
    "site": "carrel-desk",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -498,19 +498,19 @@
    "area": 2,
    "site": "carrel-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 2,
    "site": "dustinedwards-info",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -519,27 +519,27 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-gV+bi0Dv+jdIklJcAb4ToA==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-SYpLn4Y5Tx+IP2qICxmYKw==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/about (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-k4B4Q9D8lXl5u/NXEcXUDg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/about (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-Ia81OmcgJ9W4+IFfdP931A==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/site-runtime-security-5cf90daf-d10f-4135-91d6-0813888c9167 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-7x4GFvqJx9xJgwy98VOHWQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/site-runtime-security-5d5c6bdc-88bb-4bda-a965-30915f7ab91d (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-xLIcVdwZDckKvXJCNyw6dQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-1yH2qvRzzx5lg+UMgJw+xg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-GiqBpO/z+D/nHlpJmqVlEA==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-AfajNUNTAS7YxcWZyJCvDA==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-g5f35KRzh0Ur5ChlJpDbPg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
    "seconds": 3
@@ -548,7 +548,7 @@
    "area": 2,
    "site": "dustinedwards-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -560,7 +560,7 @@
    "area": 2,
    "site": "enarratio",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -579,7 +579,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://enarratio.dustinedwards.info/site-runtime-security-3b003fb5-8613-4562-b4af-1739839f4f68 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://enarratio.dustinedwards.info/site-runtime-security-98b843f2-f551-4ac8-9def-1f47c8d5245e (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -587,13 +587,13 @@
      "detail": "https://enarratio.dustinedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 2,
    "site": "foxhound",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -602,27 +602,27 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-M02wDeGv6i2kCYseVSQvGQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-u1L5HjTZYfmZ7I/JMMh8gg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/pricing (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-HxFscNh/dZxie/e3F+zQiw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/pricing (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-J0aOeDEib7lauOzJk5yJ2A==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/site-runtime-security-bb964e99-2a2c-48f5-89bb-08fe2ce6a4fd (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-yswCNiBx82bMysMTD+LeOw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/site-runtime-security-2c6b0e94-96ee-47eb-9212-179d7609b87e (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-1KL5R76gV+VgyIrKrZrxTQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-fWWAYWjcXLdJE83BS5DgVg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-E/h4uZJ7cIdq3tkeMdSjFg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-CCcSkhXUGbZtqVrZZBAjZA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-vILZqn2OjS4vrRXeaZCmmQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
    "seconds": 4
@@ -631,87 +631,57 @@
    "area": 2,
    "site": "foxhound-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 2,
    "site": "foxing",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
-   "status": "fail",
-   "errors": 6,
+   "ref": "v1.6.0",
+   "status": "pass",
+   "errors": 0,
    "warnings": 5,
    "unmeasured": 0,
    "findings": [
     {
-     "severity": "error",
-     "check": "H5",
-     "detail": "https://foxing.app/ (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
+     "severity": "warning",
+     "check": "C3",
+     "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-SyjeT/nZFVHGzZw25zlCWw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-/C5mi4GhDQvJ6ZuPrGUO3Q==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    },
-    {
-     "severity": "error",
-     "check": "H5",
-     "detail": "https://foxing.app/sitemap.xml (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
-    },
-    {
-     "severity": "error",
-     "check": "H5",
-     "detail": "https://foxing.app/books (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
+     "detail": "https://foxing.app/books (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-UW3o0G2LAjC5XyFyE4kLNg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/books (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-EAEDsiabMQh/NG5KMBtv0w==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    },
-    {
-     "severity": "error",
-     "check": "H5",
-     "detail": "https://foxing.app/site-runtime-security-3d70202d-16dc-4b0e-a280-b10385ddbdd8 (404) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
+     "detail": "https://foxing.app/site-runtime-security-00b511d8-7674-47f5-a8d3-f404117b8f28 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-XvDbqlr5Ype3cCnF16Mn3Q==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/site-runtime-security-3d70202d-16dc-4b0e-a280-b10385ddbdd8 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-IsbUD2MTnSi2+CHJxBsEAg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    },
-    {
-     "severity": "error",
-     "check": "H5",
-     "detail": "https://foxing.app/.well-known/security.txt (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
+     "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-+wSXJ50yiar8QaF7JsFigw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-GchZ53N0Zrq2kGGztA0ruw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    },
-    {
-     "severity": "error",
-     "check": "H5",
-     "detail": "https://foxing.app/ (405) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
-    },
-    {
-     "severity": "warning",
-     "check": "C3",
-     "detail": "https://foxing.app/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-DocugTfnG9Q54C0756MExA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxing.app/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-lU2nd5Fp6tka9x2sof/keg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 4
+   "seconds": 3
   },
   {
    "area": 2,
    "site": "foxing-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -723,7 +693,7 @@
    "area": 2,
    "site": "germomics",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -732,27 +702,27 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-6j4H9dTNC7eFFRiBkZQQzg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-SenMolzIG8SZFnc3YoFuGw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/episodes (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-zbfpvNZaJblvS+lGGPZJsA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/episodes (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-bcQ4sImjMj1ISJGrQpfwoQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/site-runtime-security-b94e736f-20c5-4387-8aa9-5fc1af79afae (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-xU5lrVJdxG6ih7fAB35Q7w==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/site-runtime-security-c4b27b21-4807-4e8e-bc0f-e3c943689bbe (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-TcvgXw6qIBmth2/juiu7oA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-WQd+kVaxiDKTPGF9E005fw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-k/5mawFyF1hg0GYcZu9sxQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-72edabXPYIW7nIlEnEG2bA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-4JTf/HjZ6lPvluLXqB81Ng==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
    "seconds": 4
@@ -761,7 +731,7 @@
    "area": 2,
    "site": "home",
    "check": "signed-in-security",
-   "ref": "capsid 81e47a404fb0",
+   "ref": "capsid 067df3652021",
    "status": "unmeasured",
    "errors": 0,
    "warnings": 0,
@@ -773,35 +743,19 @@
    "area": 2,
    "site": "home",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
-   "status": "fail",
-   "errors": 1,
-   "warnings": 2,
+   "ref": "v1.6.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
    "unmeasured": 0,
-   "findings": [
-    {
-     "severity": "warning",
-     "check": "registry",
-     "detail": "https://home.dustinedwards.info is not in the site registry (sites.mjs): graded against the bare standard"
-    },
-    {
-     "severity": "warning",
-     "check": "A1",
-     "detail": "https://home.dustinedwards.info/ is behind Cloudflare Access (dustinedwards.cloudflareaccess.com): the pages behind it were not graded"
-    },
-    {
-     "severity": "error",
-     "check": "D1",
-     "detail": "https://home.dustinedwards.info/.well-known/security.txt is behind Cloudflare Access; it must be public (RFC 9116)"
-    }
-   ],
+   "findings": [],
    "seconds": 1
   },
   {
    "area": 2,
    "site": "indgamers",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -810,36 +764,36 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-mdk/tEaLSwx70AMuzDLV7g==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-wLSNTNBZc2Ub554Apw5Ybw==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/subscribe (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-Lh7QdmhDo4dxjCSZ/3QgPA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/subscribe (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-N2RDaWM8jiUwx1KozteezA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/site-runtime-security-78b56692-4b3a-4bc7-9d8e-bfbee0c35945 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-NvHyC5iHr6zfBquihd0WZw==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/site-runtime-security-9cbd9c0d-ef1a-4292-a8e2-9f867dcd51db (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-n6XwE+qafDz7n+tcoPMCTQ==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-DZLEOF0B64v9v0g+m8UAmw==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-rRL4ytaE2gnKMZTUhGSp5Q==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-PCHmeVohPNLZ0p6zBlXXTQ==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-3J2+RID23eMB4Muu21E0hw==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 6
+   "seconds": 5
   },
   {
    "area": 2,
    "site": "julieedwards-info",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -848,36 +802,36 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://julieedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-A/UtYpprPRWZIliAHU+NSw==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://julieedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-2hb/Jf1BiCXsn47cwIV+uQ==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://julieedwards.info/accessibility (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-XZ3eJnN4p36kBuA1oHDdgQ==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://julieedwards.info/accessibility (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-WK5+BEQ+3z88dZnl73k5Rg==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://julieedwards.info/site-runtime-security-5b94ea15-87ba-4e61-b9f5-68a284d67b47 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-SBp5sOi/kRirbBiI66IFMQ==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://julieedwards.info/site-runtime-security-a27b31f5-43dc-4b56-a9f0-def2edf181af (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-LfplMJUj5DcF4tQZdMis4Q==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://julieedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-3RY01VlqyMyQ4aL4H+Dr1w==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://julieedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-MMBGAu1mhS8ssUgQXTbGpg==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://julieedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-YkJNgfCfyPChSM2dFz8V0w==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://julieedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-74x0Go380WxhJGVix/bgXw==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 6
+   "seconds": 5
   },
   {
    "area": 2,
    "site": "prelum",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -896,7 +850,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://prelum.dustinedwards.info/site-runtime-security-5e244cd1-af2b-4cba-9436-799bfd6c23da (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://prelum.dustinedwards.info/site-runtime-security-51604815-8272-4531-933f-642daff761bb (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -904,13 +858,13 @@
      "detail": "https://prelum.dustinedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 2,
    "site": "txasm",
    "check": "site-runtime-security",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -919,48 +873,48 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-9N0xzYUnHTPtfopbz5Zktg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-gG42hjbcnn49wMTrKBFSDQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/meetings (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-fy+V3p5BOphddmnd2ZT7hg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/meetings (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-o1SYVNP8MYBSP1gIkxIgTA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/site-runtime-security-de3c30d4-f757-45ca-b1fa-02e1aa5f29bf (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-ZmwU8AX9zWMJQb29YuaRJA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/site-runtime-security-ef3890cd-7593-417a-934f-c3e5900f6832 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-3BS59/r1MLEFm3tBvScIwg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-Mirbt6tlp7N1JvPl6wV0Zw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-KKIYpmA8xG92lX6Qu1zKVw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-nNjeFQ4yEl9LyJ6lDTjLrg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-tsIzMA+0V8k7F2wJgcB5Iw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 5
+   "seconds": 3
   },
   {
    "area": 3,
    "site": "capsid",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 3,
    "site": "capsid-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -972,19 +926,19 @@
    "area": 3,
    "site": "capsid-portal",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 3
   },
   {
    "area": 3,
    "site": "carrel-desk",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -996,19 +950,19 @@
    "area": 3,
    "site": "carrel-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 0
+   "seconds": 1
   },
   {
    "area": 3,
    "site": "dustinedwards-info",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1020,19 +974,19 @@
    "area": 3,
    "site": "dustinedwards-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 3,
    "site": "foxhound",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1044,19 +998,19 @@
    "area": 3,
    "site": "foxhound-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 3,
    "site": "foxing",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1068,19 +1022,19 @@
    "area": 3,
    "site": "foxing-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 3,
    "site": "germomics",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1092,19 +1046,19 @@
    "area": 3,
    "site": "home",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 3,
    "site": "txasm",
    "check": "site-runtime-sign-in",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -1122,7 +1076,19 @@
    "area": 4,
    "site": "bsw",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 3
+  },
+  {
+   "area": 4,
+   "site": "capsid",
+   "check": "prelum-content",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1132,21 +1098,45 @@
   },
   {
    "area": 4,
-   "site": "capsid",
+   "site": "capsomer",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 7
+   "seconds": 6
   },
   {
    "area": 4,
-   "site": "capsomer",
+   "site": "carrel",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 0
+  },
+  {
+   "area": 4,
+   "site": "dustinedwards-info",
+   "check": "prelum-content",
+   "ref": "v1.2.2",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 19
+  },
+  {
+   "area": 4,
+   "site": "enarratio",
+   "check": "prelum-content",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1156,45 +1146,9 @@
   },
   {
    "area": 4,
-   "site": "carrel",
-   "check": "prelum-content",
-   "ref": "v1.2.1",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 1
-  },
-  {
-   "area": 4,
-   "site": "dustinedwards-info",
-   "check": "prelum-content",
-   "ref": "v1.2.1",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 28
-  },
-  {
-   "area": 4,
-   "site": "enarratio",
-   "check": "prelum-content",
-   "ref": "v1.2.1",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 12
-  },
-  {
-   "area": 4,
    "site": "foxhound",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 3,
@@ -1216,37 +1170,37 @@
      "detail": "https://foxhoundapp.com/demos h4 follows h2"
     }
    ],
-   "seconds": 31
+   "seconds": 8
   },
   {
    "area": 4,
    "site": "foxing",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 68
+   "seconds": 17
   },
   {
    "area": 4,
    "site": "germomics",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 16
+   "seconds": 7
   },
   {
    "area": 4,
    "site": "indgamers",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1258,7 +1212,7 @@
    "area": 4,
    "site": "julieedwards-info",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1270,25 +1224,25 @@
    "area": 4,
    "site": "prelum",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 4,
    "site": "txasm",
    "check": "prelum-content",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 76
+   "seconds": 19
   },
   {
    "area": 5,
@@ -1462,19 +1416,19 @@
    "area": 6,
    "site": "bsw",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 4
+   "seconds": 3
   },
   {
    "area": 6,
    "site": "capsid",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1486,7 +1440,7 @@
    "area": 6,
    "site": "capsomer",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1498,19 +1452,19 @@
    "area": 6,
    "site": "carrel",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 6,
    "site": "dustinedwards-info",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1522,7 +1476,7 @@
    "area": 6,
    "site": "enarratio",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1534,34 +1488,24 @@
    "area": 6,
    "site": "foxhound",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 6,
    "site": "foxing",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "fail",
-   "errors": 36,
+   "errors": 30,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/ /home/harvest.webp is below the fold (y≈1402 at 390, y≈1502 at 1440) and no decoding=\"async\""
-    },
-    {
-     "severity": "error",
-     "check": "A2",
-     "detail": "https://foxing.app/ /home/harvest.webp is 600 px wide with no srcset and sizes, so every screen downloads the whole of it"
-    },
     {
      "severity": "error",
      "check": "A12",
@@ -1611,66 +1555,6 @@
      "severity": "error",
      "check": "A12",
      "detail": "https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.avif?w=480 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/the-time-machine-wells.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈250 at 390, y≈299 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/richard-ii-shakespeare.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈250 at 390, y≈299 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/the-practice-and-theory-of-bolshevism-russell.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈250 at 390, y≈299 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/the-four-just-men-wallace.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈560 at 390, y≈299 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/othello-shakespeare.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈560 at 390, y≈299 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/the-tragical-history-of-doctor-faustus-marlowe.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈560 at 390, y≈299 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/john-browns-body-benet.jpg.webp?w=240 is below the fold (y≈2309 at 390, y≈1350 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/lady-into-fox-garnett.jpg.webp?w=240 is below the fold (y≈2309 at 390, y≈1350 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/memoirs-of-a-foxhunting-man-sassoon.jpg.webp?w=240 is below the fold (y≈2751 at 390, y≈1350 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/memoirs-of-a-midget-mare.jpg.webp?w=240 is below the fold (y≈2751 at 390, y≈1350 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A5",
-     "detail": "https://foxing.app/books /media/covers/the-time-machine-wells.jpg.webp?w=240 is the largest image above the fold at 1440 px, likely the largest paint, and it is loading=\"lazy\""
-    },
-    {
-     "severity": "error",
-     "check": "A5",
-     "detail": "https://foxing.app/books /media/covers/the-time-machine-wells.jpg.webp?w=240 is the largest image above the fold at 1440 px, likely the largest paint, with no fetchpriority=\"high\""
     },
     {
      "severity": "error",
@@ -1724,13 +1608,53 @@
     },
     {
      "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/clubs /media/covers/a-christmas-carol-dickens.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈260 at 390, y≈310 at 1440), so it waits for layout"
+     "check": "A12",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.webp?w=80 Cache-Control is \"public, max-age=300\", not immutable"
     },
     {
      "severity": "error",
-     "check": "A7",
-     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=240 is 240 px wide for /media/covers/a-christmas-carol-dickens.jpg.webp?w=240 shown about 64 px wide at 1440 (DPR 1) on https://foxing.app/clubs: 3.8 times what the screen needs"
+     "check": "A12",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.webp?w=80 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
+    },
+    {
+     "severity": "error",
+     "check": "A3",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=80 answers 200 image/jpeg, not image/avif"
+    },
+    {
+     "severity": "error",
+     "check": "A12",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.webp?w=160 Cache-Control is \"public, max-age=300\", not immutable"
+    },
+    {
+     "severity": "error",
+     "check": "A12",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.webp?w=160 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
+    },
+    {
+     "severity": "error",
+     "check": "A3",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=160 answers 200 image/jpeg, not image/avif"
+    },
+    {
+     "severity": "error",
+     "check": "A12",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=80 Cache-Control is \"public, max-age=300\", not immutable"
+    },
+    {
+     "severity": "error",
+     "check": "A12",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=80 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
+    },
+    {
+     "severity": "error",
+     "check": "A12",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=160 Cache-Control is \"public, max-age=300\", not immutable"
+    },
+    {
+     "severity": "error",
+     "check": "A12",
+     "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=160 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
     }
    ],
    "seconds": 13
@@ -1739,31 +1663,31 @@
    "area": 6,
    "site": "germomics",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 6
+   "seconds": 5
   },
   {
    "area": 6,
    "site": "indgamers",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 6,
    "site": "julieedwards-info",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1775,31 +1699,31 @@
    "area": 6,
    "site": "prelum",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 6,
    "site": "txasm",
    "check": "site-runtime-images",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "area": 7,
    "site": "bsw",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 3,
@@ -1821,13 +1745,13 @@
      "detail": "https://bsw.dustin-edwards.workers.dev/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 45
+   "seconds": 24
   },
   {
    "area": 7,
    "site": "capsid",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -1836,7 +1760,7 @@
     {
      "severity": "warning",
      "check": "D4",
-     "detail": "https://capsid.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 54 KiB"
+     "detail": "https://capsid.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 53 KiB"
     },
     {
      "severity": "warning",
@@ -1854,13 +1778,13 @@
      "detail": "https://capsid.dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 30
+   "seconds": 20
   },
   {
    "area": 7,
    "site": "capsomer",
    "check": "site-runtime-speed-static",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -1877,22 +1801,27 @@
      "detail": "https://capsomer.dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 28
+   "seconds": 20
   },
   {
    "area": 7,
    "site": "carrel",
    "check": "site-runtime-speed-static",
-   "ref": "v1.5.0",
-   "status": "unmeasured",
+   "ref": "v1.6.0",
+   "status": "pass",
    "errors": 0,
-   "warnings": 2,
-   "unmeasured": 1,
+   "warnings": 4,
+   "unmeasured": 0,
    "findings": [
     {
-     "severity": "unmeasured",
-     "check": "A3",
-     "detail": "https://carrel.dustinedwards.info/ could not measure: mobile: PageSpeed Insights answered 400, so A1, A3, D2, D3, D4 and D6 were not measured"
+     "severity": "warning",
+     "check": "D4",
+     "detail": "https://carrel.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 16 KiB"
+    },
+    {
+     "severity": "warning",
+     "check": "A1",
+     "detail": "https://carrel.dustinedwards.info/ mobile: no Chrome field data for this page yet"
     },
     {
      "severity": "warning",
@@ -1905,14 +1834,13 @@
      "detail": "https://carrel.dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 26,
-   "detail": "A3: https://carrel.dustinedwards.info/ could not measure: mobile: PageSpeed Insights answered 400, so A1, A3, D2, D3, D4 and D6 were not measured"
+   "seconds": 16
   },
   {
    "area": 7,
    "site": "dustinedwards-info",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -1935,12 +1863,17 @@
    "area": 7,
    "site": "enarratio",
    "check": "site-runtime-speed-static",
-   "ref": "v1.5.0",
-   "status": "pass",
-   "errors": 0,
+   "ref": "v1.6.0",
+   "status": "fail",
+   "errors": 1,
    "warnings": 4,
    "unmeasured": 0,
    "findings": [
+    {
+     "severity": "error",
+     "check": "B1",
+     "detail": "https://enarratio.dustinedwards.info/example not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW"
+    },
     {
      "severity": "warning",
      "check": "D4",
@@ -1968,7 +1901,7 @@
    "area": 7,
    "site": "foxhound",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -1985,63 +1918,18 @@
      "detail": "https://foxhoundapp.com/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 40
+   "seconds": 31
   },
   {
    "area": 7,
    "site": "foxing",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
-   "status": "fail",
-   "errors": 9,
+   "ref": "v1.6.0",
+   "status": "pass",
+   "errors": 0,
    "warnings": 2,
    "unmeasured": 0,
    "findings": [
-    {
-     "severity": "error",
-     "check": "B1",
-     "detail": "https://foxing.app/clubs not from the edge on the second request: cf-cache-status BYPASS (first BYPASS), cache-control private, no-store, no-transform, colo DFW then DFW"
-    },
-    {
-     "severity": "error",
-     "check": "B7",
-     "detail": "https://foxing.app/clubs no ETag or Last-Modified, so a repeat visit downloads the page again"
-    },
-    {
-     "severity": "error",
-     "check": "E2",
-     "detail": "https://foxing.app/clubs a public page sent no-store, which keeps it out of the back/forward cache"
-    },
-    {
-     "severity": "error",
-     "check": "B1",
-     "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW"
-    },
-    {
-     "severity": "error",
-     "check": "B7",
-     "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y no ETag or Last-Modified, so a repeat visit downloads the page again"
-    },
-    {
-     "severity": "error",
-     "check": "E2",
-     "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y a public page sent no-store, which keeps it out of the back/forward cache"
-    },
-    {
-     "severity": "error",
-     "check": "B1",
-     "detail": "https://foxing.app/clubs/chapter-one-6cwc_b not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW"
-    },
-    {
-     "severity": "error",
-     "check": "B7",
-     "detail": "https://foxing.app/clubs/chapter-one-6cwc_b no ETag or Last-Modified, so a repeat visit downloads the page again"
-    },
-    {
-     "severity": "error",
-     "check": "E2",
-     "detail": "https://foxing.app/clubs/chapter-one-6cwc_b a public page sent no-store, which keeps it out of the back/forward cache"
-    },
     {
      "severity": "warning",
      "check": "A1",
@@ -2053,13 +1941,13 @@
      "detail": "https://foxing.app/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 50
+   "seconds": 40
   },
   {
    "area": 7,
    "site": "germomics",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2076,13 +1964,13 @@
      "detail": "https://germomics.com/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 40
+   "seconds": 29
   },
   {
    "area": 7,
    "site": "indgamers",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2099,13 +1987,13 @@
      "detail": "https://indgamers.com/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 28
+   "seconds": 32
   },
   {
    "area": 7,
    "site": "julieedwards-info",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2122,13 +2010,13 @@
      "detail": "https://julieedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 26
+   "seconds": 27
   },
   {
    "area": 7,
    "site": "prelum",
    "check": "site-runtime-speed-static",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 6,
@@ -2142,7 +2030,7 @@
     {
      "severity": "warning",
      "check": "D4",
-     "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 25 KiB"
+     "detail": "https://prelum.dustinedwards.info/ mobile Lighthouse unused-javascript: Est savings of 24 KiB"
     },
     {
      "severity": "warning",
@@ -2165,23 +2053,18 @@
      "detail": "https://prelum.dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 22
+   "seconds": 30
   },
   {
    "area": 7,
    "site": "txasm",
    "check": "site-runtime-speed",
-   "ref": "v1.5.0",
-   "status": "fail",
-   "errors": 1,
-   "warnings": 3,
+   "ref": "v1.6.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 2,
    "unmeasured": 0,
    "findings": [
-    {
-     "severity": "error",
-     "check": "B1",
-     "detail": "https://txasm.org/abstracts not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo EWR then EWR"
-    },
     {
      "severity": "warning",
      "check": "A1",
@@ -2189,16 +2072,11 @@
     },
     {
      "severity": "warning",
-     "check": "A3",
-     "detail": "https://txasm.org/ desktop Lighthouse performance 97 (bar 100)"
-    },
-    {
-     "severity": "warning",
      "check": "A1",
      "detail": "https://txasm.org/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 122
+   "seconds": 36
   },
   {
    "area": 8,
@@ -2210,7 +2088,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 8,
@@ -2219,21 +2097,16 @@
    "ref": "v1.1.0",
    "status": "pass",
    "errors": 0,
-   "warnings": 2,
+   "warnings": 1,
    "unmeasured": 0,
    "findings": [
-    {
-     "severity": "warning",
-     "check": "H4",
-     "detail": "https://mcp.dustinedwards.info/health serves 81e47a404fb055bb8defa664b6dd755ce146c6e1, not the branch head 1b7af0f329a6bafa1f1833310723a4b473c9f168 (https://github.com/DrDustinEdwards/capsid/commit/1b7af0f329a6bafa1f1833310723a4b473c9f168), committed 5 minutes ago"
-    },
     {
      "severity": "warning",
      "check": "H5",
      "detail": "https://github.com/DrDustinEdwards/capsid/blob/master/wrangler.jsonc.example .ops-audit.json leaves AI unprobed, but the config declares no such binding"
     }
    ],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "area": 8,
@@ -2254,16 +2127,10 @@
    "ref": "v1.1.0",
    "status": "pass",
    "errors": 0,
-   "warnings": 1,
+   "warnings": 0,
    "unmeasured": 0,
-   "findings": [
-    {
-     "severity": "warning",
-     "check": "H4",
-     "detail": "https://dustinedwards.info/health serves 988388a30550ddef4a070a25cb4908d9f4efce72, not the branch head 7bc9578d78840023f9d5cf250decf03852255fbd (https://github.com/DrDustinEdwards/dustinedwards-info/commit/7bc9578d78840023f9d5cf250decf03852255fbd), committed 5 minutes ago"
-    }
-   ],
-   "seconds": 3
+   "findings": [],
+   "seconds": 2
   },
   {
    "area": 8,
@@ -2314,7 +2181,7 @@
     {
      "severity": "warning",
      "check": "H4",
-     "detail": "https://foxing.app/health serves ad680aff1c8745ed2bfbbe74adcc01a96fe846db, not the branch head 7162ea44019185b40cf63bcfed33e2135e5666ad (https://github.com/DrDustinEdwards/foxing/commit/7162ea44019185b40cf63bcfed33e2135e5666ad), committed 11 minutes ago"
+     "detail": "https://foxing.app/health serves 7c045bd5f560567af4ea9ccab99ebd92c7ed7a20, not the branch head 117ecc601dedf1eb2076eba31a15ba1a851aac1e (https://github.com/DrDustinEdwards/foxing/commit/117ecc601dedf1eb2076eba31a15ba1a851aac1e), committed 1 minutes ago"
     }
    ],
    "seconds": 2
@@ -2326,10 +2193,16 @@
    "ref": "v1.1.0",
    "status": "pass",
    "errors": 0,
-   "warnings": 0,
+   "warnings": 1,
    "unmeasured": 0,
-   "findings": [],
-   "seconds": 1
+   "findings": [
+    {
+     "severity": "warning",
+     "check": "H4",
+     "detail": "https://admin-mcp.foxing.app/health serves 7c045bd5f560567af4ea9ccab99ebd92c7ed7a20, not the branch head 117ecc601dedf1eb2076eba31a15ba1a851aac1e (https://github.com/DrDustinEdwards/foxing/commit/117ecc601dedf1eb2076eba31a15ba1a851aac1e), committed 1 minutes ago"
+    }
+   ],
+   "seconds": 3
   },
   {
    "area": 8,
@@ -2353,7 +2226,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 2
   },
   {
    "area": 8,
@@ -2380,10 +2253,10 @@
     {
      "severity": "warning",
      "check": "H4",
-     "detail": "https://txasm.org/health serves 70fe0ebdb98f611c1db305536e4d47534490f5cd, not the branch head 5d1549459c7dc9157c49774e956a647f97d3470d (https://github.com/DrDustinEdwards/txasm/commit/5d1549459c7dc9157c49774e956a647f97d3470d), committed 4 minutes ago"
+     "detail": "https://txasm.org/health serves 9fb011fec6230a45d1c8d58da6e7d9fb3e458394, not the branch head 1424cd3f7d45c2054ff719a54bff1caaa16a333d (https://github.com/DrDustinEdwards/txasm/commit/1424cd3f7d45c2054ff719a54bff1caaa16a333d), committed 18 minutes ago"
     }
    ],
-   "seconds": 2
+   "seconds": 3
   },
   {
    "area": 9,
@@ -2395,7 +2268,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 227
+   "seconds": 220
   },
   {
    "area": 9,
@@ -2407,7 +2280,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 219
+   "seconds": 228
   },
   {
    "area": 9,
@@ -2419,7 +2292,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 237
+   "seconds": 233
   },
   {
    "area": 9,
@@ -2431,7 +2304,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 61
+   "seconds": 59
   },
   {
    "area": 9,
@@ -2443,7 +2316,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 238
+   "seconds": 236
   },
   {
    "area": 9,
@@ -2455,18 +2328,23 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 311
+   "seconds": 320
   },
   {
    "area": 9,
    "site": "foxhound",
    "check": "devkit-a11y",
    "ref": "v1.1.0",
-   "status": "pass",
-   "errors": 0,
+   "status": "fail",
+   "errors": 1,
    "warnings": 2,
    "unmeasured": 0,
    "findings": [
+    {
+     "severity": "error",
+     "check": "L1",
+     "detail": "https://foxhoundapp.com/ axe color-contrast (serious, WCAG) at 390-light: 3 elements, first `.fh-green`"
+    },
     {
      "severity": "warning",
      "check": "L1",
@@ -2478,7 +2356,7 @@
      "detail": "https://foxhoundapp.com/product/recovery heading levels skipped: h2 to h4 at `div.fh-recprev-grid-2 > div.fh-recprev-block-5:nth-of-type(1) > div > h4.fh-mk-kicker-gap.fh-tiny`, h2 to h4 at `h4#recovery-preview-payments`"
     }
    ],
-   "seconds": 203
+   "seconds": 200
   },
   {
    "area": 9,
@@ -2490,7 +2368,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 220
+   "seconds": 212
   },
   {
    "area": 9,
@@ -2502,7 +2380,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 214
+   "seconds": 210
   },
   {
    "area": 9,
@@ -2514,7 +2392,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 125
+   "seconds": 123
   },
   {
    "area": 9,
@@ -2538,7 +2416,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 67
+   "seconds": 64
   },
   {
    "area": 9,
@@ -2550,13 +2428,13 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 232
+   "seconds": 230
   },
   {
    "area": 10,
    "site": "capsid",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -2568,13 +2446,13 @@
      "detail": "https://capsid.dustinedwards.info/numbers/ \"Uptime, last 7 days\" (progress-ring): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 130
+   "seconds": 113
   },
   {
    "area": 10,
    "site": "capsid-portal",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 12,
@@ -2641,13 +2519,13 @@
      "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 58
+   "seconds": 62
   },
   {
    "area": 10,
    "site": "capsomer",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 35,
@@ -2829,25 +2707,25 @@
      "detail": "https://capsomer.dustinedwards.info/components/writing-progress/states?example=s-target \"Words typed, the last 7 days\" (bar): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 379
+   "seconds": 376
   },
   {
    "area": 10,
    "site": "carrel",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 5
+   "seconds": 2
   },
   {
    "area": 10,
    "site": "carrel-desk",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -2865,7 +2743,7 @@
    "area": 10,
    "site": "dustinedwards-info",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -2897,13 +2775,13 @@
      "detail": "https://dustinedwards.info/writing/site-search-on-d1 \"Search latency on dustinedwards.info, 25 requests, November \" (bar): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 257
+   "seconds": 208
   },
   {
    "area": 10,
    "site": "enarratio",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 337,
@@ -3410,13 +3288,13 @@
      "detail": "https://enarratio.dustinedwards.info/capsomer \"Testing by site this week\" (table+sparkline): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 386
+   "seconds": 379
   },
   {
    "area": 10,
    "site": "foxhound",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "fail",
    "errors": 2,
    "warnings": 14,
@@ -3503,13 +3381,13 @@
      "detail": "https://foxhoundapp.com/product/intelligence \"MRR by Plan\" (bar): no source line"
     }
    ],
-   "seconds": 161
+   "seconds": 200
   },
   {
    "area": 10,
    "site": "foxing",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -3541,13 +3419,13 @@
      "detail": "https://foxing.app/demos/year \"Top genres, 2026\" (bar): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 269
+   "seconds": 218
   },
   {
    "area": 10,
    "site": "germomics",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 3,
@@ -3569,13 +3447,13 @@
      "detail": "https://germomics.com/data/influenza-1918 \"Influenza deaths per week, London, June 1918 to May 1919\" (line): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 63
+   "seconds": 62
   },
   {
    "area": 10,
    "site": "home",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "unmeasured",
    "errors": 0,
    "warnings": 0,
@@ -3588,7 +3466,7 @@
    "area": 10,
    "site": "prelum",
    "check": "chart-audit",
-   "ref": "v1.2.1",
+   "ref": "v1.2.2",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -3615,13 +3493,13 @@
      "detail": "https://prelum.dustinedwards.info/ \"Dose and response\" (scatter): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 55
+   "seconds": 41
   },
   {
    "area": 11,
    "site": "bsw",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -3633,7 +3511,7 @@
    "area": 11,
    "site": "capsid",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -3645,7 +3523,7 @@
    "area": 11,
    "site": "capsid-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 21,
@@ -3757,25 +3635,25 @@
      "detail": "https://mcp.dustinedwards.info/ops/mcp conformance server-stateless: 4 check(s) do not apply here and were left out (sep-2575-server-rejects-undeclared-capability, sep-2575-missing-capability-http-400, sep-2575-http-server-no-independent-requests-on-stream, sep-2575-server-no-log-without-loglevel)"
     }
    ],
-   "seconds": 275
+   "seconds": 270
   },
   {
    "area": 11,
    "site": "capsomer",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 11,
    "site": "carrel",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -3787,7 +3665,7 @@
    "area": 11,
    "site": "carrel-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 35,
@@ -3969,13 +3847,13 @@
      "detail": "https://carrel-mcp.dustinedwards.info/mcp conformance caching: 2 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-read-caching-hints)"
     }
    ],
-   "seconds": 262
+   "seconds": 258
   },
   {
    "area": 11,
    "site": "dustinedwards-info",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -3987,7 +3865,7 @@
    "area": 11,
    "site": "dustinedwards-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 6,
@@ -4024,13 +3902,13 @@
      "detail": "https://admin-mcp.dustinedwards.info/mcp conformance caching: 3 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-list-caching-hints, sep-2549-resources-templates-list-caching-hints)"
     }
    ],
-   "seconds": 259
+   "seconds": 257
   },
   {
    "area": 11,
    "site": "enarratio",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4042,7 +3920,7 @@
    "area": 11,
    "site": "foxhound",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 17,
@@ -4134,13 +4012,13 @@
      "detail": "https://foxhoundapp.com/mcp conformance caching: 3 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-list-caching-hints, sep-2549-resources-templates-list-caching-hints)"
     }
    ],
-   "seconds": 274
+   "seconds": 268
   },
   {
    "area": 11,
    "site": "foxhound-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 22,
@@ -4257,13 +4135,13 @@
      "detail": "https://admin-mcp.foxhoundapp.com/mcp conformance caching: 3 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-list-caching-hints, sep-2549-resources-templates-list-caching-hints)"
     }
    ],
-   "seconds": 260
+   "seconds": 258
   },
   {
    "area": 11,
    "site": "foxing",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4275,7 +4153,7 @@
    "area": 11,
    "site": "foxing-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 13,
@@ -4347,25 +4225,25 @@
      "detail": "https://admin-mcp.foxing.app/mcp conformance caching: 3 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-list-caching-hints, sep-2549-resources-templates-list-caching-hints)"
     }
    ],
-   "seconds": 260
+   "seconds": 255
   },
   {
    "area": 11,
    "site": "germomics",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 3
   },
   {
    "area": 11,
    "site": "indgamers",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4377,7 +4255,7 @@
    "area": 11,
    "site": "julieedwards-info",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4389,7 +4267,7 @@
    "area": 11,
    "site": "prelum",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4401,7 +4279,7 @@
    "area": 11,
    "site": "txasm",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.5.0",
+   "ref": "v1.6.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,

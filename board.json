@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28T17:35:11.528Z",
+ "as_of": "2026-12-28T22:27:55.714Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -358,65 +358,9 @@
      "clean_days": 15
     },
     "foxing": {
-     "status": "missing",
-     "reason": "site-runtime-security: 6 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "H5",
-       "detail": "https://foxing.app/ (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-/C5mi4GhDQvJ6ZuPrGUO3Q==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-      },
-      {
-       "severity": "error",
-       "check": "H5",
-       "detail": "https://foxing.app/sitemap.xml (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
-      },
-      {
-       "severity": "error",
-       "check": "H5",
-       "detail": "https://foxing.app/books (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://foxing.app/books (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-EAEDsiabMQh/NG5KMBtv0w==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-      },
-      {
-       "severity": "error",
-       "check": "H5",
-       "detail": "https://foxing.app/site-runtime-security-3d70202d-16dc-4b0e-a280-b10385ddbdd8 (404) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://foxing.app/site-runtime-security-3d70202d-16dc-4b0e-a280-b10385ddbdd8 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-IsbUD2MTnSi2+CHJxBsEAg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-      },
-      {
-       "severity": "error",
-       "check": "H5",
-       "detail": "https://foxing.app/.well-known/security.txt (200) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-GchZ53N0Zrq2kGGztA0ruw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-      },
-      {
-       "severity": "error",
-       "check": "H5",
-       "detail": "https://foxing.app/ (405) Permissions-Policy denies accelerometer, autoplay, camera, cross-origin-isolated, display-capture, encrypted-media, fullscreen, geolocation, gyroscope, keyboard-map, magnetometer, microphone, midi, payment, picture-in-picture, screen-wake-lock, usb, xr-spatial-tracking, clipboard-read, clipboard-write, gamepad, hid, idle-detection, serial, unload: allows clipboard-write; got \"accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), clipboard-read=(), gamepad=(), hid=(), idle-detection=(), serial=(), unload=(), publickey-credentials-get=(self), clipboard-write=(self)\""
-      },
-      {
-       "severity": "warning",
-       "check": "C3",
-       "detail": "https://foxing.app/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-DocugTfnG9Q54C0756MExA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-12-24, after Verify security headers signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "carrel": {
      "status": "complete",
@@ -513,25 +457,9 @@
      "clean_days": 32
     },
     "home": {
-     "status": "missing",
-     "reason": "site-runtime-security: 1 errors",
-     "findings": [
-      {
-       "severity": "warning",
-       "check": "registry",
-       "detail": "https://home.dustinedwards.info is not in the site registry (sites.mjs): graded against the bare standard"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://home.dustinedwards.info/ is behind Cloudflare Access (dustinedwards.cloudflareaccess.com): the pages behind it were not graded"
-      },
-      {
-       "severity": "error",
-       "check": "D1",
-       "detail": "https://home.dustinedwards.info/.well-known/security.txt is behind Cloudflare Access; it must be public (RFC 9116)"
-      }
-     ]
+     "status": "unmeasured",
+     "reason": "signed-in-security could not measure: https://mcp.dustinedwards.info/reports/signed-in-security.json has no result for https://home.dustinedwards.info",
+     "findings": []
     }
    }
   },
@@ -1108,18 +1036,8 @@
     },
     "foxing": {
      "status": "missing",
-     "reason": "site-runtime-images: 36 errors",
+     "reason": "site-runtime-images: 30 errors",
      "findings": [
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/ /home/harvest.webp is below the fold (y≈1402 at 390, y≈1502 at 1440) and no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A2",
-       "detail": "https://foxing.app/ /home/harvest.webp is 600 px wide with no srcset and sizes, so every screen downloads the whole of it"
-      },
       {
        "severity": "error",
        "check": "A12",
@@ -1169,66 +1087,6 @@
        "severity": "error",
        "check": "A12",
        "detail": "https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.avif?w=480 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/the-time-machine-wells.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈250 at 390, y≈299 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/richard-ii-shakespeare.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈250 at 390, y≈299 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/the-practice-and-theory-of-bolshevism-russell.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈250 at 390, y≈299 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/the-four-just-men-wallace.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈560 at 390, y≈299 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/othello-shakespeare.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈560 at 390, y≈299 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/the-tragical-history-of-doctor-faustus-marlowe.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈560 at 390, y≈299 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/john-browns-body-benet.jpg.webp?w=240 is below the fold (y≈2309 at 390, y≈1350 at 1440) and loading=\"eager\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/lady-into-fox-garnett.jpg.webp?w=240 is below the fold (y≈2309 at 390, y≈1350 at 1440) and loading=\"eager\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/memoirs-of-a-foxhunting-man-sassoon.jpg.webp?w=240 is below the fold (y≈2751 at 390, y≈1350 at 1440) and loading=\"eager\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/memoirs-of-a-midget-mare.jpg.webp?w=240 is below the fold (y≈2751 at 390, y≈1350 at 1440) and loading=\"eager\""
-      },
-      {
-       "severity": "error",
-       "check": "A5",
-       "detail": "https://foxing.app/books /media/covers/the-time-machine-wells.jpg.webp?w=240 is the largest image above the fold at 1440 px, likely the largest paint, and it is loading=\"lazy\""
-      },
-      {
-       "severity": "error",
-       "check": "A5",
-       "detail": "https://foxing.app/books /media/covers/the-time-machine-wells.jpg.webp?w=240 is the largest image above the fold at 1440 px, likely the largest paint, with no fetchpriority=\"high\""
       },
       {
        "severity": "error",
@@ -1282,13 +1140,53 @@
       },
       {
        "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/clubs /media/covers/a-christmas-carol-dickens.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈260 at 390, y≈310 at 1440), so it waits for layout"
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.webp?w=80 Cache-Control is \"public, max-age=300\", not immutable"
       },
       {
        "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=240 is 240 px wide for /media/covers/a-christmas-carol-dickens.jpg.webp?w=240 shown about 64 px wide at 1440 (DPR 1) on https://foxing.app/clubs: 3.8 times what the screen needs"
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.webp?w=80 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
+      },
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=80 answers 200 image/jpeg, not image/avif"
+      },
+      {
+       "severity": "error",
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.webp?w=160 Cache-Control is \"public, max-age=300\", not immutable"
+      },
+      {
+       "severity": "error",
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.webp?w=160 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
+      },
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=160 answers 200 image/jpeg, not image/avif"
+      },
+      {
+       "severity": "error",
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=80 Cache-Control is \"public, max-age=300\", not immutable"
+      },
+      {
+       "severity": "error",
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=80 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
+      },
+      {
+       "severity": "error",
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=160 Cache-Control is \"public, max-age=300\", not immutable"
+      },
+      {
+       "severity": "error",
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/a-christmas-carol-dickens.jpg.avif?w=160 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
       }
      ]
     },
@@ -1415,30 +1313,9 @@
      "clean_days": 2
     },
     "txasm": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 1 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://txasm.org/abstracts not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=0, colo EWR then EWR"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://txasm.org/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A3",
-       "detail": "https://txasm.org/ desktop Lighthouse performance 97 (bar 100)"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://txasm.org/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 2
     },
     "bsw": {
      "status": "partial",
@@ -1451,91 +1328,45 @@
      "clean_days": 5
     },
     "foxing": {
-     "status": "missing",
-     "reason": "site-runtime-speed: 9 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/clubs not from the edge on the second request: cf-cache-status BYPASS (first BYPASS), cache-control private, no-store, no-transform, colo DFW then DFW"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/clubs no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "E2",
-       "detail": "https://foxing.app/clubs a public page sent no-store, which keeps it out of the back/forward cache"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "E2",
-       "detail": "https://foxing.app/clubs/well-read-mother-s-sanf6y a public page sent no-store, which keeps it out of the back/forward cache"
-      },
-      {
-       "severity": "error",
-       "check": "B1",
-       "detail": "https://foxing.app/clubs/chapter-one-6cwc_b not from the edge on the second request: cf-cache-status none (first none), cache-control private, no-store, no-transform, colo DFW then DFW"
-      },
-      {
-       "severity": "error",
-       "check": "B7",
-       "detail": "https://foxing.app/clubs/chapter-one-6cwc_b no ETag or Last-Modified, so a repeat visit downloads the page again"
-      },
-      {
-       "severity": "error",
-       "check": "E2",
-       "detail": "https://foxing.app/clubs/chapter-one-6cwc_b a public page sent no-store, which keeps it out of the back/forward cache"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://foxing.app/ mobile: no Chrome field data for this page yet"
-      },
-      {
-       "severity": "warning",
-       "check": "A1",
-       "detail": "https://foxing.app/ desktop: no Chrome field data for this page yet"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 1
     },
     "carrel": {
-     "status": "unmeasured",
-     "reason": "site-runtime-speed-static could not measure: A3: https://carrel.dustinedwards.info/ could not measure: mobile: PageSpeed Insights answered 400, so A1, A3, D2, D3, D4 and D6 were not measured",
+     "status": "partial",
+     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
+     "clean_days": 21
+    },
+    "enarratio": {
+     "status": "missing",
+     "reason": "site-runtime-speed-static: 1 errors",
      "findings": [
       {
-       "severity": "unmeasured",
-       "check": "A3",
-       "detail": "https://carrel.dustinedwards.info/ could not measure: mobile: PageSpeed Insights answered 400, so A1, A3, D2, D3, D4 and D6 were not measured"
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://enarratio.dustinedwards.info/example not from the edge on the second request: cf-cache-status MISS (first HIT), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW"
       },
       {
        "severity": "warning",
        "check": "D4",
-       "detail": "https://carrel.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 16 KiB"
+       "detail": "https://enarratio.dustinedwards.info/ mobile Lighthouse unused-css-rules: Est savings of 26 KiB"
       },
       {
        "severity": "warning",
        "check": "A1",
-       "detail": "https://carrel.dustinedwards.info/ desktop: no Chrome field data for this page yet"
+       "detail": "https://enarratio.dustinedwards.info/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "warning",
+       "check": "D4",
+       "detail": "https://enarratio.dustinedwards.info/ desktop Lighthouse unused-css-rules: Est savings of 26 KiB"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://enarratio.dustinedwards.info/ desktop: no Chrome field data for this page yet"
       }
      ]
-    },
-    "enarratio": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 5
     },
     "capsomer": {
      "status": "partial",
@@ -1782,9 +1613,25 @@
      "clean_days": 35
     },
     "foxhound": {
-     "status": "partial",
-     "reason": "failed on 2026-12-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 1
+     "status": "missing",
+     "reason": "devkit-a11y: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "L1",
+       "detail": "https://foxhoundapp.com/ axe color-contrast (serious, WCAG) at 390-light: 3 elements, first `.fh-green`"
+      },
+      {
+       "severity": "warning",
+       "check": "L1",
+       "detail": "https://foxhoundapp.com/product/recovery axe heading-order (moderate, best practice) at 1440-light, 1440-dark, 390-light, 390-dark: 2 elements, first `.fh-recprev-block-5 > div > .fh-mk-kicker-gap`"
+      },
+      {
+       "severity": "warning",
+       "check": "S2",
+       "detail": "https://foxhoundapp.com/product/recovery heading levels skipped: h2 to h4 at `div.fh-recprev-grid-2 > div.fh-recprev-block-5:nth-of-type(1) > div > h4.fh-mk-kicker-gap.fh-tiny`, h2 to h4 at `h4#recovery-preview-payments`"
+      }
+     ]
     },
     "foxing": {
      "status": "partial",
