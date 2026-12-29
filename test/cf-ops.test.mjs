@@ -140,15 +140,27 @@ test("cf is run in the project for a build and from the temp folder for an API c
   }
 });
 
-test("cf is found where npm workspaces install it, above the working directory", () => {
-  const root = mkdtempSync(join(tmpdir(), "cf-workspace-"));
+test("cf is the one npm workspaces install above the working directory, unless CF_CMD names another", () => {
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "cf-workspace-")));
+  const bin = join(root, "node_modules", ".bin", "cf");
+  const named = join(root, "named");
+  const here = process.cwd();
   try {
-    const bin = join(root, "node_modules", ".bin", "cf");
     mkdirSync(dirname(bin), { recursive: true });
     mkdirSync(join(root, "apps/web"), { recursive: true });
-    writeFileSync(bin, "");
-    assert.equal(projectCf(join(root, "apps/web")), bin);
+    for (const [file, says] of [
+      [bin, "workspace"],
+      [named, "named"],
+    ]) {
+      writeFileSync(file, `#!/bin/sh\necho ${says}\n`);
+      chmodSync(file, 0o755);
+    }
+    process.chdir(join(root, "apps/web"));
+    assert.equal(projectCf(process.cwd()), bin);
+    assert.equal(cf(["build"], { PATH: process.env.PATH }).out, "workspace\n");
+    assert.equal(cf(["build"], { PATH: process.env.PATH, CF_CMD: named }).out, "named\n");
   } finally {
+    process.chdir(here);
     rmSync(root, { recursive: true, force: true });
   }
 });
