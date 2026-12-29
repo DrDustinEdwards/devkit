@@ -9,14 +9,14 @@
 //   node bin/cf-ops.mjs rollback      PREVIOUS_VERSION_ID (or the last single-version deployment) to 100%
 //   node bin/cf-ops.mjs bookmark DB   the D1 Time Travel bookmark, as JSON
 //
-// CF_CMD is how cf is run: the deploy job uses the project's own copy (its `node_modules/.bin/cf` in the working directory, by absolute path, the one that built: cf-ops runs commands that read no project from a temp directory), the live
-// gate has no install and uses `npx --yes cf@<CF_VERSION>`.
+// CF_CMD is how cf is run where there is no install: the live gate and the bookmark step use `npx --yes cf@<CF_VERSION>`.
+// Without it, the project's own copy runs, the one that built (projectCf).
 
 import { spawnSync } from "node:child_process";
 import { randomBytes } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const UUID = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i;
@@ -127,12 +127,26 @@ export function readsProject(args) {
 }
 
 /**
+ * The project's own cf by absolute path, or "": `node_modules/.bin/cf` in the directory or above it, where npm workspaces
+ * install it. Absolute because commands that read no project run from a temp directory, where `npx` finds nothing.
+ * @param {string} from
+ * @returns {string}
+ */
+export function projectCf(from) {
+  const bin = join(from, "node_modules", ".bin", "cf");
+  if (existsSync(bin)) return bin;
+  const up = dirname(from);
+  return up === from ? "" : projectCf(up);
+}
+
+/**
  * @param {string[]} args cf's arguments
  * @param {NodeJS.ProcessEnv} env
  * @returns {{ ok: boolean, out: string, err: string }}
  */
 export function cf(args, env = process.env) {
-  const [bin, ...lead] = words(env.CF_CMD || "npx --no-install cf");
+  const own = env.CF_CMD ? "" : projectCf(process.cwd());
+  const [bin, ...lead] = own ? [own] : words(env.CF_CMD || "npx --no-install cf");
   const cwd = readsProject(args) ? process.cwd() : env.RUNNER_TEMP || tmpdir();
   const r = spawnSync(bin, [...lead, ...args], {
     encoding: "utf8",

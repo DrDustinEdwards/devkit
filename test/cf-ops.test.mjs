@@ -14,7 +14,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import test from "node:test";
 
 import {
@@ -28,6 +28,7 @@ import {
   mostServed,
   secretNames,
   versionIn,
+  projectCf,
 } from "../bin/cf-ops.mjs";
 
 const A = "11111111-1111-4111-8111-111111111111";
@@ -136,6 +137,19 @@ test("cf is run in the project for a build and from the temp folder for an API c
   } finally {
     rmSync(dir, { recursive: true, force: true });
     rmSync(temp, { recursive: true, force: true });
+  }
+});
+
+test("cf is found where npm workspaces install it, above the working directory", () => {
+  const root = mkdtempSync(join(tmpdir(), "cf-workspace-"));
+  try {
+    const bin = join(root, "node_modules", ".bin", "cf");
+    mkdirSync(dirname(bin), { recursive: true });
+    mkdirSync(join(root, "apps/web"), { recursive: true });
+    writeFileSync(bin, "");
+    assert.equal(projectCf(join(root, "apps/web")), bin);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
   }
 });
 

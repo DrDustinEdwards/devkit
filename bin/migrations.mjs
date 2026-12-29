@@ -331,11 +331,7 @@ function apply(
  * apply` runs remote, which is cf's default.
  */
 function applyCf(/** @type {string} */ dir, /** @type {string} */ database) {
-  // The repository's own cf by absolute path: cf runs its API calls outside the checkout (cf-ops), where `npx --no-install cf` finds nothing.
-  const env = {
-    ...process.env,
-    CF_CMD: process.env.CF_CMD || join(process.cwd(), "node_modules", ".bin", "cf"),
-  };
+  const env = process.env;
   const found = cf(["d1", "list", "--name", database], env);
   let id = "";
   try {
