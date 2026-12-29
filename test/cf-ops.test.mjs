@@ -14,7 +14,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import test from "node:test";
 
 import {
@@ -28,6 +28,7 @@ import {
   mostServed,
   secretNames,
   versionIn,
+  projectCf,
 } from "../bin/cf-ops.mjs";
 
 const A = "11111111-1111-4111-8111-111111111111";
@@ -136,6 +137,34 @@ test("cf is run in the project for a build and from the temp folder for an API c
   } finally {
     rmSync(dir, { recursive: true, force: true });
     rmSync(temp, { recursive: true, force: true });
+  }
+});
+
+test("cf is the one npm workspaces install above the working directory, unless CF_CMD names another", () => {
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "cf-workspace-")));
+  const bin = join(root, "node_modules", ".bin", "cf");
+  const named = join(root, "named");
+  const here = process.cwd();
+  try {
+    mkdirSync(dirname(bin), { recursive: true });
+    mkdirSync(join(root, "apps/web"), { recursive: true });
+    for (const [file, says] of [
+      [bin, "workspace"],
+      [named, "named"],
+    ]) {
+      writeFileSync(file, `#!/bin/sh\necho ${says}\n`);
+      chmodSync(file, 0o755);
+    }
+    process.chdir(join(root, "apps/web"));
+    assert.equal(projectCf(process.cwd()), bin);
+    assert.equal(cf(["build"], { PATH: process.env.PATH }).out, "workspace\n");
+    assert.equal(cf(["build"], { PATH: process.env.PATH, CF_CMD: named }).out, "named\n");
+    // A repository with no cf of its own never takes one from a directory above it.
+    mkdirSync(join(root, "other/.git"), { recursive: true });
+    assert.equal(projectCf(join(root, "other")), "");
+  } finally {
+    process.chdir(here);
+    rmSync(root, { recursive: true, force: true });
   }
 });
 
