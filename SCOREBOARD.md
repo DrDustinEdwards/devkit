@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-28 23:45 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-29 01:21 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -13,12 +13,12 @@ Newest run 2026-12-28 23:45 UTC. Filled only from the live checks and the verifi
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
-| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | · | +30007 | −3470 |
+| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | · | +30007 | −3470 |
 | 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | ❔ | +33215 | −9539 |
-| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | · | · | · | +52017 | −7048 |
+| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | +3950 | −382 |
 
 ## Why a cell is not complete
@@ -90,13 +90,8 @@ Builder: Complete shared images and media. Verifier: Re-sign partial devkit area
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 TXASM: Open and cannot change now: og:image only resolves on workers.dev because txasm.org is still WordPress (Apache). Closed: brand-image upload goes through prepareUpload (byte check, GPS strip), card has CORP cross-origin, placeholder is passed from the library row. Unverified: credit and ImageObject (no content pictures on the live pages). Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 BSW: Now serves the logo through /media with srcset and sizes, has Carrel's API (401 without a key), 6 sitemap image entries, and the images check passes. Open: the repo is not reachable from this session, so uploads, the library and placeholder could not be read; the share card is still only the logo card. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
-- ❌ Foxhound: site-runtime-images: 19 errors
-  - A6: https://foxhoundapp.com/product/disputes /extension/capture-dark.webp is below the fold (y≈7498 at 390, y≈7912 at 1440) and no decoding="async"
-  - A7: https://foxhoundapp.com/extension/capture-dark-phone.webp is 800 px wide for /extension/capture-dark.webp shown about 16 px wide at 390 (DPR 3) on https://foxhoundapp.com/product/disputes: 16.7 times what the screen needs
-  - A7: https://foxhoundapp.com/extension/capture-dark.webp is 2200 px wide for /extension/capture-dark.webp shown about 16 px wide at 1440 (DPR 1) on https://foxhoundapp.com/product/disputes: 137.5 times what the screen needs
-  - A6: https://foxhoundapp.com/product/disputes /extension/capture-light.webp is below the fold (y≈7524 at 390, y≈7938 at 1440) and no decoding="async"
-  - A7: https://foxhoundapp.com/extension/capture-light-phone.webp is 800 px wide for /extension/capture-light.webp shown about 16 px wide at 390 (DPR 3) on https://foxhoundapp.com/product/disputes: 16.7 times what the screen needs
-- ❌ Foxing: site-runtime-images: 30 errors
+- 🟡 Foxhound: failed on 2026-12-24, after Re-sign partial devkit areas signed; needs a fresh verifier
+- ❌ Foxing: site-runtime-images: 25 errors
   - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=260 Cache-Control is "public, max-age=300", not immutable
   - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=260 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT
   - A3: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.avif?w=260 answers 200 image/jpeg, not image/avif
@@ -178,8 +173,7 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 - 🟡 Capsid MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Dustin Edwards admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
-- ❌ Carrel MCP: site-runtime-ai-audit: 1 errors
-  - S1: https://carrel-mcp.dustinedwards.info/mcp 305 concurrent requests by one caller, none refused (statuses 200)
+- 🟡 Carrel MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxing admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 
 ### 12. Checks and tooling
