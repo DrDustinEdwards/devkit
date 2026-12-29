@@ -159,6 +159,9 @@ test("cf is the one npm workspaces install above the working directory, unless C
     assert.equal(projectCf(process.cwd()), bin);
     assert.equal(cf(["build"], { PATH: process.env.PATH }).out, "workspace\n");
     assert.equal(cf(["build"], { PATH: process.env.PATH, CF_CMD: named }).out, "named\n");
+    // A repository with no cf of its own never takes one from a directory above it.
+    mkdirSync(join(root, "other/.git"), { recursive: true });
+    assert.equal(projectCf(join(root, "other")), "");
   } finally {
     process.chdir(here);
     rmSync(root, { recursive: true, force: true });

@@ -128,7 +128,8 @@ export function readsProject(args) {
 
 /**
  * The project's own cf by absolute path, or "": `node_modules/.bin/cf` in the directory or above it, where npm workspaces
- * install it. Absolute because commands that read no project run from a temp directory, where `npx` finds nothing.
+ * install it, and never above the repository (its `.git`), since cf runs with the deploy token. Absolute because commands
+ * that read no project run from a temp directory, where `npx` finds nothing.
  * @param {string} from
  * @returns {string}
  */
@@ -136,7 +137,7 @@ export function projectCf(from) {
   const bin = join(from, "node_modules", ".bin", "cf");
   if (existsSync(bin)) return bin;
   const up = dirname(from);
-  return up === from ? "" : projectCf(up);
+  return up === from || existsSync(join(from, ".git")) ? "" : projectCf(up);
 }
 
 /**
