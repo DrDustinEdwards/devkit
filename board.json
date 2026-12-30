@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T15:05:52.938Z",
+ "as_of": "2026-12-30T16:34:07.693Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -191,15 +191,15 @@
      "clean_days": 37
     },
     "foxing": {
-     "status": "complete",
-     "reason": "prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (200 of 2,204 sitemap URLs crawled, --max-pages 200, no findings); all 2,204 carry lastmod.",
-     "evidence": [
-      "https://foxing.app/llms.txt",
-      "https://foxing.app/llms-full.txt",
-      "https://foxing.app/sitemap.xml",
-      "https://foxing.app/index.md"
-     ],
-     "clean_days": 37
+     "status": "unmeasured",
+     "reason": "prelum-audit could not measure: max-pages: https://foxing.app could not measure: --max-pages 200 was reached, so the rest of the pages were not audited",
+     "findings": [
+      {
+       "severity": "unmeasured",
+       "check": "max-pages",
+       "detail": "https://foxing.app could not measure: --max-pages 200 was reached, so the rest of the pages were not audited"
+      }
+     ]
     },
     "carrel": {
      "status": "complete",
