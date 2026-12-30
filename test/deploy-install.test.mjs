@@ -8,7 +8,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-import { build, gitDeps, lockRoot } from "../bin/deploy-install.mjs";
+import { build, gitDeps, lockRoot, needsBuild } from "../bin/deploy-install.mjs";
 
 const SHA = "a".repeat(40);
 
@@ -112,4 +112,11 @@ test("lockRoot finds the nearest lockfile folder, and build runs the git depende
     process.chdir(cwd);
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+test("needsBuild is true only for a package whose own script runs when it is packed", () => {
+  assert.equal(needsBuild({ scripts: { prepare: "npm run build" } }), true);
+  assert.equal(needsBuild({ scripts: { prepack: "tsc" } }), true);
+  assert.equal(needsBuild({ scripts: { test: "node --test", postinstall: "x" } }), false);
+  assert.equal(needsBuild({}), false);
 });

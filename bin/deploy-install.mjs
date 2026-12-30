@@ -7,7 +7,8 @@
 //                                                   directory that holds a package-lock.json (a Worker in a workspace
 //                                                   package installs the whole workspace), in three parts:
 //     1. `npm ci --ignore-scripts`: no dependency's install script runs in a job that holds the deploy token.
-//     2. each dependency the lockfile resolves from git is built from its locked commit: cloned, its own dependencies
+//     2. each dependency the lockfile resolves from git that has a `prepack`, `prepare` or `postpack` script is built from
+//        its locked commit: cloned, its own dependencies
 //        installed without scripts, packed (which runs its `prepare`, the build a package such as site-api or d1-dump
 //        ships no dist/ without) and unpacked over node_modules. npm skips that prepare under --ignore-scripts, and
 //        `npm rebuild` does not run it (npm 11 and 12 alike), so this does not lean on npm for it. Only the git
@@ -69,6 +70,14 @@ export function lockRoot(dir) {
   }
 }
 
+/**
+ * Whether packing a git dependency runs a script of its own. Without one, what `npm ci` unpacked from the locked commit is
+ * already the packed result, so there is nothing to build.
+ * @param {{ scripts?: Record<string, string> }} pkg
+ */
+export const needsBuild = ({ scripts = {} }) =>
+  ["prepack", "prepare", "postpack"].some((name) => scripts[name]);
+
 /** @param {string} command @param {string[]} args @param {string} [cwd] */
 const run = (command, args, cwd) => {
   const r = spawnSync(command, args, { stdio: "inherit", shell: false, cwd });
@@ -118,6 +127,8 @@ function main() {
   process.chdir(root);
   run("bash", ["-euo", "pipefail", "-c", DEFAULT_INSTALL]);
   for (const dep of gitDeps(JSON.parse(readFileSync("package-lock.json", "utf8")))) {
+    const installed = join("node_modules", dep.name, "package.json");
+    if (!needsBuild(JSON.parse(readFileSync(installed, "utf8")))) continue;
     console.log(`Building ${dep.name} at ${dep.sha} from git`);
     build(dep);
   }
