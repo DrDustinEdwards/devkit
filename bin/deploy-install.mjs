@@ -7,7 +7,8 @@
 //                                                   directory that holds a package-lock.json (a Worker in a workspace
 //                                                   package installs the whole workspace), in three parts:
 //     1. `npm ci --ignore-scripts`: no dependency's install script runs in a job that holds the deploy token.
-//     2. each dependency the lockfile resolves from git is built from its locked commit: cloned, its own dependencies
+//     2. each dependency the lockfile resolves from git that has a `prepack`, `prepare` or `postpack` script is built from
+//        its locked commit: cloned, its own dependencies
 //        installed without scripts, packed (which runs its `prepare`, the build a package such as site-api or d1-dump
 //        ships no dist/ without) and unpacked over node_modules. npm skips that prepare under --ignore-scripts, and
 //        `npm rebuild` does not run it (npm 11 and 12 alike), so this does not lean on npm for it. Only the git
@@ -69,6 +70,19 @@ export function lockRoot(dir) {
   }
 }
 
+/**
+ * The dependencies to build: those whose own script runs when packed. For the rest, what `npm ci` unpacked from the locked
+ * commit is already the packed result. `gitDeps` has refused a nested one, so each is at node_modules/<name>.
+ * @param {{ name: string, url: string, sha: string }[]} deps
+ * @param {string} root
+ */
+export const toBuild = (deps, root) =>
+  deps.filter(({ name }) => {
+    const manifest = readFileSync(join(root, "node_modules", name, "package.json"), "utf8");
+    const { scripts = {} } = JSON.parse(manifest);
+    return ["prepack", "prepare", "postpack"].some((script) => scripts[script]);
+  });
+
 /** @param {string} command @param {string[]} args @param {string} [cwd] */
 const run = (command, args, cwd) => {
   const r = spawnSync(command, args, { stdio: "inherit", shell: false, cwd });
@@ -117,7 +131,8 @@ function main() {
   }
   process.chdir(root);
   run("bash", ["-euo", "pipefail", "-c", DEFAULT_INSTALL]);
-  for (const dep of gitDeps(JSON.parse(readFileSync("package-lock.json", "utf8")))) {
+  const locked = gitDeps(JSON.parse(readFileSync("package-lock.json", "utf8")));
+  for (const dep of toBuild(locked, root)) {
     console.log(`Building ${dep.name} at ${dep.sha} from git`);
     build(dep);
   }
