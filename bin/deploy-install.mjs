@@ -71,12 +71,17 @@ export function lockRoot(dir) {
 }
 
 /**
- * Whether packing a git dependency runs a script of its own. Without one, what `npm ci` unpacked from the locked commit is
- * already the packed result, so there is nothing to build.
- * @param {{ scripts?: Record<string, string> }} pkg
+ * The dependencies to build: those whose own script runs when packed. For the rest, what `npm ci` unpacked from the locked
+ * commit is already the packed result. `gitDeps` has refused a nested one, so each is at node_modules/<name>.
+ * @param {{ name: string, url: string, sha: string }[]} deps
+ * @param {string} root
  */
-export const needsBuild = ({ scripts = {} }) =>
-  ["prepack", "prepare", "postpack"].some((name) => scripts[name]);
+export const toBuild = (deps, root) =>
+  deps.filter(({ name }) => {
+    const manifest = readFileSync(join(root, "node_modules", name, "package.json"), "utf8");
+    const { scripts = {} } = JSON.parse(manifest);
+    return ["prepack", "prepare", "postpack"].some((script) => scripts[script]);
+  });
 
 /** @param {string} command @param {string[]} args @param {string} [cwd] */
 const run = (command, args, cwd) => {
@@ -126,9 +131,8 @@ function main() {
   }
   process.chdir(root);
   run("bash", ["-euo", "pipefail", "-c", DEFAULT_INSTALL]);
-  for (const dep of gitDeps(JSON.parse(readFileSync("package-lock.json", "utf8")))) {
-    const installed = join("node_modules", dep.name, "package.json");
-    if (!needsBuild(JSON.parse(readFileSync(installed, "utf8")))) continue;
+  const locked = gitDeps(JSON.parse(readFileSync("package-lock.json", "utf8")));
+  for (const dep of toBuild(locked, root)) {
     console.log(`Building ${dep.name} at ${dep.sha} from git`);
     build(dep);
   }

@@ -8,7 +8,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-import { build, gitDeps, lockRoot, needsBuild } from "../bin/deploy-install.mjs";
+import { build, gitDeps, lockRoot, toBuild } from "../bin/deploy-install.mjs";
 
 const SHA = "a".repeat(40);
 
@@ -114,9 +114,28 @@ test("lockRoot finds the nearest lockfile folder, and build runs the git depende
   }
 });
 
-test("needsBuild is true only for a package whose own script runs when it is packed", () => {
-  assert.equal(needsBuild({ scripts: { prepare: "npm run build" } }), true);
-  assert.equal(needsBuild({ scripts: { prepack: "tsc" } }), true);
-  assert.equal(needsBuild({ scripts: { test: "node --test", postinstall: "x" } }), false);
-  assert.equal(needsBuild({}), false);
+test("toBuild keeps only the git dependencies whose own script runs when they are packed", () => {
+  const root = mkdtempSync(join(tmpdir(), "deploy-install-pick-"));
+  try {
+    const scripts = {
+      built: { prepare: "npm run build" },
+      packed: { prepack: "tsc" },
+      plain: { test: "node --test", postinstall: "x" },
+      bare: undefined,
+    };
+    for (const [name, own] of Object.entries(scripts)) {
+      mkdirSync(join(root, "node_modules", name), { recursive: true });
+      writeFileSync(
+        join(root, "node_modules", name, "package.json"),
+        JSON.stringify({ scripts: own }),
+      );
+    }
+    const deps = Object.keys(scripts).map((name) => ({ name, url: "", sha: SHA }));
+    assert.deepEqual(
+      toBuild(deps, root).map((dep) => dep.name),
+      ["built", "packed"],
+    );
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });
