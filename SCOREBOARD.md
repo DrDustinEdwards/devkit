@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-31 15:19 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2026-12-31 19:21 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -13,7 +13,7 @@ Newest run 2026-12-31 15:19 UTC. Filled only from the live checks and the verifi
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
-| 6. Images and media | ✅ | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | · | +30007 | −3470 |
+| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | · | +30007 | −3470 |
 | 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
@@ -86,22 +86,18 @@ Builder: Complete Carrel editing contract. Verifier: Re-sign partial devkit area
 Builder: Complete shared images and media. Verifier: Re-sign partial devkit areas.
 
 - 🟡 dustinedwards.info: Open: the cohort photos on /teaching/phage-discovery carry no placeholder (the library picture on /about does). Closed and seen live: size URLs immutable, sitemap image entries, own post cards, Carrel share-image field, diagram sizes wired, transcript link on the home audio. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings. No diagram image was live to see.
-- ❌ Germomics: site-runtime-images: 4 errors
-  - A12: https://germomics.com/media/rabies-day-out/edgar-allen-poe-795.webp.webp?v=ac0878dd10e1&amp;w=750 Cache-Control is "public, max-age=300", not immutable
-  - A12: https://germomics.com/media/rabies-day-out/edgar-allen-poe-795.webp.webp?v=ac0878dd10e1&amp;w=750 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT
-  - A12: https://germomics.com/media/rabies-day-out/edgar-allen-poe-795.webp.avif?v=ac0878dd10e1&amp;w=750 Cache-Control is "public, max-age=300", not immutable
-  - A12: https://germomics.com/media/rabies-day-out/edgar-allen-poe-795.webp.avif?v=ac0878dd10e1&amp;w=750 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT
+- 🟡 Germomics: failed on 2026-12-02, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 julieedwards.info: failed on 2026-12-06, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 TXASM: Open and cannot change now: og:image only resolves on workers.dev because txasm.org is still WordPress (Apache). Closed: brand-image upload goes through prepareUpload (byte check, GPS strip), card has CORP cross-origin, placeholder is passed from the library row. Unverified: credit and ImageObject (no content pictures on the live pages). Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 BSW: Now serves the logo through /media with srcset and sizes, has Carrel's API (401 without a key), 6 sitemap image entries, and the images check passes. Open: the repo is not reachable from this session, so uploads, the library and placeholder could not be read; the share card is still only the logo card. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 Foxhound: failed on 2026-12-24, after Re-sign partial devkit areas signed; needs a fresh verifier
-- ❌ Foxing: site-runtime-images: 68 errors
-  - A6: https://foxing.app/ /brand/wordmark-primary.svg is below the fold (y≈4116 at 390, y≈3069 at 1440) and not lazy (no loading attribute), no decoding="async"
-  - A6: https://foxing.app/ /brand/wordmark-dark.svg is below the fold (y≈4259 at 390, y≈3311 at 1440) and not lazy (no loading attribute), no decoding="async"
-  - A5: https://foxing.app/ /brand/wordmark-white.svg is the largest image above the fold at 390 px, likely the largest paint, with no fetchpriority="high"
-  - A5: https://foxing.app/ /brand/wordmark-white.svg is the largest image above the fold at 1440 px, likely the largest paint, with no fetchpriority="high"
+- ❌ Foxing: site-runtime-images: 26 errors
   - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=80 Cache-Control is "public, max-age=300", not immutable
+  - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=80 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT
+  - A3: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.avif?w=80 answers 200 image/jpeg, not image/avif
+  - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=160 Cache-Control is "public, max-age=300", not immutable
+  - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=160 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT
 - Not checked, Capsid Portal, Carrel Desk, and Home pages behind sign-in: a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views, the household's records) are not checked live
 
 ### 7. Speed and caching

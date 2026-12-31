@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31T15:19:52.315Z",
+ "as_of": "2026-12-31T19:21:14.245Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -194,96 +194,6 @@
      "status": "unmeasured",
      "reason": "prelum-audit could not measure: max-pages: https://foxing.app could not measure: --max-pages 200 was reached, so the rest of the pages were not audited",
      "findings": [
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/awards 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/picks 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/clubs 5 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/journal 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/journal/archive 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/about 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/accessibility 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/features 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/compare 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/pricing 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/guide 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/own-books 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/extension 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/foxing-reader 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/privacy 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/terms 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/support 4 images and none has loading=\"lazy\""
-      },
-      {
-       "severity": "warning",
-       "check": "image-lazy-missing",
-       "detail": "https://foxing.app/delete-account 4 images and none has loading=\"lazy\""
-      },
       {
        "severity": "unmeasured",
        "check": "max-pages",
@@ -1086,30 +996,9 @@
      "clean_days": 38
     },
     "germomics": {
-     "status": "missing",
-     "reason": "site-runtime-images: 4 errors",
-     "findings": [
-      {
-       "severity": "error",
-       "check": "A12",
-       "detail": "https://germomics.com/media/rabies-day-out/edgar-allen-poe-795.webp.webp?v=ac0878dd10e1&w=750 Cache-Control is \"public, max-age=300\", not immutable"
-      },
-      {
-       "severity": "error",
-       "check": "A12",
-       "detail": "https://germomics.com/media/rabies-day-out/edgar-allen-poe-795.webp.webp?v=ac0878dd10e1&w=750 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
-      },
-      {
-       "severity": "error",
-       "check": "A12",
-       "detail": "https://germomics.com/media/rabies-day-out/edgar-allen-poe-795.webp.avif?v=ac0878dd10e1&w=750 Cache-Control is \"public, max-age=300\", not immutable"
-      },
-      {
-       "severity": "error",
-       "check": "A12",
-       "detail": "https://germomics.com/media/rabies-day-out/edgar-allen-poe-795.webp.avif?v=ac0878dd10e1&w=750 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT"
-      }
-     ]
+     "status": "partial",
+     "reason": "failed on 2026-12-02, after Re-sign partial devkit areas signed; needs a fresh verifier",
+     "clean_days": 16
     },
     "julieedwards-info": {
      "status": "partial",
@@ -1147,28 +1036,8 @@
     },
     "foxing": {
      "status": "missing",
-     "reason": "site-runtime-images: 68 errors",
+     "reason": "site-runtime-images: 26 errors",
      "findings": [
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/ /brand/wordmark-primary.svg is below the fold (y≈4116 at 390, y≈3069 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/ /brand/wordmark-dark.svg is below the fold (y≈4259 at 390, y≈3311 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A5",
-       "detail": "https://foxing.app/ /brand/wordmark-white.svg is the largest image above the fold at 390 px, likely the largest paint, with no fetchpriority=\"high\""
-      },
-      {
-       "severity": "error",
-       "check": "A5",
-       "detail": "https://foxing.app/ /brand/wordmark-white.svg is the largest image above the fold at 1440 px, likely the largest paint, with no fetchpriority=\"high\""
-      },
       {
        "severity": "error",
        "check": "A12",
@@ -1237,27 +1106,7 @@
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/books /brand/wordmark-primary.svg is below the fold (y≈6179 at 390, y≈2897 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /brand/wordmark-dark.svg is below the fold (y≈6322 at 390, y≈3139 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/picks /brand/wordmark-primary.svg is below the fold (y≈2746 at 390, y≈2610 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/picks /brand/wordmark-dark.svg is below the fold (y≈2889 at 390, y≈2852 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/clubs /brand/wordmark-dark.svg is below the fold (y≈943 at 390, y≈1088 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
+       "detail": "https://foxing.app/awards /brand/wordmark-primary.svg is loading=\"lazy\" above the fold (y≈650 at 390, y≈712 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
@@ -1312,182 +1161,17 @@
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /brand/wordmark-primary.svg is below the fold (y≈3257 at 390, y≈2607 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
+       "detail": "https://foxing.app/about /brand/wordmark-primary.svg is loading=\"lazy\" above the fold (y≈533 at 390, y≈426 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /brand/wordmark-dark.svg is below the fold (y≈3400 at 390, y≈2849 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
+       "detail": "https://foxing.app/about /brand/wordmark-dark.svg is loading=\"lazy\" above the fold (y≈676 at 390, y≈668 at 1440), so it waits for layout"
       },
       {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/journal/archive /brand/wordmark-primary.svg is below the fold (y≈7145 at 390, y≈5371 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/journal/archive /brand/wordmark-dark.svg is below the fold (y≈7288 at 390, y≈5613 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/accessibility /brand/wordmark-dark.svg is below the fold (y≈1100 at 390, y≈1036 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/features /brand/wordmark-primary.svg is below the fold (y≈3338 at 390, y≈2478 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/features /brand/wordmark-dark.svg is below the fold (y≈3481 at 390, y≈2720 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/compare /brand/wordmark-primary.svg is below the fold (y≈2890 at 390, y≈2846 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/compare /brand/wordmark-dark.svg is below the fold (y≈3033 at 390, y≈3088 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/pricing /brand/wordmark-dark.svg is below the fold (y≈943 at 390, y≈1017 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/guide /brand/wordmark-primary.svg is below the fold (y≈2000 at 390, y≈1603 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/guide /brand/wordmark-dark.svg is below the fold (y≈2143 at 390, y≈1845 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/own-books /brand/wordmark-primary.svg is below the fold (y≈1925 at 390, y≈1606 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/own-books /brand/wordmark-dark.svg is below the fold (y≈2068 at 390, y≈1848 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/extension /brand/wordmark-primary.svg is below the fold (y≈1757 at 390, y≈1452 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/extension /brand/wordmark-dark.svg is below the fold (y≈1900 at 390, y≈1694 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/foxing-reader /brand/wordmark-primary.svg is below the fold (y≈3938 at 390, y≈3168 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/foxing-reader /brand/wordmark-dark.svg is below the fold (y≈4081 at 390, y≈3410 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/privacy /brand/wordmark-primary.svg is below the fold (y≈10352 at 390, y≈7272 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/privacy /brand/wordmark-dark.svg is below the fold (y≈10495 at 390, y≈7514 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/terms /brand/wordmark-primary.svg is below the fold (y≈8816 at 390, y≈6552 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/terms /brand/wordmark-dark.svg is below the fold (y≈8959 at 390, y≈6794 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/support /brand/wordmark-primary.svg is below the fold (y≈1292 at 390, y≈1204 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/support /brand/wordmark-dark.svg is below the fold (y≈1435 at 390, y≈1446 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/delete-account /brand/wordmark-primary.svg is below the fold (y≈1989 at 390, y≈1582 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/delete-account /brand/wordmark-dark.svg is below the fold (y≈2132 at 390, y≈1824 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/813-leblanc /brand/wordmark-primary.svg is below the fold (y≈2613 at 390, y≈1894 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/813-leblanc /brand/wordmark-dark.svg is below the fold (y≈2756 at 390, y≈2136 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/a-bid-for-fortune-boothby /brand/wordmark-primary.svg is below the fold (y≈2685 at 390, y≈1824 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/a-bid-for-fortune-boothby /brand/wordmark-dark.svg is below the fold (y≈2829 at 390, y≈2066 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/a-bride-of-a-summers-day-pirkis /brand/wordmark-primary.svg is below the fold (y≈2619 at 390, y≈1785 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/a-bride-of-a-summers-day-pirkis /brand/wordmark-dark.svg is below the fold (y≈2763 at 390, y≈2027 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/a-christmas-carol-dickens /brand/wordmark-primary.svg is below the fold (y≈2750 at 390, y≈1922 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/a-christmas-carol-dickens /brand/wordmark-dark.svg is below the fold (y≈2894 at 390, y≈2164 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/a-confession-tolstoy /brand/wordmark-primary.svg is below the fold (y≈2628 at 390, y≈1824 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books/a-confession-tolstoy /brand/wordmark-dark.svg is below the fold (y≈2772 at 390, y≈2066 at 1440) and not lazy (no loading attribute), no decoding=\"async\""
+       "severity": "warning",
+       "check": "C2",
+       "detail": "https://foxing.app/foxing-reader-card.png the og:image is 2400 by 1260, not 1200 by 630"
       }
      ]
     },
