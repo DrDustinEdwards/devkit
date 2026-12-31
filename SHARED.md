@@ -89,7 +89,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./render/diagram-draw`: `mermaidConfig`, `drawDiagrams`, `pruneDiagrams`, `auditDiagramSvg`, `DIAGRAM_ROLE_NAMES`
 - bins: `prelum-audit`, `prelum-chart-audit`, `prelum-content`, `prelum-icons`, `prelum-indexnow`, `prelum-lastmod`, `prelum-markdown`
 
-## site-runtime 1.6.2 (DrDustinEdwards/site-runtime)
+## site-runtime 1.7.1 (DrDustinEdwards/site-runtime)
 
 - `.`: `LOGOUT_HEADERS`, `OWASP_SKIPPED`, `STANDARD_SECURITY_HEADERS`, `UPLOAD_HEADERS`, `applyHeaderSet`, `buildSecurityHeaders`, `hostCookie`, `CLOUDFLARE_WEB_ANALYTICS`, `cloudflareBeaconAttributes`, `cloudflareBeaconPinned`, `searchForAgentsMeta`, `CSP_REPORT_GROUP`, `CSP_REPORT_PATH`, `broadSource`, `buildContentSecurityPolicy`, `buildPolicy`, `generateNonce`, `integrityHash`, `integrityPolicy`, `reportingEndpoints`, `scriptHash`, `MAX_REPORT_BYTES`, `MAX_REPORTS`, `receiveCspReport`, `reportBodies`, `summarizeReport`, `trimReportUrl`, `checkSecurityHeaders`, `checkSecurityTxt`, `failures`, `parsePolicy`, `OWASP_RECOMMENDED`, `OWASP_REMOVE`, `OWASP_SOURCE`
 - `./headers`: `permissionsAllowingSelf`, `corpFor`, `entryOverrides`, `buildSecurityHeaders`, `hostCookie`, `cookiePairs`, `readCookie`, `applyHeaderSet`, `headersFile`, `OWASP_SKIPPED`, `PERMISSIONS_POLICY_UNRECOGNIZED`, `STANDARD_SECURITY_HEADERS`, `LOGOUT_HEADERS`, `HSTS_PRELOAD`, `PASSKEY_OVERRIDES`, `UPLOAD_HEADERS`
@@ -124,6 +124,7 @@ Each job has one owner. A site's MCP server that serves a tool for a job it does
 - `./time`: `toSqlTime`, `parseSqlTime`, `toDate`, `toMs`, `monthKey`, `addDays`, `dayKey`, `withTimeout`
 - `./google-service-account`: `parseServiceAccountKey`, `clearServiceAccountTokens`, `serviceAccountToken`, `GOOGLE_TOKEN_URL`
 - `./signed-token`: `signToken`, `readSignedToken`
+- `./signup-source`: `signupVia`
 - `./turnstile`: `mountTurnstile`, `verifyTurnstile`, `TURNSTILE_ORIGIN`, `SITEVERIFY_URL`, `turnstileSiteKey`
 - `./sign-in-path`: `signInHref`, `SIGN_IN_PATH`, `CONFIRM_PATH`
 - `./sign-in`: `signInOptions`, `signInMethods`, `turnstileSiteKey`, `CONFIRM_PATH`, `EMAIL_CONFIRM_PATH`, `SIGN_IN_EXPIRES_IN_SECONDS`, `SIGN_IN_EXPIRES_IN_WORDS`, `SIGN_IN_PATH`, `SIGN_IN_LINK_WORDS`, `confirmEmailLink`, `confirmSignInLink`, `emailConfirmURL`, `emailLinkResult`, `signInLinkProblem`, `AUTH_EVENTS_DEVICE_SQL`, `AUTH_EVENTS_SQL`, `DEVICE_COOKIE`, `SESSION_DETAILS_SQL`, `SESSION_TOUCH_SECONDS`, `FRESH_SECONDS`, `PASSKEY_OFFER_DAYS`, `SECURITY_NOTICE_KINDS`, `SessionNotFresh`, `accountPasskeys`, `accountSessions`, `coarseLocation`, `deviceName`, `dismissPasskeyOffer`, `needsSecondPasskey`, `passkeyLabel`, `passkeyLastUsed`, `passkeyProvider`, `passkeyRows`, `requireFreshSession`, `revokeSessionById`, `securityHistory`, `sessionIsFresh`, `sessionLookup`, `sessionRows`, `sessionTouch`, `shouldOfferPasskey`, `APP_CODE_PATH`, `APP_CODE_RATE_LIMIT`, `CODE_EMAIL_RULES`, `LINK_EMAIL_RULES`, `PASSKEY_FAILURE_RULES`, `SESSION_IDLE_SECONDS`, `SESSION_SECONDS`, `SIGN_IN_CODE_PATH`, `SIGN_IN_FAILURE_RULES`, `TURNSTILE_OFF_UNTIL_KEYS`, `pruneAuthEvents`, `pruneAuthEventsJob`, `pruneExpiredAuth`
