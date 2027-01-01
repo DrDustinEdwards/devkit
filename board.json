@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01T15:44:27.940Z",
+ "as_of": "2027-01-01T16:37:51.822Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -1036,7 +1036,7 @@
     },
     "foxing": {
      "status": "missing",
-     "reason": "site-runtime-images: 151 errors",
+     "reason": "site-runtime-images: 162 errors",
      "findings": [
       {
        "severity": "error",
@@ -1047,6 +1047,11 @@
        "severity": "error",
        "check": "A7",
        "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/: 2.0 times what the screen needs"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://foxing.app/media/covers/art/sailing-alone-around-the-world-slocum.jpg.avif?w=260 is 260 px wide for /media/covers/art/sailing-alone-around-the-world-slocum.jpg.webp?w=130 shown about 150 px wide at 1440 (DPR 1) on https://foxing.app/: 1.7 times what the screen needs"
       },
       {
        "severity": "error",
@@ -1067,6 +1072,21 @@
        "severity": "error",
        "check": "A6",
        "detail": "https://foxing.app/ preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈5679 at 390, y≈4336 at 1440), ahead of what the screen shows"
+      },
+      {
+       "severity": "error",
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 answers 400"
+      },
+      {
+       "severity": "error",
+       "check": "A3",
+       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 answers 400 text/plain;charset=UTF-8, not image/avif"
+      },
+      {
+       "severity": "error",
+       "check": "A12",
+       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 answers 400"
       },
       {
        "severity": "error",
@@ -1111,47 +1131,47 @@
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/the-forsyte-saga-galsworthy.jpg.webp?w=240 is below the fold (y≈989 at 390, y≈1201 at 1440) and loading=\"eager\""
+       "detail": "https://foxing.app/awards /media/covers/art/the-forsyte-saga-galsworthy.jpg.webp?w=260 is below the fold (y≈989 at 390, y≈1201 at 1440) and loading=\"eager\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/arrowsmith-lewis.jpg.webp?w=240 is below the fold (y≈1281 at 390, y≈1601 at 1440) and loading=\"eager\""
+       "detail": "https://foxing.app/awards /media/covers/art/arrowsmith-lewis.jpg.webp?w=260 is below the fold (y≈1281 at 390, y≈1601 at 1440) and loading=\"eager\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/babbitt-lewis.jpg.webp?w=240 is below the fold (y≈1573 at 390, y≈1974 at 1440) and loading=\"eager\""
+       "detail": "https://foxing.app/awards /media/covers/art/babbitt-lewis.jpg.webp?w=260 is below the fold (y≈1573 at 390, y≈1974 at 1440) and loading=\"eager\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/dodsworth-lewis.jpg.webp?w=240 is below the fold (y≈1865 at 390, y≈2347 at 1440) and loading=\"eager\""
+       "detail": "https://foxing.app/awards /media/covers/art/dodsworth-lewis.jpg.webp?w=260 is below the fold (y≈1865 at 390, y≈2347 at 1440) and loading=\"eager\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/scarlet-sister-mary-peterkin.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈328 at 390, y≈401 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/awards /media/covers/art/scarlet-sister-mary-peterkin.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈328 at 390, y≈401 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/the-bridge-of-san-luis-rey-wilder.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈620 at 390, y≈801 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/awards /media/covers/art/the-bridge-of-san-luis-rey-wilder.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈620 at 390, y≈801 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/memoirs-of-a-foxhunting-man-sassoon.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈2389 at 390, y≈401 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/awards /media/covers/art/memoirs-of-a-foxhunting-man-sassoon.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2389 at 390, y≈401 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/smoky-the-cowhorse-james.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈2324 at 390, y≈323 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/awards /media/covers/art/smoky-the-cowhorse-james.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2324 at 390, y≈323 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/john-browns-body-benet.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈4398 at 390, y≈374 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/awards /media/covers/art/john-browns-body-benet.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈4398 at 390, y≈374 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
@@ -1236,22 +1256,57 @@
       {
        "severity": "error",
        "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/dracula-stoker.jpg.avif?w=480 is 480 px wide for /media/covers/art/dracula-stoker.jpg.webp?w=240 shown about 104 px wide at 390 (DPR 3) on https://foxing.app/journal: 1.5 times what the screen needs"
+       "detail": "https://foxing.app/media/covers/art/dracula-stoker.jpg.avif?w=480 is 480 px wide for /media/covers/art/dracula-stoker.jpg.webp?w=260 shown about 104 px wide at 390 (DPR 3) on https://foxing.app/journal: 1.5 times what the screen needs"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /media/covers/frankenstein-or-the-modern-prometheus-shelley.jpg.webp?w=80 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/journal /media/covers/frankenstein-or-the-modern-prometheus-shelley.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://foxing.app/media/covers/frankenstein-or-the-modern-prometheus-shelley.jpg.avif?w=130 is 130 px wide for /media/covers/frankenstein-or-the-modern-prometheus-shelley.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /media/covers/art/the-great-gatsby-fitzgerald.jpg.webp?w=80 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/journal /media/covers/art/the-great-gatsby-fitzgerald.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://foxing.app/media/covers/art/the-great-gatsby-fitzgerald.jpg.avif?w=130 is 130 px wide for /media/covers/art/the-great-gatsby-fitzgerald.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /media/covers/art/moby-dick-melville.jpg.webp?w=80 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/journal /media/covers/art/moby-dick-melville.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://foxing.app/media/covers/art/moby-dick-melville.jpg.avif?w=130 is 130 px wide for /media/covers/art/moby-dick-melville.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://foxing.app/media/covers/art/war-and-peace-tolstoy.jpg.avif?w=130 is 130 px wide for /media/covers/art/war-and-peace-tolstoy.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=130 is 130 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://foxing.app/media/covers/art/the-adventures-of-sherlock-holmes-doyle.jpg.avif?w=130 is 130 px wide for /media/covers/art/the-adventures-of-sherlock-holmes-doyle.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
+      },
+      {
+       "severity": "error",
+       "check": "A7",
+       "detail": "https://foxing.app/media/covers/art/the-picture-of-dorian-gray-wilde.jpg.avif?w=130 is 130 px wide for /media/covers/art/the-picture-of-dorian-gray-wilde.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
       },
       {
        "severity": "error",
@@ -1482,61 +1537,6 @@
        "severity": "error",
        "check": "A6",
        "detail": "https://foxing.app/own-books preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈2068 at 390, y≈1848 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/extension /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/extension: 2.0 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/extension /brand/wordmark-primary.svg is below the fold (y≈1757 at 390, y≈1452 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/extension /brand/wordmark-dark.svg is below the fold (y≈1900 at 390, y≈1694 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/extension preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈1757 at 390, y≈1452 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/extension preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈1900 at 390, y≈1694 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/foxing-reader /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/foxing-reader: 2.0 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/foxing-reader /brand/wordmark-primary.svg is below the fold (y≈3938 at 390, y≈3168 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/foxing-reader /brand/wordmark-dark.svg is below the fold (y≈4081 at 390, y≈3410 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/foxing-reader preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈3938 at 390, y≈3168 at 1440), ahead of what the screen shows"
       }
      ]
     },
