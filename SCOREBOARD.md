@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2026-12-31 19:21 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2027-01-01 15:44 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -18,7 +18,7 @@ Newest run 2026-12-31 19:21 UTC. Filled only from the live checks and the verifi
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | · | +28958 | −2924 |
 | 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
 | 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | ❔ | +33215 | −9539 |
-| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | +52017 | −7048 |
+| 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ❔ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | +3950 | −382 |
 
 ## Why a cell is not complete
@@ -92,12 +92,12 @@ Builder: Complete shared images and media. Verifier: Re-sign partial devkit area
 - 🟡 TXASM: Open and cannot change now: og:image only resolves on workers.dev because txasm.org is still WordPress (Apache). Closed: brand-image upload goes through prepareUpload (byte check, GPS strip), card has CORP cross-origin, placeholder is passed from the library row. Unverified: credit and ImageObject (no content pictures on the live pages). Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 BSW: Now serves the logo through /media with srcset and sizes, has Carrel's API (401 without a key), 6 sitemap image entries, and the images check passes. Open: the repo is not reachable from this session, so uploads, the library and placeholder could not be read; the share card is still only the logo card. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 Foxhound: failed on 2026-12-24, after Re-sign partial devkit areas signed; needs a fresh verifier
-- ❌ Foxing: site-runtime-images: 26 errors
-  - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=80 Cache-Control is "public, max-age=300", not immutable
-  - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=80 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT
-  - A3: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.avif?w=80 answers 200 image/jpeg, not image/avif
-  - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=160 Cache-Control is "public, max-age=300", not immutable
-  - A12: https://foxing.app/media/covers/sailing-alone-around-the-world-slocum.jpg.webp?w=160 asked a second time it is not marked by the edge cache (no cf-cache-status), not a HIT
+- ❌ Foxing: site-runtime-images: 151 errors
+  - A6: https://foxing.app/ /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading="lazy" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout
+  - A7: https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/: 2.0 times what the screen needs
+  - A6: https://foxing.app/ /brand/wordmark-primary.svg is below the fold (y≈5535 at 390, y≈4094 at 1440) and not lazy (no loading attribute)
+  - A6: https://foxing.app/ /brand/wordmark-dark.svg is below the fold (y≈5679 at 390, y≈4336 at 1440) and not lazy (no loading attribute)
+  - A6: https://foxing.app/ preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈5535 at 390, y≈4094 at 1440), ahead of what the screen shows
 - Not checked, Capsid Portal, Carrel Desk, and Home pages behind sign-in: a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views, the household's records) are not checked live
 
 ### 7. Speed and caching
@@ -170,6 +170,7 @@ Builder: Complete shared AI and MCP code. Verifier: Re-sign partial devkit areas
 - 🟡 dustinedwards.info: Closed: site-api is pinned at 0.46.1 (current); a cut answer is never cached; gateway tags use {app, feature}; ai-audit live: 0 errors, 0 warnings. Still open: Ask's question is not wrapped in untrusted() (C10; wrapping breaks AI Search retrieval, so this is a known limit, not a pass); that Ask's calls reach the gateway is set on the AI Search instance and cannot be checked from here.
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
 - 🟡 Foxhound: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
+- ❔ Foxing: site-runtime-ai-audit could not measure: T1: https://foxing.app/mcp could not measure: no test grant in MCP_TEST_GRANT_FOXING_APP: tools/list (T1-T4, T7, T9, T12), the conformance server scenarios and the rate-limit burst (S1) did not run
 - 🟡 Capsid explorer: Closed: the AI Search call is raced against an 8 s timeout and an upstream error goes to the log only, so the caller gets a fixed sentence. Still open: the gateway is attached only when the AI_GATEWAY_ID dashboard var is set, and whether it is set live cannot be checked from here.
 - 🟡 Capsid MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Foxhound admin MCP: could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier
