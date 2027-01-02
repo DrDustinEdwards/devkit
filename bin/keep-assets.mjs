@@ -6,8 +6,8 @@
 //
 //   devkit-keep-assets <asset dir> --origin https://example.com [--days 7]
 //
-// It reads <origin>/assets/kept-assets.json, the list the live release published: every file under <asset dir>/assets,
-// with its sha-256 and the last time a build produced it. Each listed file this build lacks, produced within --days, is
+// It reads <origin>/assets/kept-assets.json, the list the live release published: every content-hashed file (under
+// <asset dir>/assets, and siteScript's /site-<hash>.js and /islands/), with its sha-256 and the last time a build produced it. Each listed file this build lacks, produced within --days, is
 // fetched from the live origin, checked against its sha-256 and written into the build. Then it writes this build's list,
 // so the next deploy can do the same. Files are content-hashed, so a carried file never takes the place of a new one.
 // Never fails a deploy: a list that cannot be read starts a new one, and a file that cannot be fetched or does not match is
@@ -22,6 +22,10 @@ import { isMain, walkFiles } from "../node/index.mjs";
 
 /** The folder under the asset directory that holds the content-hashed files (Vite's `build.assetsDir`). */
 export const HASHED_DIR = "assets";
+/** siteScript's built islands and their chunks, each named by its content. */
+const ISLANDS_DIR = "islands";
+/** siteScript's built /site.js, at the root of the asset directory and named by the 10 characters of its hash. */
+const SITE_SCRIPT = /^site-[\w-]{10}\.js$/;
 /** The published list, inside the hashed folder so it is served beside the files it names. */
 export const LIST_NAME = "kept-assets.json";
 const DAY_MS = 86_400_000;
@@ -33,7 +37,11 @@ const WORKERS = 8;
 const sha256 = (/** @type {Uint8Array} */ bytes) =>
   createHash("sha256").update(bytes).digest("hex");
 
-/** The list's entries that are a safe path under the hashed folder with a well-formed hash and date; anything else is dropped. */
+/** Whether a path under the asset directory names a content-hashed file, the only kind carried. */
+const isHashed = (/** @type {string} */ path) =>
+  path.startsWith(`${HASHED_DIR}/`) || path.startsWith(`${ISLANDS_DIR}/`) || SITE_SCRIPT.test(path);
+
+/** The list's entries that are a safe path to a hashed file with a well-formed hash and date; anything else is dropped. */
 export function parseList(/** @type {unknown} */ body) {
   /** @type {Record<string, Entry>} */
   const files = {};
@@ -41,7 +49,7 @@ export function parseList(/** @type {unknown} */ body) {
   if (!raw || typeof raw !== "object") return files;
   for (const [path, entry] of Object.entries(raw)) {
     const safe =
-      path.startsWith(`${HASHED_DIR}/`) &&
+      isHashed(path) &&
       !path.split("/").some((part) => part === ".." || part === "." || part === "") &&
       posix.basename(path) !== LIST_NAME &&
       /^[\w.\-/@~+]+$/.test(path);
@@ -87,9 +95,9 @@ async function readLive(/** @type {string} */ origin, /** @type {typeof fetch} *
 export async function keepAssets({ assetDir, origin, days, now = new Date(), fetchImpl = fetch }) {
   const hashed = join(assetDir, HASHED_DIR);
   const listPath = join(hashed, LIST_NAME);
-  const built = walkFiles(hashed)
+  const built = walkFiles(assetDir)
     .map((p) => relative(assetDir, p).split(sep).join(posix.sep))
-    .filter((p) => p !== `${HASHED_DIR}/${LIST_NAME}`);
+    .filter((p) => isHashed(p) && p !== `${HASHED_DIR}/${LIST_NAME}`);
   const current = new Set(built);
   /** @type {Record<string, Entry>} */
   const next = {};
