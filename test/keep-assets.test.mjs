@@ -77,6 +77,47 @@ test("carries the previous release's file and lists both", async () => {
   }
 });
 
+// siteScript names its script and islands by content outside assets/, so a page from the release before asks for them too
+// (2,008 foxing.app pages crawled across a deploy, 2027-01-02).
+test("carries siteScript's /site-<hash>.js and islands, and nothing else outside assets/", async () => {
+  const dir = build({
+    "site-NEWNEW0001.js": "new",
+    "islands/menu-NEW.js": "new island",
+    "index.html": "<html>",
+    "site-map.js": "not hashed",
+  });
+  try {
+    const old = { "site-OLD_old-01.js": "site", "islands/chunks/dom-OLD.js": "chunk" };
+    const list = {
+      files: Object.fromEntries(
+        Object.entries(old).map(([p, body]) => [
+          p,
+          { sha256: sha(body), built: "2026-11-25T12:00:00Z" },
+        ]),
+      ),
+    };
+    const r = await keepAssets({
+      assetDir: dir,
+      origin: ORIGIN,
+      days: 7,
+      now: NOW,
+      fetchImpl: origin(old, list),
+    });
+    assert.equal(r.carried, 2);
+    for (const [p, body] of Object.entries(old))
+      assert.equal(readFileSync(join(dir, p), "utf8"), body);
+    const written = JSON.parse(readFileSync(join(dir, "assets/kept-assets.json"), "utf8")).files;
+    assert.deepEqual(Object.keys(written).sort(), [
+      "islands/chunks/dom-OLD.js",
+      "islands/menu-NEW.js",
+      "site-NEWNEW0001.js",
+      "site-OLD_old-01.js",
+    ]);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test("drops a file older than --days, and never fetches it", async () => {
   const dir = build({ "assets/root-NEW.css": NEW_CSS });
   try {
@@ -160,7 +201,7 @@ test("no live list starts a new one", async () => {
   }
 });
 
-test("the list's paths stay under assets/: traversal, other folders, the list itself and bad entries are dropped", () => {
+test("the list's paths stay on hashed files: traversal, other folders, the list itself and bad entries are dropped", () => {
   const good = { sha256: sha("x"), built: "2026-11-25T00:00:00Z" };
   const files = parseList({
     files: {
