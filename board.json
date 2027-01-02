@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01T16:37:51.822Z",
+ "as_of": "2027-01-02T14:29:28.589Z",
  "finished": false,
  "public_token": false,
  "sites": [
@@ -141,7 +141,7 @@
       "https://dustinedwards.info/sitemap.xml",
       "https://dustinedwards.info/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "germomics": {
      "status": "complete",
@@ -152,7 +152,7 @@
       "https://germomics.com/sitemap.xml",
       "https://germomics.com/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "julieedwards-info": {
      "status": "complete",
@@ -163,17 +163,123 @@
       "https://julieedwards.info/sitemap.xml",
       "https://julieedwards.info/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 24
+     "clean_days": 25
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 10
+     "status": "unmeasured",
+     "reason": "prelum-audit could not measure: fetch-failed: https://txasm.org/meetings/fall-2006/abstracts/e9f608aa-16dc-4f34-8862-e683aec355eb could not measure: no answer (The operation was aborted due to timeout), so the page was not audited",
+     "findings": [
+      {
+       "severity": "unmeasured",
+       "check": "fetch-failed",
+       "detail": "https://txasm.org/meetings/fall-2006/abstracts/e9f608aa-16dc-4f34-8862-e683aec355eb could not measure: no answer (The operation was aborted due to timeout), so the page was not audited"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/b3a76e03-2b68-4853-af6d-f089ee2050f8 \"Elucidating the effect of... (Mukherjee, 2024 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 \"Redefining antibiotic resistance in... (Yaqub, 2023 Fall) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 \"Assessing the Emergence of... (Gonzalez, 2017 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "title-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb \"Deciphering Horizontal Gene... (Saxena, 2015 Spring) | TXASM\" is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/e8db5209-2339-404f-8257-961195706f1b the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2024/abstracts/b3a76e03-2b68-4853-af6d-f089ee2050f8 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/44a40118-e66c-4e49-b6d8-953aeccec5ea the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2023/abstracts/97815cfd-06a1-4df0-9ad6-05364dcc5d68 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/7f06b027-3871-4ad3-a106-f4482b5741f5 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2018/abstracts/078e2d71-96c6-48f0-b74a-c7e31937a83c the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2017/abstracts/aef1cc88-7806-4991-88d2-9d4258c61ad5 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/fall-2017/abstracts/50321f43-77ce-4076-a7e1-e14ef0a083a7 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/d745a9f8-c6d0-4c1f-b497-575c524b0db2 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2017/abstracts/0e6cb319-9ec7-4cf6-93fd-095b7b91b9e9 the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/ee46713e-9c7d-4b17-b941-6c3637953ddf the same description is on 2 pages"
+      },
+      {
+       "severity": "warning",
+       "check": "description-duplicate",
+       "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb the same description is on 2 pages"
+      }
+     ]
     },
     "bsw": {
      "status": "n/a",
@@ -188,7 +294,7 @@
       "https://foxhoundapp.com/sitemap.xml",
       "https://foxhoundapp.com/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "foxing": {
      "status": "unmeasured",
@@ -210,7 +316,7 @@
       "https://carrel.dustinedwards.info/sitemap.xml",
       "https://carrel.dustinedwards.info/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "enarratio": {
      "status": "partial",
@@ -221,7 +327,7 @@
       "https://enarratio.dustinedwards.info/sitemap.xml",
       "https://enarratio.dustinedwards.info/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsomer": {
      "status": "partial",
@@ -232,7 +338,7 @@
       "https://capsomer.dustinedwards.info/sitemap.xml",
       "https://capsomer.dustinedwards.info/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "prelum": {
      "status": "partial",
@@ -243,7 +349,7 @@
       "https://prelum.dustinedwards.info/sitemap.xml",
       "https://prelum.dustinedwards.info/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsid": {
      "status": "partial",
@@ -254,7 +360,7 @@
       "https://capsid.dustinedwards.info/sitemap.xml",
       "https://capsid.dustinedwards.info/index.md"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -319,12 +425,12 @@
      "evidence": [
       "https://dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-06, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 24
+     "clean_days": 25
     },
     "julieedwards-info": {
      "status": "complete",
@@ -332,17 +438,17 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 24
+     "clean_days": 25
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-12-08, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 20
+     "clean_days": 21
     },
     "bsw": {
      "status": "complete",
@@ -350,17 +456,17 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-12-12, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 19
+     "clean_days": 20
     },
     "foxing": {
      "status": "partial",
      "reason": "failed on 2026-12-24, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 5
+     "clean_days": 6
     },
     "carrel": {
      "status": "complete",
@@ -368,7 +474,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "enarratio": {
      "status": "complete",
@@ -376,7 +482,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "capsomer": {
      "status": "complete",
@@ -384,7 +490,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 53
+     "clean_days": 54
     },
     "prelum": {
      "status": "complete",
@@ -392,7 +498,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "capsid": {
      "status": "complete",
@@ -400,7 +506,7 @@
      "evidence": [
       "https://capsid.dustinedwards.info/"
      ],
-     "clean_days": 58
+     "clean_days": 59
     },
     "capsid-mcp": {
      "status": "complete",
@@ -408,7 +514,7 @@
      "evidence": [
       "https://mcp.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -416,7 +522,7 @@
      "evidence": [
       "https://admin-mcp.foxhoundapp.com/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -424,7 +530,7 @@
      "evidence": [
       "https://admin-mcp.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "carrel-mcp": {
      "status": "complete",
@@ -432,7 +538,7 @@
      "evidence": [
       "https://carrel-mcp.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "foxing-mcp": {
      "status": "complete",
@@ -440,7 +546,7 @@
      "evidence": [
       "https://admin-mcp.foxing.app/"
      ],
-     "clean_days": 58
+     "clean_days": 59
     },
     "capsid-portal": {
      "status": "complete",
@@ -449,12 +555,12 @@
       "https://portal.dustinedwards.info/",
       "https://mcp.dustinedwards.info/reports/signed-in-security.json"
      ],
-     "clean_days": 58
+     "clean_days": 59
     },
     "carrel-desk": {
      "status": "partial",
      "reason": "failed on 2026-11-22, after Verify security headers signed; needs a fresh verifier",
-     "clean_days": 36
+     "clean_days": 37
     },
     "home": {
      "status": "unmeasured",
@@ -495,7 +601,7 @@
       "https://dustinedwards.info/lab-bench",
       "https://dustinedwards.info/admin"
      ],
-     "clean_days": 54
+     "clean_days": 55
     },
     "germomics": {
      "status": "complete",
@@ -504,7 +610,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/routes/admin.tsx#L56",
       "https://germomics.com/admin"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "julieedwards-info": {
      "status": "n/a",
@@ -517,7 +623,7 @@
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-12-08, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 21
+     "clean_days": 22
     },
     "bsw": {
      "status": "n/a",
@@ -532,7 +638,7 @@
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/app/routes/oauth/authorize.tsx",
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/app/routes/health.ts"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "foxing": {
      "status": "complete",
@@ -543,7 +649,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/apps/web/test/security-notice.integration.test.ts#L81",
       "https://foxing.app/login"
      ],
-     "clean_days": 58
+     "clean_days": 59
     },
     "carrel": {
      "status": "n/a",
@@ -569,7 +675,7 @@
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/portal-auth.ts#L318",
       "https://portal.dustinedwards.info/health"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "capsid-mcp": {
      "status": "complete",
@@ -578,7 +684,7 @@
       "https://mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/index.ts"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -587,7 +693,7 @@
       "https://admin-mcp.foxhoundapp.com/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/foxhound/blob/f0d1cb923eec478a4b0033b04dacb6b684f13c0c/mcp/src/index.ts"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "dustinedwards-mcp": {
      "status": "complete",
@@ -596,7 +702,7 @@
       "https://admin-mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/mcp"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "carrel-mcp": {
      "status": "complete",
@@ -605,7 +711,7 @@
       "https://carrel-mcp.dustinedwards.info/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/app/lib/mcp/door.ts"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "foxing-mcp": {
      "status": "complete",
@@ -614,7 +720,7 @@
       "https://admin-mcp.foxing.app/.well-known/oauth-authorization-server",
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/mcp/src/index.ts"
      ],
-     "clean_days": 58
+     "clean_days": 59
     },
     "capsid-portal": {
      "status": "complete",
@@ -623,7 +729,7 @@
       "https://portal.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/portal-auth.ts#L63"
      ],
-     "clean_days": 58
+     "clean_days": 59
     },
     "carrel-desk": {
      "status": "complete",
@@ -633,12 +739,12 @@
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/workers/gate.ts#L50",
       "https://desk.dustinedwards.info/"
      ],
-     "clean_days": 58
+     "clean_days": 59
     },
     "home": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 9
+     "clean_days": 10
     }
    }
   },
@@ -667,12 +773,12 @@
     "dustinedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "julieedwards-info": {
      "status": "partial",
@@ -680,17 +786,17 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 24
+     "clean_days": 25
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-12-19, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "bsw": {
      "status": "complete",
@@ -698,12 +804,12 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/cookie-policy"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-24, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 13
+     "clean_days": 14
     },
     "foxing": {
      "status": "complete",
@@ -712,7 +818,7 @@
       "https://foxing.app/books",
       "https://github.com/DrDustinEdwards/foxing/blob/main/apps/web/package.json"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "carrel": {
      "status": "complete",
@@ -721,7 +827,7 @@
       "https://carrel.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/carrel/blob/main/package.json"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "enarratio": {
      "status": "partial",
@@ -729,7 +835,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsomer": {
      "status": "partial",
@@ -738,12 +844,12 @@
       "https://github.com/DrDustinEdwards/capsomer/blob/main/site/markdown.ts",
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "prelum": {
      "status": "partial",
      "reason": "failed on 2026-12-18, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "capsid": {
      "status": "complete",
@@ -752,7 +858,7 @@
       "https://capsid.dustinedwards.info/",
       "https://github.com/DrDustinEdwards/capsid/blob/main/explorer/package.json"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -824,7 +930,7 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/editor/publish.server.ts",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 38
+     "clean_days": 39
     },
     "germomics": {
      "status": "complete",
@@ -837,7 +943,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/routes/admin.content.$key.tsx",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 38
+     "clean_days": 39
     },
     "julieedwards-info": {
      "status": "partial",
@@ -850,12 +956,12 @@
       "https://julieedwards.info/api/carrel/v1/meta",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 46
+     "clean_days": 47
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 24
+     "clean_days": 25
     },
     "txasm": {
      "status": "partial",
@@ -867,7 +973,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/site-meta.ts",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 46
+     "clean_days": 47
     },
     "bsw": {
      "status": "n/a",
@@ -887,7 +993,7 @@
       "https://foxhoundapp.com/api/carrel/v1/meta",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 38
+     "clean_days": 39
     },
     "foxing": {
      "status": "complete",
@@ -900,7 +1006,7 @@
       "https://github.com/DrDustinEdwards/foxing/blob/cc1f55118ce444b15a3812a65bc44aa90c6021f9/packages/core/src/repositories/admin-journal.ts#L357",
       "https://carrel-mcp.dustinedwards.info/reports/conformance.json"
      ],
-     "clean_days": 38
+     "clean_days": 39
     },
     "carrel": {
      "status": "n/a",
@@ -993,32 +1099,38 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/media/images.mjs#L15-L19",
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/content/pipeline.mjs#L244"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-02, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 17
+     "clean_days": 18
     },
     "julieedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-12-06, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 24
+     "clean_days": 25
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 24
+     "clean_days": 25
     },
     "txasm": {
-     "status": "partial",
-     "reason": "Open and cannot change now: og:image only resolves on workers.dev because txasm.org is still WordPress (Apache). Closed: brand-image upload goes through prepareUpload (byte check, GPS strip), card has CORP cross-origin, placeholder is passed from the library row. Unverified: credit and ImageObject (no content pictures on the live pages). Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.",
-     "evidence": [
-      "https://txasm.dustin-edwards.workers.dev/og-card.png",
-      "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/routes/admin.documents.tsx#L226-L256",
-      "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/carrel/render.server.ts#L64"
-     ],
-     "clean_days": 59
+     "status": "missing",
+     "reason": "site-runtime-images: 2 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://txasm.org/ 2 images are fetchpriority=\"high\"; only the one that is the largest paint should be"
+      },
+      {
+       "severity": "error",
+       "check": "C8",
+       "detail": "https://txasm.org/ 3 content images on this page, and its sitemap entry has no image:image"
+      }
+     ]
     },
     "bsw": {
      "status": "partial",
@@ -1027,516 +1139,286 @@
       "https://bsw.dustin-edwards.workers.dev/",
       "https://bsw.dustin-edwards.workers.dev/sitemap.xml"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-12-24, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 4
+     "clean_days": 5
     },
     "foxing": {
      "status": "missing",
-     "reason": "site-runtime-images: 162 errors",
+     "reason": "site-runtime-images: 53 errors",
      "findings": [
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/ /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/ /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/media/covers/art/a-room-with-a-view-forster.jpg.avif?w=260 is 260 px wide for /media/covers/art/a-room-with-a-view-forster.jpg.webp?w=130 shown about 150 px wide at 1440 (DPR 1) on https://foxing.app/: 1.7 times what the screen needs"
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/books /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/awards /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/awards /media/covers/art/the-forsyte-saga-galsworthy.jpg.webp?w=260 is below the fold (y≈1065 at 390, y≈1243 at 1440) and loading=\"eager\""
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/awards /media/covers/art/arrowsmith-lewis.jpg.webp?w=260 is below the fold (y≈1357 at 390, y≈1637 at 1440) and loading=\"eager\""
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/awards /media/covers/bashan-and-i-mann.jpg.webp?w=260 is below the fold (y≈1649 at 390, y≈2004 at 1440) and loading=\"eager\""
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/awards /media/covers/art/jenny-undset.jpg.webp?w=260 is below the fold (y≈1941 at 390, y≈2371 at 1440) and loading=\"eager\""
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/awards /media/covers/art/scarlet-sister-mary-peterkin.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈405 at 390, y≈455 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/awards /media/covers/art/memoirs-of-a-foxhunting-man-sassoon.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2465 at 390, y≈455 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A6",
+       "detail": "https://foxing.app/awards /media/covers/art/smoky-the-cowhorse-james.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2401 at 390, y≈377 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/sailing-alone-around-the-world-slocum.jpg.avif?w=260 is 260 px wide for /media/covers/art/sailing-alone-around-the-world-slocum.jpg.webp?w=130 shown about 150 px wide at 1440 (DPR 1) on https://foxing.app/: 1.7 times what the screen needs"
+       "detail": "https://foxing.app/media/covers/art/smoky-the-cowhorse-james.jpg.avif?w=260 is 260 px wide for /media/covers/art/smoky-the-cowhorse-james.jpg.webp?w=260 shown about 112 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.3 times what the screen needs"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/ /brand/wordmark-primary.svg is below the fold (y≈5535 at 390, y≈4094 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/ /brand/wordmark-dark.svg is below the fold (y≈5679 at 390, y≈4336 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/ preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈5535 at 390, y≈4094 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/ preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈5679 at 390, y≈4336 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A12",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 answers 400"
-      },
-      {
-       "severity": "error",
-       "check": "A3",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 answers 400 text/plain;charset=UTF-8, not image/avif"
-      },
-      {
-       "severity": "error",
-       "check": "A12",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 answers 400"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/awards /media/covers/art/the-voyages-of-doctor-dolittle-lofting.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2580 at 390, y≈599 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/books: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/media/covers/art/the-voyages-of-doctor-dolittle-lofting.jpg.avif?w=260 is 260 px wide for /media/covers/art/the-voyages-of-doctor-dolittle-lofting.jpg.webp?w=260 shown about 112 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.3 times what the screen needs"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/books /brand/wordmark-primary.svg is below the fold (y≈6612 at 390, y≈3343 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books /brand/wordmark-dark.svg is below the fold (y≈6755 at 390, y≈3585 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈6612 at 390, y≈3343 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/books preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈6755 at 390, y≈3585 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/awards /media/covers/art/john-browns-body-benet.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈4475 at 390, y≈428 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/media/covers/art/john-browns-body-benet.jpg.avif?w=260 is 260 px wide for /media/covers/art/john-browns-body-benet.jpg.webp?w=260 shown about 112 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.3 times what the screen needs"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/the-forsyte-saga-galsworthy.jpg.webp?w=260 is below the fold (y≈989 at 390, y≈1201 at 1440) and loading=\"eager\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/arrowsmith-lewis.jpg.webp?w=260 is below the fold (y≈1281 at 390, y≈1601 at 1440) and loading=\"eager\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/babbitt-lewis.jpg.webp?w=260 is below the fold (y≈1573 at 390, y≈1974 at 1440) and loading=\"eager\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/dodsworth-lewis.jpg.webp?w=260 is below the fold (y≈1865 at 390, y≈2347 at 1440) and loading=\"eager\""
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/scarlet-sister-mary-peterkin.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈328 at 390, y≈401 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/the-bridge-of-san-luis-rey-wilder.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈620 at 390, y≈801 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/memoirs-of-a-foxhunting-man-sassoon.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2389 at 390, y≈401 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/smoky-the-cowhorse-james.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2324 at 390, y≈323 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /media/covers/art/john-browns-body-benet.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈4398 at 390, y≈374 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /brand/wordmark-primary.svg is below the fold (y≈5040 at 390, y≈2833 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards /brand/wordmark-dark.svg is below the fold (y≈5183 at 390, y≈3075 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈5040 at 390, y≈2833 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/awards preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈5183 at 390, y≈3075 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/picks /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/awards /media/covers/art/new-hampshire-frost.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈4680 at 390, y≈650 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/picks: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/media/covers/art/new-hampshire-frost.jpg.avif?w=260 is 260 px wide for /media/covers/art/new-hampshire-frost.jpg.webp?w=260 shown about 112 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.3 times what the screen needs"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/picks /brand/wordmark-primary.svg is below the fold (y≈2746 at 390, y≈2610 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/picks /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/picks /brand/wordmark-dark.svg is below the fold (y≈2889 at 390, y≈2852 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/picks /media/covers/freedom-franzen.jpg.webp?w=260 is below the fold (y≈1026 at 390, y≈1192 at 1440) and loading=\"eager\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/picks preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈2746 at 390, y≈2610 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/picks /media/covers/say-youre-one-of-them-akpan.jpg.webp?w=260 is below the fold (y≈1318 at 390, y≈1559 at 1440) and loading=\"eager\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/picks preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈2889 at 390, y≈2852 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/picks /media/covers/the-story-of-edgar-sawtelle-wroblewski.jpg.webp?w=260 is below the fold (y≈1636 at 390, y≈1953 at 1440) and loading=\"eager\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/clubs /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/clubs: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/picks /media/covers/a-new-earth-tolle.jpg.webp?w=260 is below the fold (y≈1953 at 390, y≈2347 at 1440) and loading=\"eager\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/clubs /brand/wordmark-dark.svg is below the fold (y≈943 at 390, y≈1088 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/picks /media/covers/in-every-future-it-s-us-naymon.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈417 at 390, y≈431 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/clubs preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈943 at 390, y≈1088 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/picks /media/covers/theo-of-golden-levi.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2464 at 390, y≈431 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/journal: 2.0 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/dracula-stoker.jpg.avif?w=480 is 480 px wide for /media/covers/art/dracula-stoker.jpg.webp?w=260 shown about 104 px wide at 390 (DPR 3) on https://foxing.app/journal: 1.5 times what the screen needs"
+       "detail": "https://foxing.app/picks /media/covers/confessions-of-a-shopaholic-the-secret-dreamworld-of-a-kinsella.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2464 at 390, y≈431 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /media/covers/frankenstein-or-the-modern-prometheus-shelley.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/frankenstein-or-the-modern-prometheus-shelley.jpg.avif?w=130 is 130 px wide for /media/covers/frankenstein-or-the-modern-prometheus-shelley.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
+       "detail": "https://foxing.app/picks /media/covers/the-pirate-queen-lawhon.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈4575 at 390, y≈482 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /media/covers/art/the-great-gatsby-fitzgerald.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/the-great-gatsby-fitzgerald.jpg.avif?w=130 is 130 px wide for /media/covers/art/the-great-gatsby-fitzgerald.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
+       "detail": "https://foxing.app/clubs /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /media/covers/art/moby-dick-melville.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈628 at 390, y≈807 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/moby-dick-melville.jpg.avif?w=130 is 130 px wide for /media/covers/art/moby-dick-melville.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/war-and-peace-tolstoy.jpg.avif?w=130 is 130 px wide for /media/covers/art/war-and-peace-tolstoy.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=130 is 130 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/the-adventures-of-sherlock-holmes-doyle.jpg.avif?w=130 is 130 px wide for /media/covers/art/the-adventures-of-sherlock-holmes-doyle.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/the-picture-of-dorian-gray-wilde.jpg.avif?w=130 is 130 px wide for /media/covers/art/the-picture-of-dorian-gray-wilde.jpg.webp?w=130 shown about 72 px wide at 1440 (DPR 1) on https://foxing.app/journal: 1.8 times what the screen needs"
+       "detail": "https://foxing.app/journal /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /brand/wordmark-primary.svg is below the fold (y≈4238 at 390, y≈3744 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/journal/archive /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal /brand/wordmark-dark.svg is below the fold (y≈4381 at 390, y≈3986 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/about /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈4238 at 390, y≈3744 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/about /brand/wordmark-white.svg is loading=\"lazy\" above the fold (y≈498 at 390, y≈442 at 1440), so it waits for layout"
+      },
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://foxing.app/about /brand/wordmark-white.svg is the largest image above the fold at 390 px, likely the largest paint, and it is loading=\"lazy\""
+      },
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://foxing.app/about /brand/wordmark-white.svg is the largest image above the fold at 390 px, likely the largest paint, with no fetchpriority=\"high\""
+      },
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://foxing.app/about /brand/wordmark-white.svg is the largest image above the fold at 1440 px, likely the largest paint, and it is loading=\"lazy\""
+      },
+      {
+       "severity": "error",
+       "check": "A5",
+       "detail": "https://foxing.app/about /brand/wordmark-white.svg is the largest image above the fold at 1440 px, likely the largest paint, with no fetchpriority=\"high\""
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈4381 at 390, y≈3986 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/accessibility /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal/archive /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/journal/archive: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/features /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal/archive /brand/wordmark-primary.svg is below the fold (y≈7145 at 390, y≈5371 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/compare /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal/archive /brand/wordmark-dark.svg is below the fold (y≈7288 at 390, y≈5613 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/pricing /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal/archive preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈7145 at 390, y≈5371 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/guide /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/journal/archive preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈7288 at 390, y≈5613 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/own-books /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/about /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/about: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/extension /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/accessibility /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
+       "detail": "https://foxing.app/foxing-reader /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/accessibility: 2.0 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/accessibility /brand/wordmark-dark.svg is below the fold (y≈1100 at 390, y≈1036 at 1440) and not lazy (no loading attribute)"
+       "severity": "warning",
+       "check": "C2",
+       "detail": "https://foxing.app/foxing-reader-card.png the og:image is 2400 by 1260, not 1200 by 630"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/accessibility preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈1100 at 390, y≈1036 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/connector /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/features /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/features: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/integrations /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/features /brand/wordmark-primary.svg is below the fold (y≈3415 at 390, y≈2532 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/privacy /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/features /brand/wordmark-dark.svg is below the fold (y≈3558 at 390, y≈2774 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/terms /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/features preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈3415 at 390, y≈2532 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/support /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/features preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈3558 at 390, y≈2774 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/delete-account /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/compare /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/compare: 2.0 times what the screen needs"
+       "detail": "https://foxing.app/books/813-leblanc /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/compare /brand/wordmark-primary.svg is below the fold (y≈2890 at 390, y≈2846 at 1440) and not lazy (no loading attribute)"
+       "detail": "https://foxing.app/books/a-bid-for-fortune-boothby /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       },
       {
        "severity": "error",
        "check": "A6",
-       "detail": "https://foxing.app/compare /brand/wordmark-dark.svg is below the fold (y≈3033 at 390, y≈3088 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/compare preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈2890 at 390, y≈2846 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/compare preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈3033 at 390, y≈3088 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/pricing /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/pricing: 2.0 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/pricing /brand/wordmark-primary.svg is below the fold (y≈1225 at 390, y≈1149 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/pricing /brand/wordmark-dark.svg is below the fold (y≈1368 at 390, y≈1391 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/pricing preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈1225 at 390, y≈1149 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/pricing preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈1368 at 390, y≈1391 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/guide /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/guide: 2.0 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/guide /brand/wordmark-primary.svg is below the fold (y≈2000 at 390, y≈1603 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/guide /brand/wordmark-dark.svg is below the fold (y≈2143 at 390, y≈1845 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/guide preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈2000 at 390, y≈1603 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/guide preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈2143 at 390, y≈1845 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/own-books /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-      },
-      {
-       "severity": "error",
-       "check": "A7",
-       "detail": "https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/own-books: 2.0 times what the screen needs"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/own-books /brand/wordmark-primary.svg is below the fold (y≈1925 at 390, y≈1606 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/own-books /brand/wordmark-dark.svg is below the fold (y≈2068 at 390, y≈1848 at 1440) and not lazy (no loading attribute)"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/own-books preloads https://foxing.app/brand/wordmark-primary.svg, an image below the fold (y≈1925 at 390, y≈1606 at 1440), ahead of what the screen shows"
-      },
-      {
-       "severity": "error",
-       "check": "A6",
-       "detail": "https://foxing.app/own-books preloads https://foxing.app/brand/wordmark-dark.svg, an image below the fold (y≈2068 at 390, y≈1848 at 1440), ahead of what the screen shows"
+       "detail": "https://foxing.app/books/a-bride-of-a-summers-day-pirkis /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
       }
      ]
     },
@@ -1547,7 +1429,7 @@
       "https://carrel.dustinedwards.info/",
       "https://carrel.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "enarratio": {
      "status": "complete",
@@ -1556,7 +1438,7 @@
       "https://enarratio.dustinedwards.info/",
       "https://enarratio.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 55
+     "clean_days": 56
     },
     "capsomer": {
      "status": "complete",
@@ -1565,16 +1447,18 @@
       "https://capsomer.dustinedwards.info/",
       "https://capsomer.dustinedwards.info/og-card.png"
      ],
-     "clean_days": 53
+     "clean_days": 54
     },
     "prelum": {
-     "status": "complete",
-     "reason": "Images check passes (diagram, priority and icon findings gone) and the share card answers CORP cross-origin. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.",
-     "evidence": [
-      "https://prelum.dustinedwards.info/",
-      "https://prelum.dustinedwards.info/share-card.png"
-     ],
-     "clean_days": 58
+     "status": "unmeasured",
+     "reason": "site-runtime-images could not measure: D2: https://prelum.dustinedwards.info/link-icons/openstreetmap.org.ico could not measure: this original could not be read as an image, so its metadata and headers went unchecked",
+     "findings": [
+      {
+       "severity": "unmeasured",
+       "check": "D2",
+       "detail": "https://prelum.dustinedwards.info/link-icons/openstreetmap.org.ico could not measure: this original could not be read as an image, so its metadata and headers went unchecked"
+      }
+     ]
     },
     "capsid": {
      "status": "complete",
@@ -1583,7 +1467,7 @@
       "https://capsid.dustinedwards.info/",
       "https://capsid.dustinedwards.info/assets/og-card.png"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1645,67 +1529,93 @@
     "dustinedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 24
+     "clean_days": 25
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 24
+     "clean_days": 25
     },
     "julieedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 24
+     "clean_days": 25
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 6
+     "clean_days": 7
     },
     "txasm": {
-     "status": "partial",
-     "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 6
+     "status": "missing",
+     "reason": "site-runtime-speed: 3 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "C2",
+       "detail": "https://txasm.org/media/2027/e28459f90b-mrsa-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
+      },
+      {
+       "severity": "error",
+       "check": "C2",
+       "detail": "https://txasm.org/media/2027/a7be13b00a-pseudomonas-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
+      },
+      {
+       "severity": "error",
+       "check": "C2",
+       "detail": "https://txasm.org/media/2027/0cf840877b-tb-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://txasm.org/ mobile: no Chrome field data for this page yet"
+      },
+      {
+       "severity": "warning",
+       "check": "A1",
+       "detail": "https://txasm.org/ desktop: no Chrome field data for this page yet"
+      }
+     ]
     },
     "bsw": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 26
+     "clean_days": 27
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 9
+     "clean_days": 10
     },
     "foxing": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 5
+     "clean_days": 6
     },
     "carrel": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 25
+     "clean_days": 26
     },
     "enarratio": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 9
+     "clean_days": 10
     },
     "capsomer": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 9
+     "clean_days": 10
     },
     "prelum": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 25
+     "clean_days": 26
     },
     "capsid": {
      "status": "partial",
      "reason": "failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier",
-     "clean_days": 25
+     "clean_days": 26
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -1766,12 +1676,12 @@
     "dustinedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 23
+     "clean_days": 24
     },
     "germomics": {
      "status": "partial",
      "reason": "failed on 2026-12-03, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 16
+     "clean_days": 17
     },
     "julieedwards-info": {
      "status": "complete",
@@ -1780,32 +1690,32 @@
       "https://julieedwards.info/health",
       "https://github.com/DrDustinEdwards/julieedwards-info/actions/runs/45023650785"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 16
+     "clean_days": 17
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-11-30, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 14
+     "clean_days": 15
     },
     "bsw": {
      "status": "partial",
      "reason": "failed on 2026-12-06, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 24
+     "clean_days": 25
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-11-25, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 34
+     "clean_days": 35
     },
     "foxing": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 23
+     "clean_days": 24
     },
     "carrel": {
      "status": "n/a",
@@ -1830,7 +1740,7 @@
     "capsid-mcp": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 23
+     "clean_days": 24
     },
     "foxhound-mcp": {
      "status": "complete",
@@ -1838,22 +1748,22 @@
      "evidence": [
       "https://admin-mcp.foxhoundapp.com/health"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "dustinedwards-mcp": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 23
+     "clean_days": 24
     },
     "carrel-mcp": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 23
+     "clean_days": 24
     },
     "foxing-mcp": {
      "status": "partial",
      "reason": "failed on 2026-12-07, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 23
+     "clean_days": 24
     },
     "capsid-portal": {
      "status": "n/a",
@@ -1899,7 +1809,7 @@
      "evidence": [
       "https://dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "germomics": {
      "status": "partial",
@@ -1908,7 +1818,7 @@
       "https://germomics.com/",
       "https://germomics.com/data/cholera-soho-1854"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "julieedwards-info": {
      "status": "complete",
@@ -1916,17 +1826,17 @@
      "evidence": [
       "https://julieedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 13
+     "clean_days": 14
     },
     "txasm": {
      "status": "partial",
      "reason": "failed on 2026-12-24, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 5
+     "clean_days": 6
     },
     "bsw": {
      "status": "partial",
@@ -1934,20 +1844,23 @@
      "evidence": [
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-12-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 5
+     "clean_days": 6
     },
     "foxing": {
-     "status": "partial",
-     "reason": "devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer.",
-     "evidence": [
-      "https://foxing.app/"
-     ],
-     "clean_days": 39
+     "status": "missing",
+     "reason": "devkit-a11y: 1 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "L3",
+       "detail": "https://foxing.app/picks text clipped with WCAG 1.4.12 text spacing: `ul.fx-discover-short > li:nth-of-type(2) > a.cap-stack > strong` (vertical), `ul.fx-discover-short > li:nth-of-type(3) > a.cap-stack > strong` (vertical)"
+      }
+     ]
     },
     "carrel": {
      "status": "complete",
@@ -1955,7 +1868,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "enarratio": {
      "status": "partial",
@@ -1964,12 +1877,12 @@
       "https://enarratio.dustinedwards.info/",
       "https://enarratio.dustinedwards.info/astro"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsomer": {
      "status": "partial",
      "reason": "could not be measured on 2026-12-09, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 21
+     "clean_days": 22
     },
     "prelum": {
      "status": "complete",
@@ -1977,12 +1890,12 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsid": {
      "status": "partial",
      "reason": "could not be measured on 2026-12-22, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier",
-     "clean_days": 10
+     "clean_days": 11
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -2037,7 +1950,7 @@
     "dustinedwards-info": {
      "status": "partial",
      "reason": "failed on 2026-12-05, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 24
+     "clean_days": 25
     },
     "germomics": {
      "status": "complete",
@@ -2045,7 +1958,7 @@
      "evidence": [
       "https://germomics.com/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "julieedwards-info": {
      "status": "n/a",
@@ -2066,7 +1979,7 @@
     "foxhound": {
      "status": "partial",
      "reason": "failed on 2026-12-26, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 5
+     "clean_days": 6
     },
     "foxing": {
      "status": "complete",
@@ -2074,7 +1987,7 @@
      "evidence": [
       "https://foxing.app/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "carrel": {
      "status": "complete",
@@ -2082,7 +1995,7 @@
      "evidence": [
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "enarratio": {
      "status": "complete",
@@ -2090,7 +2003,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsomer": {
      "status": "complete",
@@ -2098,15 +2011,48 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "prelum": {
-     "status": "complete",
-     "reason": "prelum-chart-audit (devkit live run --areas 10, by hand, 22 Nov 2026): full crawl, light and dark, 0 errors, 0 warnings.",
-     "evidence": [
-      "https://prelum.dustinedwards.info/"
-     ],
-     "clean_days": 39
+     "status": "missing",
+     "reason": "chart-audit: 2 errors",
+     "findings": [
+      {
+       "severity": "error",
+       "check": "B1",
+       "detail": "https://prelum.dustinedwards.info/ \"A walk by the canal\" (place-map), light: 1 text under 4.5:1, lowest \"Park\" #686471 on #dfdce5 at 4.25:1"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://prelum.dustinedwards.info/ \"Visits per page\" (bar): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://prelum.dustinedwards.info/ \"Two series\" (line): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://prelum.dustinedwards.info/ \"Total over time\" (area): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://prelum.dustinedwards.info/ \"Dose and response\" (scatter): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "warning",
+       "check": "B18",
+       "detail": "https://prelum.dustinedwards.info/ \"A walk by the canal\" (place-map): the finding sentence is hidden from sight"
+      },
+      {
+       "severity": "error",
+       "check": "C12",
+       "detail": "https://prelum.dustinedwards.info/ \"A walk by the canal\" (place-map), 320 px: 11 text under 12 px, smallest \"Canal\" at 10.8 px"
+      }
+     ]
     },
     "capsid": {
      "status": "complete",
@@ -2114,7 +2060,7 @@
      "evidence": [
       "https://capsid.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "capsid-mcp": {
      "status": "n/a",
@@ -2139,7 +2085,7 @@
     "capsid-portal": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier",
-     "clean_days": 25
+     "clean_days": 26
     },
     "carrel-desk": {
      "status": "complete",
@@ -2147,7 +2093,7 @@
      "evidence": [
       "https://desk.dustinedwards.info/"
      ],
-     "clean_days": 39
+     "clean_days": 40
     },
     "home": {
      "status": "unmeasured",
@@ -2188,7 +2134,7 @@
       "https://github.com/DrDustinEdwards/dustinedwards-info/blob/a602d9aa2c73118ca7ab25736d50def007fa91a1/app/lib/search/ask.server.ts",
       "https://dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "germomics": {
      "status": "complete",
@@ -2197,7 +2143,7 @@
       "https://github.com/DrDustinEdwards/germomics/blob/a923b38e632db70636688259093102db8232e74e/app/lib/media/suggest.server.ts",
       "https://germomics.com/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "julieedwards-info": {
      "status": "complete",
@@ -2208,12 +2154,12 @@
       "https://github.com/DrDustinEdwards/site-api/blob/b850638bfe26136ba617a99fcc96a5bad8514ed0/src/media-kit.ts#L73-L215",
       "https://julieedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "indgamers": {
      "status": "partial",
      "reason": "checks pass; no verifier yet",
-     "clean_days": 24
+     "clean_days": 25
     },
     "txasm": {
      "status": "complete",
@@ -2222,7 +2168,7 @@
       "https://github.com/DrDustinEdwards/txasm/blob/3d19c39851c69f0bb46ab20c9416ae121dff06b0/app/lib/media/suggest.server.ts",
       "https://txasm.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "bsw": {
      "status": "complete",
@@ -2233,12 +2179,12 @@
       "https://github.com/DrDustinEdwards/site-api/blob/b850638bfe26136ba617a99fcc96a5bad8514ed0/src/media-kit.ts#L73-L215",
       "https://bsw.dustin-edwards.workers.dev/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "foxhound": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 35
+     "clean_days": 36
     },
     "foxing": {
      "status": "unmeasured",
@@ -2264,7 +2210,7 @@
       "https://github.com/DrDustinEdwards/carrel/blob/5f1a8b5f5fd14a2b5cad067e53850ed5ff9d7c36/app/lib/social/routine.server.ts",
       "https://carrel.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "enarratio": {
      "status": "complete",
@@ -2272,7 +2218,7 @@
      "evidence": [
       "https://enarratio.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "capsomer": {
      "status": "complete",
@@ -2280,7 +2226,7 @@
      "evidence": [
       "https://capsomer.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "prelum": {
      "status": "complete",
@@ -2288,7 +2234,7 @@
      "evidence": [
       "https://prelum.dustinedwards.info/"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "capsid": {
      "status": "partial",
@@ -2296,32 +2242,32 @@
      "evidence": [
       "https://github.com/DrDustinEdwards/capsid/blob/f762abe0fe1c03e2d4bc218f507676bb86944583/src/doc-index.ts"
      ],
-     "clean_days": 59
+     "clean_days": 60
     },
     "capsid-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 19
+     "clean_days": 20
     },
     "foxhound-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 35
+     "clean_days": 36
     },
     "dustinedwards-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 28
+     "clean_days": 29
     },
     "carrel-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 4
+     "clean_days": 5
     },
     "foxing-mcp": {
      "status": "partial",
      "reason": "could not be measured on 2026-11-23, after Re-sign partial devkit areas signed; needs a fresh verifier",
-     "clean_days": 5
+     "clean_days": 6
     },
     "capsid-portal": {
      "status": "n/a",

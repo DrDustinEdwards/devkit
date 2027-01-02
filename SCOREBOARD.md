@@ -1,6 +1,6 @@
 # Shared-code completeness
 
-Newest run 2027-01-01 16:37 UTC. Filled only from the live checks and the verifiers' verdicts.
+Newest run 2027-01-02 14:29 UTC. Filled only from the live checks and the verifiers' verdicts.
 
 **Not finished.** Finished means every cell complete and clean for 7 daily runs.
 
@@ -8,16 +8,16 @@ Newest run 2027-01-01 16:37 UTC. Filled only from the live checks and the verifi
 
 | Area | Package | dustinedwards.info | Germomics | julieedwards.info | Ind[ie] Gamers | TXASM | BSW | Foxhound | Foxing | Carrel | Enarratio | Capsomer | Prelum specimen | Capsid explorer | Capsid MCP | Foxhound admin MCP | Dustin Edwards admin MCP | Carrel MCP | Foxing admin MCP | Capsid Portal | Carrel Desk | Home | Lines added | Lines removed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---:|---:|
-| 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | · | ✅ | ❔ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +18963 | −960 |
+| 1. Search, sharing and AI answers | ✅ | 🟡 | ✅ | ✅ | 🟡 | ❔ | · | ✅ | ❔ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +18963 | −960 |
 | 2. Security headers and CSP | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ❔ | +52000 | −8463 |
 | 3. Sign-in and access | ✅ | ✅ | ✅ | · | · | 🟡 | · | 🟡 | ✅ | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | +67457 | −2968 |
 | 4. Writing and rendering | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | · | · | · | · | · | · | · | · | +6996 | −3129 |
 | 5. Carrel editing contract | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | 🟡 | ✅ | · | · | · | · | · | · | · | · | · | · | · | · | · | +38995 | −8146 |
-| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | · | · | · | +30007 | −3470 |
-| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
+| 6. Images and media | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | ❌ | ✅ | ✅ | ✅ | ❔ | ✅ | · | · | · | · | · | · | · | · | +30007 | −3470 |
+| 7. Speed and caching | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | · | · | · | +6536 | −3234 |
 | 8. Running and recovery | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | · | · | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | · | · | · | +28958 | −2924 |
-| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
-| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | · | · | · | 🟡 | ✅ | ❔ | +33215 | −9539 |
+| 9. Accessibility and components | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | ✅ | 🟡 | 🟡 | ✅ | 🟡 | · | · | · | · | · | · | · | · | +7063 | −801 |
+| 10. Charts | ❌ | 🟡 | ✅ | · | · | · | · | 🟡 | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | · | · | · | · | · | 🟡 | ✅ | ❔ | +33215 | −9539 |
 | 11. AI and MCP | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ❔ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | · | · | · | +52017 | −7048 |
 | 12. Checks and tooling | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ | +3950 | −382 |
 
@@ -29,7 +29,7 @@ Builder: Share SEO and other key site code. Verifier: Fresh verifier: re-sign of
 
 - 🟡 dustinedwards.info: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (563 pages). Gap: 27 of 204 sitemap URLs have no lastmod (contact, colophon, features and every /systems page).
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
+- ❔ TXASM: prelum-audit could not measure: fetch-failed: https://txasm.org/meetings/fall-2006/abstracts/e9f608aa-16dc-4f34-8862-e683aec355eb could not measure: no answer (The operation was aborted due to timeout), so the page was not audited
 - ❔ Foxing: prelum-audit could not measure: max-pages: https://foxing.app could not measure: --max-pages 200 was reached, so the rest of the pages were not audited
 - 🟡 Enarratio: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (140 pages) and all 8 sitemap URLs carry lastmod. Gap: 140 of 140 pages have no &lt;meta name="text-scale" content="scale"&gt; (a prelum-audit warning).
 - 🟡 Capsomer: prelum-audit v0.63.7 (run by hand, 21 Nov 2026): 0 errors; text/markdown answers to Accept and .md on 6 random sitemap URLs; llms.txt and llms-full.txt 200; canonical and Open Graph present (210 pages) and all 209 sitemap URLs carry lastmod. Gap: the title "Icons · Capsomer" is on two pages (/components/icons/ and /icons/), a prelum-audit warning.
@@ -89,15 +89,18 @@ Builder: Complete shared images and media. Verifier: Re-sign partial devkit area
 - 🟡 Germomics: failed on 2026-12-02, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 julieedwards.info: failed on 2026-12-06, after Re-sign partial devkit areas signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: Open and cannot change now: og:image only resolves on workers.dev because txasm.org is still WordPress (Apache). Closed: brand-image upload goes through prepareUpload (byte check, GPS strip), card has CORP cross-origin, placeholder is passed from the library row. Unverified: credit and ImageObject (no content pictures on the live pages). Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
+- ❌ TXASM: site-runtime-images: 2 errors
+  - A5: https://txasm.org/ 2 images are fetchpriority="high"; only the one that is the largest paint should be
+  - C8: https://txasm.org/ 3 content images on this page, and its sitemap entry has no image:image
 - 🟡 BSW: Now serves the logo through /media with srcset and sizes, has Carrel's API (401 without a key), 6 sitemap image entries, and the images check passes. Open: the repo is not reachable from this session, so uploads, the library and placeholder could not be read; the share card is still only the logo card. Live site-runtime-images run on 2026-11-21: 0 errors, 0 warnings.
 - 🟡 Foxhound: failed on 2026-12-24, after Re-sign partial devkit areas signed; needs a fresh verifier
-- ❌ Foxing: site-runtime-images: 162 errors
-  - A6: https://foxing.app/ /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 is loading="lazy" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout
-  - A7: https://foxing.app/media/covers/art/pride-and-prejudice-austen.jpg.avif?w=240 is 240 px wide for /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=240 shown about 120 px wide at 1440 (DPR 1) on https://foxing.app/: 2.0 times what the screen needs
-  - A7: https://foxing.app/media/covers/art/sailing-alone-around-the-world-slocum.jpg.avif?w=260 is 260 px wide for /media/covers/art/sailing-alone-around-the-world-slocum.jpg.webp?w=130 shown about 150 px wide at 1440 (DPR 1) on https://foxing.app/: 1.7 times what the screen needs
-  - A6: https://foxing.app/ /brand/wordmark-primary.svg is below the fold (y≈5535 at 390, y≈4094 at 1440) and not lazy (no loading attribute)
-  - A6: https://foxing.app/ /brand/wordmark-dark.svg is below the fold (y≈5679 at 390, y≈4336 at 1440) and not lazy (no loading attribute)
+- ❌ Foxing: site-runtime-images: 53 errors
+  - A6: https://foxing.app/ /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading="lazy" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout
+  - A7: https://foxing.app/media/covers/art/a-room-with-a-view-forster.jpg.avif?w=260 is 260 px wide for /media/covers/art/a-room-with-a-view-forster.jpg.webp?w=130 shown about 150 px wide at 1440 (DPR 1) on https://foxing.app/: 1.7 times what the screen needs
+  - A6: https://foxing.app/books /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading="lazy" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout
+  - A6: https://foxing.app/awards /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading="lazy" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout
+  - A6: https://foxing.app/awards /media/covers/art/the-forsyte-saga-galsworthy.jpg.webp?w=260 is below the fold (y≈1065 at 390, y≈1243 at 1440) and loading="eager"
+- ❔ Prelum specimen: site-runtime-images could not measure: D2: https://prelum.dustinedwards.info/link-icons/openstreetmap.org.ico could not measure: this original could not be read as an image, so its metadata and headers went unchecked
 - Not checked, Capsid Portal, Carrel Desk, and Home pages behind sign-in: a stranger's crawl sees only the redirect to Access, so the images on the signed-in pages (Desk's media library, the Portal's views, the household's records) are not checked live
 
 ### 7. Speed and caching
@@ -109,7 +112,10 @@ Builder: Complete shared speed and caching. Verifier: Verify speed and caching.
 - 🟡 Germomics: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 julieedwards.info: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Ind[ie] Gamers: checks pass; no verifier yet
-- 🟡 TXASM: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
+- ❌ TXASM: site-runtime-speed: 3 errors
+  - C2: https://txasm.org/media/2027/e28459f90b-mrsa-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate
+  - C2: https://txasm.org/media/2027/a7be13b00a-pseudomonas-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate
+  - C2: https://txasm.org/media/2027/0cf840877b-tb-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate
 - 🟡 BSW: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
 - 🟡 Foxing: failed on 2026-11-02, after Verify speed and caching signed; needs a fresh verifier
@@ -146,7 +152,8 @@ Builder: Complete accessibility and Capsomer components. Verifier: Fresh verifie
 - 🟡 TXASM: failed on 2026-12-24, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
 - 🟡 BSW: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer. A mockup.
 - 🟡 Foxhound: failed on 2026-12-25, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
-- 🟡 Foxing: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 10 pages, 0 errors, 1 warning: the 404 page has no header, nav or footer.
+- ❌ Foxing: devkit-a11y: 1 errors
+  - L3: https://foxing.app/picks text clipped with WCAG 1.4.12 text spacing: &#96;ul.fx-discover-short &gt; li:nth-of-type(2) &gt; a.cap-stack &gt; strong&#96; (vertical), &#96;ul.fx-discover-short &gt; li:nth-of-type(3) &gt; a.cap-stack &gt; strong&#96; (vertical)
 - 🟡 Enarratio: devkit-a11y v0.55.10 (run by hand, 21 Nov 2026): 9 pages, 0 errors, 1 warning: on /astro a focused chart point is covered by another element.
 - 🟡 Capsomer: could not be measured on 2026-12-09, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
 - 🟡 Capsid explorer: could not be measured on 2026-12-22, after Fresh verifier: re-sign of areas 1, 4 and 9 signed; needs a fresh verifier
@@ -159,6 +166,9 @@ Builder: Complete shared charts. Verifier: Verify backups, repo settings and rem
 - ❌ Package: no verifier has checked the package
 - 🟡 dustinedwards.info: failed on 2026-12-05, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - 🟡 Foxhound: failed on 2026-12-26, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
+- ❌ Prelum specimen: chart-audit: 2 errors
+  - B1: https://prelum.dustinedwards.info/ "A walk by the canal" (place-map), light: 1 text under 4.5:1, lowest "Park" #686471 on #dfdce5 at 4.25:1
+  - C12: https://prelum.dustinedwards.info/ "A walk by the canal" (place-map), 320 px: 11 text under 12 px, smallest "Canal" at 10.8 px
 - 🟡 Capsid Portal: could not be measured on 2026-11-28, after Verify backups, repo settings and remaining charts signed; needs a fresh verifier
 - ❔ Home: chart-audit could not measure: could not run: prelum-chart-audit: https://home.dustinedwards.info/sitemap.xml lists no pages, or did not load, so there is nothing to crawl
 
