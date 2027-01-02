@@ -1,12 +1,12 @@
 {
- "at": "2027-01-02T14:29:28.589Z",
+ "at": "2027-01-02T21:07:44.374Z",
  "public_token": false,
  "results": [
   {
    "area": 1,
    "site": "capsid",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -18,7 +18,7 @@
    "area": 1,
    "site": "capsomer",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -35,13 +35,13 @@
      "detail": "https://capsomer.dustinedwards.info/icons/ \"Icons · Capsomer\" is on 2 pages"
     }
    ],
-   "seconds": 12
+   "seconds": 8
   },
   {
    "area": 1,
    "site": "carrel",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -53,19 +53,19 @@
    "area": 1,
    "site": "dustinedwards-info",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 110
+   "seconds": 117
   },
   {
    "area": 1,
    "site": "enarratio",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -77,19 +77,19 @@
    "area": 1,
    "site": "foxhound",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 35
+   "seconds": 30
   },
   {
    "area": 1,
    "site": "foxing",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "unmeasured",
    "errors": 0,
    "warnings": 0,
@@ -101,26 +101,26 @@
      "detail": "https://foxing.app could not measure: --max-pages 200 was reached, so the rest of the pages were not audited"
     }
    ],
-   "seconds": 76,
+   "seconds": 71,
    "detail": "max-pages: https://foxing.app could not measure: --max-pages 200 was reached, so the rest of the pages were not audited"
   },
   {
    "area": 1,
    "site": "germomics",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 17
+   "seconds": 18
   },
   {
    "area": 1,
    "site": "indgamers",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -132,7 +132,7 @@
    "area": 1,
    "site": "julieedwards-info",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -144,7 +144,7 @@
    "area": 1,
    "site": "prelum",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -156,16 +156,16 @@
    "area": 1,
    "site": "txasm",
    "check": "prelum-audit",
-   "ref": "v1.3.1",
-   "status": "unmeasured",
+   "ref": "v1.3.2",
+   "status": "pass",
    "errors": 0,
-   "warnings": 20,
-   "unmeasured": 1,
+   "warnings": 21,
+   "unmeasured": 0,
    "findings": [
     {
-     "severity": "unmeasured",
-     "check": "fetch-failed",
-     "detail": "https://txasm.org/meetings/fall-2006/abstracts/e9f608aa-16dc-4f34-8862-e683aec355eb could not measure: no answer (The operation was aborted due to timeout), so the page was not audited"
+     "severity": "warning",
+     "check": "image-lazy-missing",
+     "detail": "https://txasm.org/ 4 images and none has loading=\"lazy\""
     },
     {
      "severity": "warning",
@@ -268,23 +268,22 @@
      "detail": "https://txasm.org/meetings/spring-2015/abstracts/3b8703cf-cf6a-427e-a82c-58c8db9b50eb the same description is on 2 pages"
     }
    ],
-   "seconds": 767,
-   "detail": "fetch-failed: https://txasm.org/meetings/fall-2006/abstracts/e9f608aa-16dc-4f34-8862-e683aec355eb could not measure: no answer (The operation was aborted due to timeout), so the page was not audited"
+   "seconds": 681
   },
   {
    "area": 2,
    "site": "bsw",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 6,
+   "ref": "v1.8.0",
+   "status": "fail",
+   "errors": 1,
+   "warnings": 5,
    "unmeasured": 0,
    "findings": [
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-omsOQsfeoTXkYmOeF/9uYw==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-arYCTJH2ISxtDKcKSgZiew==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     },
     {
      "severity": "warning",
@@ -292,33 +291,33 @@
      "detail": "https://bsw.dustin-edwards.workers.dev/ https://static.cloudflareinsights.com/beacon.min.js loads from another origin with no integrity attribute: self-host it or pin its hash"
     },
     {
-     "severity": "warning",
-     "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/grant-proposal-support (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-RbyEiGz+VmPLo7jnkVeNMQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "severity": "error",
+     "check": "A1",
+     "detail": "https://bsw.dustin-edwards.workers.dev/sitemap.xml could not be fetched: The operation was aborted due to timeout"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/site-runtime-security-1cc6b933-238a-4bd4-830b-1507d3c13ce2 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-mvGua4A7nQiHIB8pSgRukg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/site-runtime-security-50e69563-ef0b-4c24-b7df-8899f34420a1 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-3WfDaj7Ol9Js0WbDIz9LIA==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-CJq/hug9ECbC9l6vzeHvZw==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-A8zG6z5HQdPolGwxCXSpSg==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://bsw.dustin-edwards.workers.dev/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-b4OusKwRI5eJdYcHQ4pjJQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
+     "detail": "https://bsw.dustin-edwards.workers.dev/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: Pages are edge-cached and shared, so a per-request nonce cannot cover them, and a hash admits an external script only with an integrity attribute, which Cloudflare's manual Web Analytics beacon cannot carry (unpinned by design). The policy names /site.js ('self') and the one beacon file exactly, with no wildcard host. (script sources: 'nonce-/H8vErbsrrUrOZ+9ZaqxuQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092)"
     }
    ],
-   "seconds": 3
+   "seconds": 22
   },
   {
    "area": 2,
    "site": "capsid",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -337,7 +336,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://capsid.dustinedwards.info/site-runtime-security-8c8c252d-b086-4be7-9c19-659db0c00ec5 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://capsid.dustinedwards.info/site-runtime-security-9a123457-a033-49aa-90fc-982d565fff33 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -351,19 +350,19 @@
    "area": 2,
    "site": "capsid-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "area": 2,
    "site": "capsid-portal",
    "check": "signed-in-security",
-   "ref": "capsid 16d922b524de",
+   "ref": "capsid 490e5bddd2ad",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -372,12 +371,12 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://portal.dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The dashboard is a Vite build served as files under script-src 'self' (src/dashboard-csp.ts): no nonce or hash for 'strict-dynamic' to start from. (script sources: 'nonce-oASBNH0T8/7uNiknyoI7qA==' 'self')"
+     "detail": "https://portal.dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The dashboard is a Vite build served as files under script-src 'self' (src/dashboard-csp.ts): no nonce or hash for 'strict-dynamic' to start from. (script sources: 'nonce-sqyrKz16lxWiq8H15gYnCw==' 'self')"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://portal.dustinedwards.info/signed-in-crawl-404 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The dashboard is a Vite build served as files under script-src 'self' (src/dashboard-csp.ts): no nonce or hash for 'strict-dynamic' to start from. (script sources: 'nonce-dMnTe8hROjBfT/AkgAnJJw==' 'self')"
+     "detail": "https://portal.dustinedwards.info/signed-in-crawl-404 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The dashboard is a Vite build served as files under script-src 'self' (src/dashboard-csp.ts): no nonce or hash for 'strict-dynamic' to start from. (script sources: 'nonce-r0QCxR9vVfbijD2Y7W0gIw==' 'self')"
     }
    ],
    "seconds": 0
@@ -386,7 +385,7 @@
    "area": 2,
    "site": "capsid-portal",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -404,7 +403,7 @@
    "area": 2,
    "site": "capsomer",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -423,7 +422,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://capsomer.dustinedwards.info/site-runtime-security-29c7f72f-d252-4fcf-af22-019371ca2fcb (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://capsomer.dustinedwards.info/site-runtime-security-aca6ea83-5e11-4356-ac7e-d728a563c371 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -437,7 +436,7 @@
    "area": 2,
    "site": "carrel",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -456,7 +455,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://carrel.dustinedwards.info/site-runtime-security-d3322d79-e898-4713-881d-f46895833929 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://carrel.dustinedwards.info/site-runtime-security-5fff5bc7-8e7a-41c0-9549-2e25241bdf28 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -470,7 +469,7 @@
    "area": 2,
    "site": "carrel-desk",
    "check": "signed-in-security",
-   "ref": "carrel 928413e493c1",
+   "ref": "carrel 491a451836e3",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -493,7 +492,7 @@
    "area": 2,
    "site": "carrel-desk",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -511,7 +510,7 @@
    "area": 2,
    "site": "carrel-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -523,7 +522,7 @@
    "area": 2,
    "site": "dustinedwards-info",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -532,27 +531,27 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-vwoJOLbpdMMN+w7WL47HBw==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-Jq8RWv9ZfMhw+VzlpCvJ5w==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/about (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-ccYY3nHHAAAQRUFjIlcRhQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/about (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-pAwwHXnzpAP3lrJ62Q/3hw==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/site-runtime-security-71c71265-eb81-41e9-b765-92f4cfd40749 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-Ev8LN/hHr9q6st6ZWqy9gQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/site-runtime-security-72f9b15a-d228-47f4-be12-2bf0ab6d6904 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-EYU90KYRQTnmV3nd+r4Muw==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-8LIRC1LmThSSKRbyiS/ilQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-gVurLr49jbDo45QuINIGsw==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://dustinedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-NDqb9NsORW+kJmM9+k4B2A==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://dustinedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-sci/YzFfkVn8pGJqbAFclQ==' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
    "seconds": 3
@@ -561,7 +560,7 @@
    "area": 2,
    "site": "dustinedwards-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -573,7 +572,7 @@
    "area": 2,
    "site": "enarratio",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -592,7 +591,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://enarratio.dustinedwards.info/site-runtime-security-5b58897c-fa58-4b9a-9b42-cf1ec172eda8 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://enarratio.dustinedwards.info/site-runtime-security-50b6bdaa-06b4-463e-96a0-7255d19435e6 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -606,7 +605,7 @@
    "area": 2,
    "site": "foxhound",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -615,36 +614,36 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-ELBaiTI7jiraDIgqfgq88g==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-agnO/46Zi7VBkPkfMGXBxA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/pricing (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-jxV+SY6xNmQGaNtlG7zyDw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/pricing (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-/anQIpAvg5AcogvBOydUBQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/site-runtime-security-03b2e151-5683-4c7c-a1bb-95a5c69a83d3 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-DLq8UonErl9OpP73t7Xw8Q==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/site-runtime-security-e285e2dc-6b2c-47ec-84f2-09de0ab9e576 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-FdfRPMhWBNZb329A8I+L4A==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-wUncsYQ/hm1wGEbej5I1IQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-FRyIeJUQVX/oL5GOVIH67A==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxhoundapp.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-mcDuB35NY29XJWrLwJsJCg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxhoundapp.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-DNgjiIPxkJ0C4pTr5RjCaQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "area": 2,
    "site": "foxhound-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -656,7 +655,7 @@
    "area": 2,
    "site": "foxing",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -665,36 +664,36 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-rWnr4DdindybUGJlp8T3Xg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-jK+pClnA6vJwIbf/wxGnSA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/books (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-yNzp6Mq/2OA4TasSwVr36Q==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxing.app/books (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-2ly2FrHob/m2N8TjSK5XFg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/site-runtime-security-19d07c8d-6baa-49b3-a75d-89521e1ce74b (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-OVszZd20CKMGdOOLSGcMnw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxing.app/site-runtime-security-021d4973-dcb0-4f34-868b-e32900196883 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-DJd7RjYNU6QEBAcQ+RZ68g==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-eXP4ZHgBMkAcxVa997Qfsw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxing.app/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-5NDmmQ/EL19Fs6wREsqdDA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://foxing.app/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-bp6aadSapt/ogx4I3mFaZw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://foxing.app/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-+vT1f+f4tegqhR9BdPQrsw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "area": 2,
    "site": "foxing-mcp",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -706,7 +705,7 @@
    "area": 2,
    "site": "germomics",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -715,36 +714,36 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-is28RAv5hy8PhcX5Vg5vJg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-rtETsAn3qHD/JPkx0tpxVg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/episodes (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-kOHmMPdSTSl5eCgUese7Ew==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/episodes (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-AGtqAvmRuUm47CvglzUyRw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/site-runtime-security-1bb3824b-6a68-421c-bb1f-e3c4a87bfa97 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-15c7UwWf8Ak93aC0mWx+TA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/site-runtime-security-67d8ab95-038a-4914-8f2c-3e31064048c8 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-YaUtL7VwBqwPkv9wEvopjA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-1QVC86w/IXWheS+Wzg5bdQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-85arybfu9IPltHIPM4nXOw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://germomics.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-cVZGJ3/TmfjD/pNsMjFA6A==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://germomics.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-+NlavsS4W04tMuWN/Jn5zw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 3
+   "seconds": 4
   },
   {
    "area": 2,
    "site": "home",
    "check": "signed-in-security",
-   "ref": "capsid 16d922b524de",
+   "ref": "capsid 490e5bddd2ad",
    "status": "unmeasured",
    "errors": 0,
    "warnings": 0,
@@ -756,7 +755,7 @@
    "area": 2,
    "site": "home",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -768,7 +767,7 @@
    "area": 2,
    "site": "indgamers",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -777,74 +776,74 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-fCUL8m0QQtYoROmYiySORA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-46I7h0xGiCFiNb1SzvOmqA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/subscribe (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-VdOkAkWgS0T7b92Leo8uSA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/subscribe (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-seR2xMykZcwxB6LBYvcL7Q==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/site-runtime-security-5e657eec-2eee-455d-a623-1641f9eada00 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-onShjQiqISCWPjU9SYjs9Q==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/site-runtime-security-17004955-093a-44cb-be94-9a7be6e1539e (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-PL1CrhqIPvaqvWWbuWH51w==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-mymPo1o/P57dnqisvp3PEQ==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-4X3PoXpTORyODeQjwe3BkA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://indgamers.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-8xj0ewhFc1U1dcjTfG5gkA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://indgamers.com/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-SZzHwCuzI2kE5+GRvfxyXA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+    }
+   ],
+   "seconds": 6
+  },
+  {
+   "area": 2,
+   "site": "julieedwards-info",
+   "check": "site-runtime-security",
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 5,
+   "unmeasured": 0,
+   "findings": [
+    {
+     "severity": "warning",
+     "check": "C3",
+     "detail": "https://julieedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-jbHSWNnyrm1GqNuzXSngLQ==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+    },
+    {
+     "severity": "warning",
+     "check": "C3",
+     "detail": "https://julieedwards.info/accessibility (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-9w2GGXO7wfcaXjFNSLnb4w==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+    },
+    {
+     "severity": "warning",
+     "check": "C3",
+     "detail": "https://julieedwards.info/site-runtime-security-7b7fbfab-7040-45c2-a59c-b81240b0116e (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-vpArwAc9j09UPBIgYuHnFA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+    },
+    {
+     "severity": "warning",
+     "check": "C3",
+     "detail": "https://julieedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-tzUAEC76t7ywZIEvvGsq2A==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+    },
+    {
+     "severity": "warning",
+     "check": "C3",
+     "detail": "https://julieedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-nldZ0ElyNYz+cZbCj6CqCA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
    "seconds": 4
   },
   {
    "area": 2,
-   "site": "julieedwards-info",
-   "check": "site-runtime-security",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 5,
-   "unmeasured": 0,
-   "findings": [
-    {
-     "severity": "warning",
-     "check": "C3",
-     "detail": "https://julieedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-/DEmMnHLMKI/GDAAaxqwsA==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    },
-    {
-     "severity": "warning",
-     "check": "C3",
-     "detail": "https://julieedwards.info/accessibility (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-Vqu+HAs5Au/8peNzmgTibQ==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    },
-    {
-     "severity": "warning",
-     "check": "C3",
-     "detail": "https://julieedwards.info/site-runtime-security-d5340ac8-b503-4956-abab-a477041c504e (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-KPxiwqnrNkGRsCrgkt4V+g==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    },
-    {
-     "severity": "warning",
-     "check": "C3",
-     "detail": "https://julieedwards.info/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-gO1ML3PojyCxLlASm25fMg==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    },
-    {
-     "severity": "warning",
-     "check": "C3",
-     "detail": "https://julieedwards.info/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: The policy was written while the edge injected the Web Analytics beacon with no nonce, which 'strict-dynamic' would have blocked. The site now writes the pinned beacon itself with the page's nonce, so 'strict-dynamic' is open to it; it has not been moved yet, and scripts stay limited to the nonce, 'self' and the named beacon file. (script sources: 'nonce-ufUyukz74Cx0rmhQ5zDSKw==' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM=' 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
-    }
-   ],
-   "seconds": 3
-  },
-  {
-   "area": 2,
    "site": "prelum",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -863,7 +862,7 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://prelum.dustinedwards.info/site-runtime-security-37e6dbf6-06a9-467d-b81c-dbae3efa4e9d (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://prelum.dustinedwards.info/site-runtime-security-bd65da75-f9ea-4236-8431-74d0bcd4ec68 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
@@ -877,7 +876,7 @@
    "area": 2,
    "site": "txasm",
    "check": "site-runtime-security",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -886,36 +885,36 @@
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-FC+fnNMVarAq7miH7gFrlg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-c7U1aH75EeoBpfG1jKsJtw==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/meetings (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-jp25/3+2uNWvwqIOCku5ig==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/meetings (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-IoGRe7C6DtUt3NSEXFeBBg==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/site-runtime-security-cf5a434e-2bc5-4998-b1da-2beeef3b8ab1 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-tzNo7hB0SwJpj1X38YQpLA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/site-runtime-security-8fab3e83-a6af-45c9-bb9c-6594a0b429d4 (404) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-iw1l2pKcrkUEqA3YEpEZZQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-Nz3YEvFOiCrXEF1d3avEZQ==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/ (200) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-0+a6kKa5NQVs6Dgf70nnCA==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     },
     {
      "severity": "warning",
      "check": "C3",
-     "detail": "https://txasm.org/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-d2ucAH02udBA864LbMaO4Q==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
+     "detail": "https://txasm.org/ (405) script-src is strict: 'strict-dynamic' beside a nonce or hash, or 'none': declared deviation: buildContentSecurityPolicy refuses strictDynamic beside cloudflareWebAnalytics: 'strict-dynamic' makes a browser ignore host sources, and the edge injects the Web Analytics beacon with no nonce, and with an integrity that changes at each Cloudflare release, so neither a nonce nor a hash can let it run. (script sources: 'nonce-/uUM0VrF5RZ5t9YD6RUu7g==' 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/)"
     }
    ],
-   "seconds": 3
+   "seconds": 8
   },
   {
    "area": 3,
    "site": "capsid",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -927,7 +926,7 @@
    "area": 3,
    "site": "capsid-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -939,7 +938,7 @@
    "area": 3,
    "site": "capsid-portal",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -951,7 +950,7 @@
    "area": 3,
    "site": "carrel-desk",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -963,19 +962,19 @@
    "area": 3,
    "site": "carrel-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 3,
    "site": "dustinedwards-info",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -987,7 +986,7 @@
    "area": 3,
    "site": "dustinedwards-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -999,7 +998,7 @@
    "area": 3,
    "site": "foxhound",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1011,7 +1010,7 @@
    "area": 3,
    "site": "foxhound-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1023,7 +1022,7 @@
    "area": 3,
    "site": "foxing",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1035,7 +1034,7 @@
    "area": 3,
    "site": "foxing-mcp",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1047,7 +1046,7 @@
    "area": 3,
    "site": "germomics",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1059,7 +1058,7 @@
    "area": 3,
    "site": "home",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1071,7 +1070,7 @@
    "area": 3,
    "site": "txasm",
    "check": "site-runtime-sign-in",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -1083,13 +1082,13 @@
      "detail": "https://txasm.org/admin redirects to https://txasm.org/login, not Cloudflare Access"
     }
    ],
-   "seconds": 2
+   "seconds": 3
   },
   {
    "area": 4,
    "site": "bsw",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1101,7 +1100,7 @@
    "area": 4,
    "site": "capsid",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1113,19 +1112,520 @@
    "area": 4,
    "site": "capsomer",
    "check": "prelum-content",
-   "ref": "v1.3.1",
-   "status": "pass",
-   "errors": 0,
+   "ref": "v1.3.2",
+   "status": "fail",
+   "errors": 180,
    "warnings": 0,
    "unmeasured": 0,
-   "findings": [],
+   "findings": [
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/not-found-report/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/admin-list/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/admin-shell/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/ai-engine-settings/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/ai-job-buttons/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/ai-sample/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/ambient/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/anchor-bar/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/annotated-document/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/annotated-figure/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/app-frame/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/approval-queue/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/approval-sheet/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/ask-panel/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/attention-list/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/author-list/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/authorship/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/switch-reason/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/avatar/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/banner/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/breadcrumb/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/bulk-bar/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/button/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/calculator/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/cta-band/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/card/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/carousel/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/catalog/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/chart-builder/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/chart-frame/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/checklist-run/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/cited-by/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/collab-editor/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/combobox/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/command-menu/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/config-form/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/confirm-dialog/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/consent/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/contact-card/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/copy/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/count/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/count-up/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/danger-zone/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/date-picker/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/date-timeline/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/delta/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/detail-panel/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/primitives/dialog/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/dictionary-entry/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/disclosure/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/document-archive/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/draft-compare/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/draft-notice/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/drop-zone/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/editor-workspace/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/email/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/empty/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/error-ad/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/error-page/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/error-summary/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/family-footer/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/faq/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/feature/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/feed/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/field/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/file-attach/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/filter-bar/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/chips/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/flag-list/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/form-status/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/freshness/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/frontmatter-fields/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/generated-file/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/graph/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/hero/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/history-list/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/icons/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/inline-add-form/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/inline-confirm/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/inspector/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/json-ld/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/offline-keep/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/label-color-list/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/leaderboard/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/legal-doc/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/lightbox/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/like-button/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/link/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/primitives/listbox/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/log-view/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/manual/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/markdown-editor/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/marquee/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/media/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/media-library/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/mentions-list/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/menu/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/message/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/meter/ stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://capsomer.dustinedwards.info/components/mode-banner/ stored HTML from render version 32; the pipeline is at 33"
+    }
+   ],
    "seconds": 7
   },
   {
    "area": 4,
    "site": "carrel",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1137,19 +1637,325 @@
    "area": 4,
    "site": "dustinedwards-info",
    "check": "prelum-content",
-   "ref": "v1.3.1",
-   "status": "pass",
-   "errors": 0,
+   "ref": "v1.3.2",
+   "status": "fail",
+   "errors": 61,
    "warnings": 0,
    "unmeasured": 0,
-   "findings": [],
-   "seconds": 20
+   "findings": [
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/about stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/retroviruses stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/retroviruses/human stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/retroviruses/avian stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/bacteriophages stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/science-education stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/phages stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/phages stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/protocols stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/protocols stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/tools stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/tools/titer stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/tools/dilution stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/tools/webbed-plate stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/tools/moi stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/tools/eop stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/tools/lysate-volume stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/teaching stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/teaching/phage-discovery stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/teaching/virus-isolation stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/teaching/virus-isolation/faq stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/teaching/phage-bioinformatics stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/teaching/central-dogma stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/teaching/study-skills stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/foxhound stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/foxing stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/foxing-edu stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/germomics stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/capsid stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/enarratio stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/carrel stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/capsomer stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/prelum stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/site-runtime stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/site-api stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/d1-dump stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/software/devkit stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/privacy stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/terms stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/accessibility stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/protocols/coi-primers stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/protocols/pan-avian-gapdh stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/protocols/phage-dna-extraction stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/protocols/phage-isolation stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/research/protocols/rev-lpdv-primers stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/carrel-ai-drafts-beside-mine stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/carrel-one-api-for-every-site stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/carrel-a-writing-desk-apart-from-the-site stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/observable-plot-inside-a-worker stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/policy-in-the-api-not-the-mcp stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/mcp-server-on-workers-with-oauth stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/agent-write-access-to-a-live-site stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/ten-years-on-cloudflare stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/site-search-on-d1 stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/posts-in-git-served-from-d1 stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/color-palette-the-build-can-check stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/blog-reading-without-javascript stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/ai-answer-mode-on-site-search stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://dustinedwards.info/writing/where-should-a-blog-store-its-words stored HTML from render version 32; the pipeline is at 33"
+    }
+   ],
+   "seconds": 21
   },
   {
    "area": 4,
    "site": "enarratio",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1161,7 +1967,7 @@
    "area": 4,
    "site": "foxhound",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 3,
@@ -1189,7 +1995,7 @@
    "area": 4,
    "site": "foxing",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1201,19 +2007,100 @@
    "area": 4,
    "site": "germomics",
    "check": "prelum-content",
-   "ref": "v1.3.1",
-   "status": "pass",
-   "errors": 0,
+   "ref": "v1.3.2",
+   "status": "fail",
+   "errors": 16,
    "warnings": 0,
    "unmeasured": 0,
-   "findings": [],
+   "findings": [
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/about stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/about stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/about/dustin-edwards stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/terms stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/contact stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/txasm stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/antitoxin-togo-please stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/hell-on-weils stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/rabies-day-out stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/a-boy-named-flu stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/theres-something-about-typhoid-mary stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/its-on-the-syphilis stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/one-flew-over-the-kuru-nest stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/confessions-of-a-cholera-girl stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/on-the-right-taq stored HTML from render version 32; the pipeline is at 33"
+    },
+    {
+     "severity": "error",
+     "check": "writing-render-version",
+     "detail": "https://germomics.com/a-sky-full-of-sars stored HTML from render version 32; the pipeline is at 33"
+    }
+   ],
    "seconds": 8
   },
   {
    "area": 4,
    "site": "indgamers",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1225,7 +2112,7 @@
    "area": 4,
    "site": "julieedwards-info",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1237,7 +2124,7 @@
    "area": 4,
    "site": "prelum",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1249,13 +2136,13 @@
    "area": 4,
    "site": "txasm",
    "check": "prelum-content",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 21
+   "seconds": 25
   },
   {
    "area": 5,
@@ -1429,374 +2316,19 @@
    "area": 6,
    "site": "bsw",
    "check": "site-runtime-images",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 3
+   "seconds": 7
   },
   {
    "area": 6,
    "site": "capsid",
    "check": "site-runtime-images",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 1
-  },
-  {
-   "area": 6,
-   "site": "capsomer",
-   "check": "site-runtime-images",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 1
-  },
-  {
-   "area": 6,
-   "site": "carrel",
-   "check": "site-runtime-images",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 0
-  },
-  {
-   "area": 6,
-   "site": "dustinedwards-info",
-   "check": "site-runtime-images",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 2
-  },
-  {
-   "area": 6,
-   "site": "enarratio",
-   "check": "site-runtime-images",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 2
-  },
-  {
-   "area": 6,
-   "site": "foxhound",
-   "check": "site-runtime-images",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
-   "warnings": 0,
-   "unmeasured": 0,
-   "findings": [],
-   "seconds": 1
-  },
-  {
-   "area": 6,
-   "site": "foxing",
-   "check": "site-runtime-images",
-   "ref": "v1.7.2",
-   "status": "fail",
-   "errors": 53,
-   "warnings": 1,
-   "unmeasured": 0,
-   "findings": [
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/ /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A7",
-     "detail": "https://foxing.app/media/covers/art/a-room-with-a-view-forster.jpg.avif?w=260 is 260 px wide for /media/covers/art/a-room-with-a-view-forster.jpg.webp?w=130 shown about 150 px wide at 1440 (DPR 1) on https://foxing.app/: 1.7 times what the screen needs"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/the-forsyte-saga-galsworthy.jpg.webp?w=260 is below the fold (y≈1065 at 390, y≈1243 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/arrowsmith-lewis.jpg.webp?w=260 is below the fold (y≈1357 at 390, y≈1637 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/bashan-and-i-mann.jpg.webp?w=260 is below the fold (y≈1649 at 390, y≈2004 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/jenny-undset.jpg.webp?w=260 is below the fold (y≈1941 at 390, y≈2371 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/scarlet-sister-mary-peterkin.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈405 at 390, y≈455 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/memoirs-of-a-foxhunting-man-sassoon.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2465 at 390, y≈455 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/smoky-the-cowhorse-james.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2401 at 390, y≈377 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A7",
-     "detail": "https://foxing.app/media/covers/art/smoky-the-cowhorse-james.jpg.avif?w=260 is 260 px wide for /media/covers/art/smoky-the-cowhorse-james.jpg.webp?w=260 shown about 112 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.3 times what the screen needs"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/the-voyages-of-doctor-dolittle-lofting.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2580 at 390, y≈599 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A7",
-     "detail": "https://foxing.app/media/covers/art/the-voyages-of-doctor-dolittle-lofting.jpg.avif?w=260 is 260 px wide for /media/covers/art/the-voyages-of-doctor-dolittle-lofting.jpg.webp?w=260 shown about 112 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.3 times what the screen needs"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/john-browns-body-benet.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈4475 at 390, y≈428 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A7",
-     "detail": "https://foxing.app/media/covers/art/john-browns-body-benet.jpg.avif?w=260 is 260 px wide for /media/covers/art/john-browns-body-benet.jpg.webp?w=260 shown about 112 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.3 times what the screen needs"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/awards /media/covers/art/new-hampshire-frost.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈4680 at 390, y≈650 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A7",
-     "detail": "https://foxing.app/media/covers/art/new-hampshire-frost.jpg.avif?w=260 is 260 px wide for /media/covers/art/new-hampshire-frost.jpg.webp?w=260 shown about 112 px wide at 1440 (DPR 1) on https://foxing.app/awards: 2.3 times what the screen needs"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/freedom-franzen.jpg.webp?w=260 is below the fold (y≈1026 at 390, y≈1192 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/say-youre-one-of-them-akpan.jpg.webp?w=260 is below the fold (y≈1318 at 390, y≈1559 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/the-story-of-edgar-sawtelle-wroblewski.jpg.webp?w=260 is below the fold (y≈1636 at 390, y≈1953 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/a-new-earth-tolle.jpg.webp?w=260 is below the fold (y≈1953 at 390, y≈2347 at 1440) and loading=\"eager\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/in-every-future-it-s-us-naymon.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈417 at 390, y≈431 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/theo-of-golden-levi.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2464 at 390, y≈431 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/confessions-of-a-shopaholic-the-secret-dreamworld-of-a-kinsella.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈2464 at 390, y≈431 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/picks /media/covers/the-pirate-queen-lawhon.jpg.webp?w=260 is loading=\"lazy\" above the fold (y≈4575 at 390, y≈482 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/clubs /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/journal /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/journal/archive /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/about /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/about /brand/wordmark-white.svg is loading=\"lazy\" above the fold (y≈498 at 390, y≈442 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A5",
-     "detail": "https://foxing.app/about /brand/wordmark-white.svg is the largest image above the fold at 390 px, likely the largest paint, and it is loading=\"lazy\""
-    },
-    {
-     "severity": "error",
-     "check": "A5",
-     "detail": "https://foxing.app/about /brand/wordmark-white.svg is the largest image above the fold at 390 px, likely the largest paint, with no fetchpriority=\"high\""
-    },
-    {
-     "severity": "error",
-     "check": "A5",
-     "detail": "https://foxing.app/about /brand/wordmark-white.svg is the largest image above the fold at 1440 px, likely the largest paint, and it is loading=\"lazy\""
-    },
-    {
-     "severity": "error",
-     "check": "A5",
-     "detail": "https://foxing.app/about /brand/wordmark-white.svg is the largest image above the fold at 1440 px, likely the largest paint, with no fetchpriority=\"high\""
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/accessibility /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/features /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/compare /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/pricing /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/guide /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/own-books /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/extension /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/foxing-reader /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "warning",
-     "check": "C2",
-     "detail": "https://foxing.app/foxing-reader-card.png the og:image is 2400 by 1260, not 1200 by 630"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/connector /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/integrations /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/privacy /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/terms /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/support /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/delete-account /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books/813-leblanc /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books/a-bid-for-fortune-boothby /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    },
-    {
-     "severity": "error",
-     "check": "A6",
-     "detail": "https://foxing.app/books/a-bride-of-a-summers-day-pirkis /media/covers/art/pride-and-prejudice-austen.jpg.webp?w=130 is loading=\"lazy\" above the fold (y≈8 at 390, y≈8 at 1440), so it waits for layout"
-    }
-   ],
-   "seconds": 9
-  },
-  {
-   "area": 6,
-   "site": "germomics",
-   "check": "site-runtime-images",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -1806,33 +2338,117 @@
   },
   {
    "area": 6,
-   "site": "indgamers",
+   "site": "capsomer",
    "check": "site-runtime-images",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 11
+  },
+  {
+   "area": 6,
+   "site": "carrel",
+   "check": "site-runtime-images",
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 2
+  },
+  {
+   "area": 6,
+   "site": "dustinedwards-info",
+   "check": "site-runtime-images",
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 9
+  },
+  {
+   "area": 6,
+   "site": "enarratio",
+   "check": "site-runtime-images",
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 10
+  },
+  {
+   "area": 6,
+   "site": "foxhound",
+   "check": "site-runtime-images",
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 9
+  },
+  {
+   "area": 6,
+   "site": "foxing",
+   "check": "site-runtime-images",
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 19
+  },
+  {
+   "area": 6,
+   "site": "germomics",
+   "check": "site-runtime-images",
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 12
+  },
+  {
+   "area": 6,
+   "site": "indgamers",
+   "check": "site-runtime-images",
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
+   "warnings": 0,
+   "unmeasured": 0,
+   "findings": [],
+   "seconds": 2
   },
   {
    "area": 6,
    "site": "julieedwards-info",
    "check": "site-runtime-images",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 3
+   "seconds": 5
   },
   {
    "area": 6,
    "site": "prelum",
    "check": "site-runtime-images",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "unmeasured",
    "errors": 0,
    "warnings": 0,
@@ -1844,37 +2460,26 @@
      "detail": "https://prelum.dustinedwards.info/link-icons/openstreetmap.org.ico could not measure: this original could not be read as an image, so its metadata and headers went unchecked"
     }
    ],
-   "seconds": 1,
+   "seconds": 3,
    "detail": "D2: https://prelum.dustinedwards.info/link-icons/openstreetmap.org.ico could not measure: this original could not be read as an image, so its metadata and headers went unchecked"
   },
   {
    "area": 6,
    "site": "txasm",
    "check": "site-runtime-images",
-   "ref": "v1.7.2",
-   "status": "fail",
-   "errors": 2,
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
-   "findings": [
-    {
-     "severity": "error",
-     "check": "A5",
-     "detail": "https://txasm.org/ 2 images are fetchpriority=\"high\"; only the one that is the largest paint should be"
-    },
-    {
-     "severity": "error",
-     "check": "C8",
-     "detail": "https://txasm.org/ 3 content images on this page, and its sitemap entry has no image:image"
-    }
-   ],
-   "seconds": 5
+   "findings": [],
+   "seconds": 10
   },
   {
    "area": 7,
    "site": "bsw",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 3,
@@ -1896,13 +2501,13 @@
      "detail": "https://bsw.dustin-edwards.workers.dev/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 26
+   "seconds": 23
   },
   {
    "area": 7,
    "site": "capsid",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -1929,13 +2534,13 @@
      "detail": "https://capsid.dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 22
+   "seconds": 20
   },
   {
    "area": 7,
    "site": "capsomer",
    "check": "site-runtime-speed-static",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -1952,13 +2557,13 @@
      "detail": "https://capsomer.dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 22
+   "seconds": 19
   },
   {
    "area": 7,
    "site": "carrel",
    "check": "site-runtime-speed-static",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 4,
@@ -1991,7 +2596,7 @@
    "area": 7,
    "site": "dustinedwards-info",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2008,18 +2613,23 @@
      "detail": "https://dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 40
+   "seconds": 89
   },
   {
    "area": 7,
    "site": "enarratio",
    "check": "site-runtime-speed-static",
-   "ref": "v1.7.2",
-   "status": "pass",
-   "errors": 0,
+   "ref": "v1.8.0",
+   "status": "fail",
+   "errors": 1,
    "warnings": 4,
    "unmeasured": 0,
    "findings": [
+    {
+     "severity": "error",
+     "check": "B1",
+     "detail": "https://enarratio.dustinedwards.info/ not from the edge on the second request: cf-cache-status MISS (first MISS), cache-control public, max-age=300, must-revalidate, no-transform, colo DFW then DFW"
+    },
     {
      "severity": "warning",
      "check": "D4",
@@ -2041,13 +2651,13 @@
      "detail": "https://enarratio.dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 30
+   "seconds": 25
   },
   {
    "area": 7,
    "site": "foxhound",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2064,13 +2674,13 @@
      "detail": "https://foxhoundapp.com/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 29
+   "seconds": 33
   },
   {
    "area": 7,
    "site": "foxing",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2087,13 +2697,13 @@
      "detail": "https://foxing.app/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 38
+   "seconds": 42
   },
   {
    "area": 7,
    "site": "germomics",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2110,13 +2720,13 @@
      "detail": "https://germomics.com/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 31
+   "seconds": 42
   },
   {
    "area": 7,
    "site": "indgamers",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2133,13 +2743,13 @@
      "detail": "https://indgamers.com/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 23
+   "seconds": 27
   },
   {
    "area": 7,
    "site": "julieedwards-info",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 2,
@@ -2156,13 +2766,13 @@
      "detail": "https://julieedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 30
+   "seconds": 27
   },
   {
    "area": 7,
    "site": "prelum",
    "check": "site-runtime-speed-static",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 6,
@@ -2199,33 +2809,18 @@
      "detail": "https://prelum.dustinedwards.info/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 17
+   "seconds": 22
   },
   {
    "area": 7,
    "site": "txasm",
    "check": "site-runtime-speed",
-   "ref": "v1.7.2",
-   "status": "fail",
-   "errors": 3,
+   "ref": "v1.8.0",
+   "status": "pass",
+   "errors": 0,
    "warnings": 2,
    "unmeasured": 0,
    "findings": [
-    {
-     "severity": "error",
-     "check": "C2",
-     "detail": "https://txasm.org/media/2027/e28459f90b-mrsa-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
-    },
-    {
-     "severity": "error",
-     "check": "C2",
-     "detail": "https://txasm.org/media/2027/a7be13b00a-pseudomonas-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
-    },
-    {
-     "severity": "error",
-     "check": "C2",
-     "detail": "https://txasm.org/media/2027/0cf840877b-tb-sem.webp an unhashed file sent cache-control public, max-age=86400: browsers keep it over 300 s without asking, so a deploy reaches returning readers late; hash its name or revalidate"
-    },
     {
      "severity": "warning",
      "check": "A1",
@@ -2237,7 +2832,7 @@
      "detail": "https://txasm.org/ desktop: no Chrome field data for this page yet"
     }
    ],
-   "seconds": 39
+   "seconds": 38
   },
   {
    "area": 8,
@@ -2249,7 +2844,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 8,
@@ -2303,7 +2898,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 4
+   "seconds": 2
   },
   {
    "area": 8,
@@ -2315,7 +2910,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "area": 8,
@@ -2342,10 +2937,10 @@
     {
      "severity": "warning",
      "check": "B1",
-     "detail": "https://foxing.app/health backup warning: covers files: last complete files pass was 53.5h ago, over the 26h threshold"
+     "detail": "https://foxing.app/health backup warning: covers files: last complete files pass was 60.3h ago, over the 26h threshold"
     }
    ],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "area": 8,
@@ -2417,7 +3012,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 221
+   "seconds": 213
   },
   {
    "area": 9,
@@ -2429,7 +3024,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 210
+   "seconds": 205
   },
   {
    "area": 9,
@@ -2441,7 +3036,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 225
+   "seconds": 206
   },
   {
    "area": 9,
@@ -2453,7 +3048,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 59
+   "seconds": 57
   },
   {
    "area": 9,
@@ -2465,7 +3060,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 235
+   "seconds": 221
   },
   {
    "area": 9,
@@ -2477,7 +3072,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 265
+   "seconds": 229
   },
   {
    "area": 9,
@@ -2500,25 +3095,19 @@
      "detail": "https://foxhoundapp.com/product/recovery heading levels skipped: h2 to h4 at `div.fh-recprev-grid-2 > div.fh-recprev-block-5:nth-of-type(1) > div > h4.fh-mk-kicker-gap.fh-tiny`, h2 to h4 at `h4#recovery-preview-payments`"
     }
    ],
-   "seconds": 199
+   "seconds": 191
   },
   {
    "area": 9,
    "site": "foxing",
    "check": "devkit-a11y",
    "ref": "v1.1.2",
-   "status": "fail",
-   "errors": 1,
+   "status": "pass",
+   "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
-   "findings": [
-    {
-     "severity": "error",
-     "check": "L3",
-     "detail": "https://foxing.app/picks text clipped with WCAG 1.4.12 text spacing: `ul.fx-discover-short > li:nth-of-type(2) > a.cap-stack > strong` (vertical), `ul.fx-discover-short > li:nth-of-type(3) > a.cap-stack > strong` (vertical)"
-    }
-   ],
-   "seconds": 225
+   "findings": [],
+   "seconds": 212
   },
   {
    "area": 9,
@@ -2530,7 +3119,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 213
+   "seconds": 201
   },
   {
    "area": 9,
@@ -2542,7 +3131,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 124
+   "seconds": 119
   },
   {
    "area": 9,
@@ -2554,7 +3143,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 79
+   "seconds": 76
   },
   {
    "area": 9,
@@ -2566,7 +3155,7 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 65
+   "seconds": 61
   },
   {
    "area": 9,
@@ -2578,13 +3167,13 @@
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 230
+   "seconds": 223
   },
   {
    "area": 10,
    "site": "capsid",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -2596,13 +3185,13 @@
      "detail": "https://capsid.dustinedwards.info/numbers/ \"Uptime, last 7 days\" (progress-ring): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 100
+   "seconds": 93
   },
   {
    "area": 10,
    "site": "capsid-portal",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 12,
@@ -2669,13 +3258,13 @@
      "detail": "https://portal.dustinedwards.info/demos/prs \"Open pull requests\" (table): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 56
+   "seconds": 40
   },
   {
    "area": 10,
    "site": "capsomer",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 35,
@@ -2857,25 +3446,25 @@
      "detail": "https://capsomer.dustinedwards.info/components/writing-progress/states?example=s-target \"Words typed, the last 7 days\" (bar): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 312
+   "seconds": 245
   },
   {
    "area": 10,
    "site": "carrel",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 5
+   "seconds": 4
   },
   {
    "area": 10,
    "site": "carrel-desk",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 1,
@@ -2887,13 +3476,13 @@
      "detail": "https://desk.dustinedwards.info/demos/progress \"Words typed, the last 7 days\" (bar): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 25
+   "seconds": 17
   },
   {
    "area": 10,
    "site": "dustinedwards-info",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -2925,13 +3514,13 @@
      "detail": "https://dustinedwards.info/writing/site-search-on-d1 \"Search latency on dustinedwards.info, 25 requests, November \" (bar): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 273
+   "seconds": 210
   },
   {
    "area": 10,
    "site": "enarratio",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 343,
@@ -3438,13 +4027,13 @@
      "detail": "https://enarratio.dustinedwards.info/capsomer \"A reagent supplier's share price, November 2026\" (candlestick): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 350
+   "seconds": 268
   },
   {
    "area": 10,
    "site": "foxhound",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 14,
@@ -3521,13 +4110,13 @@
      "detail": "https://foxhoundapp.com/product/intelligence \"MRR by Plan\" (bar): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 140
+   "seconds": 121
   },
   {
    "area": 10,
    "site": "foxing",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 5,
@@ -3559,13 +4148,13 @@
      "detail": "https://foxing.app/demos/year \"Top genres, 2027\" (bar): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 266
+   "seconds": 215
   },
   {
    "area": 10,
    "site": "germomics",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "pass",
    "errors": 0,
    "warnings": 3,
@@ -3587,13 +4176,13 @@
      "detail": "https://germomics.com/data/influenza-1918 \"Influenza deaths per week, London, June 1918 to May 1919\" (line): the finding sentence is hidden from sight"
     }
    ],
-   "seconds": 49
+   "seconds": 54
   },
   {
    "area": 10,
    "site": "home",
    "check": "chart-audit",
-   "ref": "v1.3.1",
+   "ref": "v1.3.2",
    "status": "unmeasured",
    "errors": 0,
    "warnings": 0,
@@ -3606,17 +4195,12 @@
    "area": 10,
    "site": "prelum",
    "check": "chart-audit",
-   "ref": "v1.3.1",
-   "status": "fail",
-   "errors": 2,
+   "ref": "v1.3.2",
+   "status": "pass",
+   "errors": 0,
    "warnings": 5,
    "unmeasured": 0,
    "findings": [
-    {
-     "severity": "error",
-     "check": "B1",
-     "detail": "https://prelum.dustinedwards.info/ \"A walk by the canal\" (place-map), light: 1 text under 4.5:1, lowest \"Park\" #686471 on #dfdce5 at 4.25:1"
-    },
     {
      "severity": "warning",
      "check": "B18",
@@ -3641,20 +4225,15 @@
      "severity": "warning",
      "check": "B18",
      "detail": "https://prelum.dustinedwards.info/ \"A walk by the canal\" (place-map): the finding sentence is hidden from sight"
-    },
-    {
-     "severity": "error",
-     "check": "C12",
-     "detail": "https://prelum.dustinedwards.info/ \"A walk by the canal\" (place-map), 320 px: 11 text under 12 px, smallest \"Canal\" at 10.8 px"
     }
    ],
-   "seconds": 41
+   "seconds": 45
   },
   {
    "area": 11,
    "site": "bsw",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -3666,19 +4245,19 @@
    "area": 11,
    "site": "capsid",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 11,
    "site": "capsid-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 21,
@@ -3796,7 +4375,7 @@
    "area": 11,
    "site": "capsomer",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -3808,7 +4387,7 @@
    "area": 11,
    "site": "carrel",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -3820,7 +4399,7 @@
    "area": 11,
    "site": "carrel-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 35,
@@ -4002,25 +4581,25 @@
      "detail": "https://carrel-mcp.dustinedwards.info/mcp conformance caching: 2 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-read-caching-hints)"
     }
    ],
-   "seconds": 258
+   "seconds": 257
   },
   {
    "area": 11,
    "site": "dustinedwards-info",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
    "unmeasured": 0,
    "findings": [],
-   "seconds": 1
+   "seconds": 0
   },
   {
    "area": 11,
    "site": "dustinedwards-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 6,
@@ -4057,13 +4636,13 @@
      "detail": "https://admin-mcp.dustinedwards.info/mcp conformance caching: 3 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-list-caching-hints, sep-2549-resources-templates-list-caching-hints)"
     }
    ],
-   "seconds": 256
+   "seconds": 255
   },
   {
    "area": 11,
    "site": "enarratio",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4075,7 +4654,7 @@
    "area": 11,
    "site": "foxhound",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 18,
@@ -4172,13 +4751,13 @@
      "detail": "https://foxhoundapp.com/mcp conformance caching: 3 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-list-caching-hints, sep-2549-resources-templates-list-caching-hints)"
     }
    ],
-   "seconds": 266
+   "seconds": 264
   },
   {
    "area": 11,
    "site": "foxhound-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 22,
@@ -4295,13 +4874,13 @@
      "detail": "https://admin-mcp.foxhoundapp.com/mcp conformance caching: 3 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-list-caching-hints, sep-2549-resources-templates-list-caching-hints)"
     }
    ],
-   "seconds": 257
+   "seconds": 256
   },
   {
    "area": 11,
    "site": "foxing",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "unmeasured",
    "errors": 0,
    "warnings": 1,
@@ -4318,14 +4897,14 @@
      "detail": "https://foxing.app/mcp could not measure: no test grant in MCP_TEST_GRANT_FOXING_APP: tools/list (T1-T4, T7, T9, T12), the conformance server scenarios and the rate-limit burst (S1) did not run"
     }
    ],
-   "seconds": 11,
+   "seconds": 3,
    "detail": "T1: https://foxing.app/mcp could not measure: no test grant in MCP_TEST_GRANT_FOXING_APP: tools/list (T1-T4, T7, T9, T12), the conformance server scenarios and the rate-limit burst (S1) did not run"
   },
   {
    "area": 11,
    "site": "foxing-mcp",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 13,
@@ -4397,13 +4976,13 @@
      "detail": "https://admin-mcp.foxing.app/mcp conformance caching: 3 check(s) do not apply here and were left out (sep-2549-prompts-list-caching-hints, sep-2549-resources-list-caching-hints, sep-2549-resources-templates-list-caching-hints)"
     }
    ],
-   "seconds": 255
+   "seconds": 254
   },
   {
    "area": 11,
    "site": "germomics",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4415,7 +4994,7 @@
    "area": 11,
    "site": "indgamers",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4427,7 +5006,7 @@
    "area": 11,
    "site": "julieedwards-info",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4439,7 +5018,7 @@
    "area": 11,
    "site": "prelum",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
@@ -4451,7 +5030,7 @@
    "area": 11,
    "site": "txasm",
    "check": "site-runtime-ai-audit",
-   "ref": "v1.7.2",
+   "ref": "v1.8.0",
    "status": "pass",
    "errors": 0,
    "warnings": 0,
